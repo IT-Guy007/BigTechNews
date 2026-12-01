@@ -4,8 +4,28 @@
   "title": "Monday, Nov 30",
   "dateRange": "November 30, 2026",
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T15:32:02.164Z",
+  "generatedAt": "2026-12-01T06:55:19.036Z",
   "highlights": [
+    {
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "description": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "published": "2026-11-30T21:17:40.000Z",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "priority": 1,
+      "image": null,
+      "baseScore": 24,
+      "relevanceScore": 24,
+      "matchedKeywords": [
+        "openai",
+        "anthropic",
+        "superintelligence",
+        "sam altman",
+        "dario amodei"
+      ],
+      "category": "ai"
+    },
     {
       "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
       "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
@@ -84,6 +104,52 @@
       "category": "ai"
     },
     {
+      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+      "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+      "description": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said.",
+      "published": "2026-11-30T20:38:01.000Z",
+      "source": "CoinDesk",
+      "sourceKey": "coindesk",
+      "priority": 3,
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/097600320ce0236bbc342c014527badc709c73cc-651x488.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+      "baseScore": 17,
+      "relevanceScore": 17,
+      "matchedKeywords": [
+        "anthropic",
+        "claude",
+        "breakthrough",
+        "bitcoin",
+        "quantum computer"
+      ],
+      "category": "crypto"
+    },
+    {
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "description": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word […]",
+      "published": "2026-11-30T13:47:50.000Z",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "priority": 1,
+      "image": null,
+      "baseScore": 15,
+      "relevanceScore": 16,
+      "matchedKeywords": [
+        "google",
+        "microsoft",
+        "amazon",
+        "aws"
+      ],
+      "category": "ai",
+      "alsoIn": [
+        {
+          "source": "The Information",
+          "title": "AWS Launches AI Docs, Sheets and Slides Products",
+          "link": "https://www.theinformation.com/briefings/aws-launches-ai-docs-sheets-slides-products"
+        }
+      ]
+    },
+    {
       "title": "Anthropic Wants Drug Data. Biotechs Don’t Want to Give It to Them.",
       "link": "https://www.theinformation.com/articles/anthropic-wants-drug-data-biotechs-want-give-them",
       "description": "Anthropic CEO Dario Amodei is making it very clear how much he wants to conquer the world of drug development. In the spring, Anthropic opened a wet lab in San Francisco, where it can run drug-discovery experiments. On X, the company urges scientists to apply for jobs. And Amodei never misses a moment to trumpet his belief that AI will shortly cure most diseases, a conviction he voiced again recently at the bell-ringing ceremony for Anthropic’s trillion-dollar IPO. Anthropic also wants to sell i",
@@ -103,120 +169,98 @@
       "category": "ai"
     },
     {
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "description": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word […]",
-      "published": "2026-11-30T13:47:50.000Z",
-      "source": "TechCrunch",
-      "sourceKey": "techcrunch",
-      "priority": 1,
-      "image": null,
-      "baseScore": 15,
-      "relevanceScore": 15,
-      "matchedKeywords": [
-        "google",
-        "microsoft",
-        "amazon",
-        "aws"
-      ],
-      "category": "ai"
-    },
-    {
-      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "description": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. Amodei says the speed limit would help prevent something called recursive self-improvement, or when an AI model autonomously creates another generation of models \"all withou",
-      "published": "2026-11-30T15:10:04.000Z",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "priority": 1,
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "baseScore": 13,
-      "relevanceScore": 13,
-      "matchedKeywords": [
-        "anthropic",
-        "ceo",
-        "dario amodei",
-        "ai model"
-      ],
-      "category": "ai"
-    },
-    {
       "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development",
-      "description": "Anthropic PBC’s Chief Executive Officer Dario Amodei said the company has delayed the release of its next AI model and called for the US government to be empowered to temporarily halt development of advanced artificial intelligence systems for safety reasons.",
-      "published": "2026-11-30T15:09:19.000Z",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-30/anthropic-delays-new-model-calls-for-new-ai-guardrails-video",
+      "description": "Anthropic PBC’s Chief Executive Officer Dario Amodei said the company has delayed the release of a new AI model and called for the US government to be empowered to temporarily halt development of advanced artificial intelligence systems for safety reasons. In a wide-ranging essay released Monday, Amodei outlined what he saw as the top priorities for AI safety legislation that US lawmakers should take up. We discuss with Maggie Eastland, Bloomberg News Tech Reporter. (Source: Bloomberg)",
+      "published": "2026-11-30T21:58:12.000Z",
       "source": "Bloomberg",
       "sourceKey": "bloomberg_tech",
       "priority": 1,
       "image": null,
-      "baseScore": 13,
-      "relevanceScore": 13,
+      "baseScore": 14,
+      "relevanceScore": 14,
       "matchedKeywords": [
         "anthropic",
         "dario amodei",
         "artificial intelligence",
-        "ai model"
+        "ai model",
+        "ai safety"
       ],
-      "category": "ai"
+      "category": "ai",
+      "alsoIn": [
+        {
+          "source": "Bloomberg",
+          "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
+          "link": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development"
+        }
+      ]
     },
     {
-      "title": "Meta agrees to overhaul its reporting and appeals systems on Facebook and Instagram in the EU, avoiding DSA fines; the EU calls the changes \"faster and clearer\"",
-      "link": "https://www.techmeme.com/261130/p12#a261130p12",
-      "description": "Meta agrees to overhaul its reporting and appeals systems on Facebook and Instagram in the EU, avoiding DSA fines; the EU calls the changes “faster and clearer” — Meta Platforms (META.O) will make it easier for Facebook and Instagram users to report illegal content …",
-      "published": "2026-11-30T11:30:00.000Z",
-      "source": "Techmeme",
-      "sourceKey": "techmeme",
-      "priority": 1,
-      "image": "http://www.techmeme.com/261130/i12.jpg",
-      "via": "Reuters",
+      "title": "9to5Mac Daily: November 30, 2026 – Apple vs OpenAI update, Apple Music Replay",
+      "link": "https://9to5mac.com/2026/11/30/daily-november-30-2026/",
+      "description": "Listen to a recap of the top stories of the day from 9to5Mac. 9to5Mac Daily is available on iTunes and Apple’s Podcasts app, Stitcher, TuneIn, Google Play, or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaze: Backup you can rely on. Save 20% with code 9to5daily. more…",
+      "published": "2026-11-30T18:58:20.000Z",
+      "source": "9to5Mac",
+      "sourceKey": "9to5mac",
+      "priority": 2,
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&#038;strip=all&#038;w=1600",
       "baseScore": 13,
-      "relevanceScore": 13,
-      "matchedKeywords": [
-        "meta",
-        "facebook",
-        "instagram"
-      ],
-      "category": "regulation"
-    },
-    {
-      "title": "Democrats plan to target the Grantor Retained Annuity Trusts tax loophole; analysis: Elon Musk, Jensen Huang, and others put a combined $20B of shares in GRATs (Financial Times)",
-      "link": "https://www.techmeme.com/261130/p11#a261130p11",
-      "description": "Financial Times: Democrats plan to target the Grantor Retained Annuity Trusts tax loophole; analysis: Elon Musk, Jensen Huang, and others put a combined $20B of shares in GRATs — Jensen Huang, Elon Musk, Satya Nadella and Lisa Su have all used the ‘grantor retained annuity trusts’ that could be shut down",
-      "published": "2026-11-30T11:20:40.000Z",
-      "source": "Techmeme",
-      "sourceKey": "techmeme",
-      "priority": 1,
-      "image": "http://www.techmeme.com/261130/i11.jpg",
-      "baseScore": 13,
-      "relevanceScore": 13,
-      "matchedKeywords": [
-        "elon musk",
-        "jensen huang",
-        "satya nadella",
-        "lisa su"
-      ],
-      "category": "business"
-    },
-    {
-      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-      "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-      "description": "The former AI partners are trading accusations as they prepare to compete in hardware.",
-      "published": "2026-11-30T14:40:03.000Z",
-      "source": "Ars Technica",
-      "sourceKey": "arstechnica",
-      "priority": 1,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-1024x648.jpg",
-      "baseScore": 12,
-      "relevanceScore": 12,
+      "relevanceScore": 14,
       "matchedKeywords": [
         "apple",
-        "openai"
+        "openai",
+        "google"
+      ],
+      "category": "ai",
+      "alsoIn": [
+        {
+          "source": "MacRumors",
+          "title": "Apple Music Replay 2026 Now Fully Available",
+          "link": "https://www.macrumors.com/2026/11/30/apple-music-replay-2026-now-fully-available/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI Walls Off Cryptography Research as Breakthroughs Near",
+      "link": "https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math",
+      "description": "OpenAI Chief Research Officer Mark Chen recently told researchers at the ChatGPT maker to stop using the company’s AI to solve mathematical or algorithmic problems that might break cryptography, a branch of cybersecurity that uses math to encode information in everything from online payments to messaging apps so they can’t be hacked. Chen told employees on Nov. 12 that the company needed to “tread carefully,” as a breakthrough involving encryption could “melt the internet” even more than recent",
+      "published": "2026-11-30T23:02:12.000Z",
+      "source": "The Information",
+      "sourceKey": "theinformation",
+      "priority": 1,
+      "image": null,
+      "baseScore": 14,
+      "relevanceScore": 14,
+      "matchedKeywords": [
+        "openai",
+        "breakthrough",
+        "chatgpt"
       ],
       "category": "ai"
     }
   ],
   "byCategory": {
     "ai": [
+      {
+        "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+        "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+        "description": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+        "published": "2026-11-30T21:17:40.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 24,
+        "relevanceScore": 24,
+        "matchedKeywords": [
+          "openai",
+          "anthropic",
+          "superintelligence",
+          "sam altman",
+          "dario amodei"
+        ],
+        "category": "ai"
+      },
       {
         "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
         "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
@@ -264,6 +308,32 @@
         "category": "ai"
       },
       {
+        "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+        "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+        "description": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word […]",
+        "published": "2026-11-30T13:47:50.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 15,
+        "relevanceScore": 16,
+        "matchedKeywords": [
+          "google",
+          "microsoft",
+          "amazon",
+          "aws"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "The Information",
+            "title": "AWS Launches AI Docs, Sheets and Slides Products",
+            "link": "https://www.theinformation.com/briefings/aws-launches-ai-docs-sheets-slides-products"
+          }
+        ]
+      },
+      {
         "title": "Anthropic Wants Drug Data. Biotechs Don’t Want to Give It to Them.",
         "link": "https://www.theinformation.com/articles/anthropic-wants-drug-data-biotechs-want-give-them",
         "description": "Anthropic CEO Dario Amodei is making it very clear how much he wants to conquer the world of drug development. In the spring, Anthropic opened a wet lab in San Francisco, where it can run drug-discovery experiments. On X, the company urges scientists to apply for jobs. And Amodei never misses a moment to trumpet his belief that AI will shortly cure most diseases, a conviction he voiced again recently at the bell-ringing ceremony for Anthropic’s trillion-dollar IPO. Anthropic also wants to sell i",
@@ -283,21 +353,91 @@
         "category": "ai"
       },
       {
-        "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-        "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-        "description": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word […]",
-        "published": "2026-11-30T13:47:50.000Z",
-        "source": "TechCrunch",
-        "sourceKey": "techcrunch",
+        "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
+        "link": "https://www.bloomberg.com/news/videos/2026-11-30/anthropic-delays-new-model-calls-for-new-ai-guardrails-video",
+        "description": "Anthropic PBC’s Chief Executive Officer Dario Amodei said the company has delayed the release of a new AI model and called for the US government to be empowered to temporarily halt development of advanced artificial intelligence systems for safety reasons. In a wide-ranging essay released Monday, Amodei outlined what he saw as the top priorities for AI safety legislation that US lawmakers should take up. We discuss with Maggie Eastland, Bloomberg News Tech Reporter. (Source: Bloomberg)",
+        "published": "2026-11-30T21:58:12.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
         "priority": 1,
         "image": null,
-        "baseScore": 15,
-        "relevanceScore": 15,
+        "baseScore": 14,
+        "relevanceScore": 14,
         "matchedKeywords": [
-          "google",
-          "microsoft",
-          "amazon",
-          "aws"
+          "anthropic",
+          "dario amodei",
+          "artificial intelligence",
+          "ai model",
+          "ai safety"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "Bloomberg",
+            "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
+            "link": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development"
+          }
+        ]
+      },
+      {
+        "title": "9to5Mac Daily: November 30, 2026 – Apple vs OpenAI update, Apple Music Replay",
+        "link": "https://9to5mac.com/2026/11/30/daily-november-30-2026/",
+        "description": "Listen to a recap of the top stories of the day from 9to5Mac. 9to5Mac Daily is available on iTunes and Apple’s Podcasts app, Stitcher, TuneIn, Google Play, or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaze: Backup you can rely on. Save 20% with code 9to5daily. more…",
+        "published": "2026-11-30T18:58:20.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 13,
+        "relevanceScore": 14,
+        "matchedKeywords": [
+          "apple",
+          "openai",
+          "google"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "MacRumors",
+            "title": "Apple Music Replay 2026 Now Fully Available",
+            "link": "https://www.macrumors.com/2026/11/30/apple-music-replay-2026-now-fully-available/"
+          }
+        ]
+      },
+      {
+        "title": "OpenAI Walls Off Cryptography Research as Breakthroughs Near",
+        "link": "https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math",
+        "description": "OpenAI Chief Research Officer Mark Chen recently told researchers at the ChatGPT maker to stop using the company’s AI to solve mathematical or algorithmic problems that might break cryptography, a branch of cybersecurity that uses math to encode information in everything from online payments to messaging apps so they can’t be hacked. Chen told employees on Nov. 12 that the company needed to “tread carefully,” as a breakthrough involving encryption could “melt the internet” even more than recent",
+        "published": "2026-11-30T23:02:12.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 14,
+        "relevanceScore": 14,
+        "matchedKeywords": [
+          "openai",
+          "breakthrough",
+          "chatgpt"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic Delays Next Claude Model, Wants Rivals to Follow",
+        "link": "https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay/",
+        "description": "Anthropic is delaying pretraining of its next frontier Claude model, Anthropic CEO Dario Amodei announced today. Training will be pushed from November to January to tighten security and to give Anthropic time to make sure the model behaves as intended. Amodei says a six-week delay is \"substantial\" given the competition in the AI industry, but Anthropic is doing it proactively in the name of safety. There was no safety or security incident triggering the delay, and Amodei says new model training",
+        "published": "2026-11-30T23:53:14.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2025/09/anthopic-claude.jpg",
+        "baseScore": 14,
+        "relevanceScore": 14,
+        "matchedKeywords": [
+          "anthropic",
+          "claude",
+          "dario amodei",
+          "ceo"
         ],
         "category": "ai"
       },
@@ -321,21 +461,91 @@
         "category": "ai"
       },
       {
-        "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development",
-        "description": "Anthropic PBC’s Chief Executive Officer Dario Amodei said the company has delayed the release of its next AI model and called for the US government to be empowered to temporarily halt development of advanced artificial intelligence systems for safety reasons.",
-        "published": "2026-11-30T15:09:19.000Z",
-        "source": "Bloomberg",
-        "sourceKey": "bloomberg_tech",
-        "priority": 1,
-        "image": null,
+        "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+        "link": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+        "description": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds. Sam Altman, Greg Brockman, and OpenAI say they would rather forgo superintelligence \"than build it in a way that surrenders humanity’s control over its own future.\" The article OpenAI would rather have no superintelligence than one that takes control from humanity appeared first on The Decoder.",
+        "published": "2026-11-30T19:38:08.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
+        "baseScore": 13,
+        "relevanceScore": 13,
+        "matchedKeywords": [
+          "openai",
+          "superintelligence",
+          "sam altman"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+        "link": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+        "description": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now. The article Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers appeared first on The Decoder.",
+        "published": "2026-11-30T19:10:31.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
         "baseScore": 13,
         "relevanceScore": 13,
         "matchedKeywords": [
           "anthropic",
+          "claude",
+          "quantum computer"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Apple Alleges OpenAI Stole 481 Secrets, Calls Out Hardware Chief",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg",
+        "description": "Apple Inc. has identified at least 481 trade secrets that it alleges were stolen in a talent raid by OpenAI — with the AI company’s hardware chief taking a key role in the alleged heist.",
+        "published": "2026-11-30T23:40:57.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 12,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "apple",
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+        "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+        "description": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+        "published": "2026-11-30T21:16:20.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 12,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "anthropic",
           "dario amodei",
-          "artificial intelligence",
-          "ai model"
+          "ceo"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic CEO Dario Amodei Calls for a ‘Speed Limit’ to AI Development",
+        "link": "https://www.theinformation.com/briefings/anthropic-ceo-dario-amodei-calls-speed-limit-ai-development",
+        "description": "Anthropic CEO Dario Amodei published a new blog post on Monday that laid out proposed principles for the AI industry, as well as voluntary steps that the company has taken to slow model development. Amodei said that Anthropic has delayed the pretraining of its next models by at least six weeks, ...",
+        "published": "2026-11-30T15:56:18.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 12,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "anthropic",
+          "dario amodei",
+          "ceo"
         ],
         "category": "ai"
       },
@@ -376,6 +586,44 @@
         "category": "ai"
       },
       {
+        "title": "Blatant theft of Apple's trade secrets by OpenAI detailed in latest suit filing",
+        "link": "https://appleinsider.com/articles/26/11/30/blatant-theft-of-apples-trade-secrets-by-openai-detailed-in-latest-suit-filing?utm_source=rss",
+        "description": "The back-and-forth continues between Apple and OpenAI, with Apple's latest filing detailing how and when its trade secrets were stolen, as OpenAI tries to divert attention away. Apple and OpenAI continue their back and forth in a trade secret theft lawsuit Only three days after OpenAI accused Apple, again, of trade secret theft, Apple has fired back with what appears to be mountains of evidence against OpenAI. It seems OpenAI is pulling every legal lever it has to water down Apple's case, but th",
+        "published": "2026-11-30T23:56:57.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70077-147711-Old-Apple-Intelligence-Siri-GPT-logo-xl.jpg",
+        "baseScore": 12,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "apple",
+          "openai",
+          "lawsuit"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Cisco launches Splunk SecOps on AWS with AI agents that work alongside human analysts",
+        "link": "https://siliconangle.com/2026/11/30/cisco-launches-splunk-secops-on-aws-with-ai-agents-that-work-alongside-human-analysts/",
+        "description": "Networking and security giant Cisco Systems Inc. today announced Splunk SecOps on AWS, a security operations offering developed with Amazon Web Services Inc. that puts artificial intelligence agents to work alongside human analysts. The new solution is aimed at organizations of various sizes that want enterprise-grade defenses inside their existing AWS environment. Cisco argues that […] The post Cisco launches Splunk SecOps on AWS with AI agents that work alongside human analysts appeared first",
+        "published": "2026-11-30T22:20:49.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/10/ciscosystems.png",
+        "baseScore": 12,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "aws",
+          "cisco",
+          "ai agent",
+          "amazon",
+          "artificial intelligence"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Lenovo installeert ChatGPT vooraf, OpenAI geeft 100 dollar tegoed",
         "link": "https://tweakers.net/nieuws/255050/lenovo-installeert-chatgpt-vooraf-openai-geeft-100-dollar-tegoed.html",
         "description": "Lenovo installeert ChatGPT op bepaalde pc's voor de bedrijfsmarkt voordat het die levert aan klanten. De grootste pc-maker van de wereld zet OpenAI's chatbot naast Copilot van Microsoft, dat al standaard meekomt met Windows 11. OpenAI biedt zakelijke Lenovo-gebruikers 100 dollar aan AI-tegoed per pc.",
@@ -390,6 +638,83 @@
           "openai",
           "chatgpt",
           "microsoft"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Apple Pays Publishers From a Revenue Pool to Improve its Siri AI News Answers",
+        "link": "https://www.theinformation.com/briefings/apple-pays-publishers-revenue-pool-improve-siri-ai-news-answers",
+        "description": "Apple has struck deals with several news publishers allowing it to use their reporting in answers from Siri AI, the iPhone maker announced, continuing its efforts to improve its voice assistant based on Google’s Gemini models. Publishers will be paid based on how much their content is used, out ...",
+        "published": "2026-11-30T15:52:06.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 10,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "apple",
+          "google",
+          "gemini"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "MacRumors",
+            "title": "Apple Announces News Publisher Deals to Improve Siri AI Answers",
+            "link": "https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai/"
+          }
+        ]
+      },
+      {
+        "title": "Anthropic Finds Cryptography Flaws, Says No Immediate Threat",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems",
+        "description": "Anthropic PBC revealed on Monday that its Claude AI system found flaws in some advanced encryption standards, while noting that none of the weaknesses identified thus far pose an imminent threat to today’s computer systems.",
+        "published": "2026-11-30T23:54:36.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "anthropic",
+          "claude"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic's breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at real-world key sizes",
+        "link": "https://www.techmeme.com/261130/p50#a261130p50",
+        "description": "Anthropic's breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at real-world key sizes — After days of speculation about AI breaking encryption, Anthropic has revealed a breakthrough—albeit one whose implications are more theoretical than practical",
+        "published": "2026-11-30T23:40:00.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261130/i50.jpg",
+        "via": "Scientific American",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "anthropic",
+          "breakthrough"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences (@anthropicai)",
+        "link": "https://www.techmeme.com/261130/p49#a261130p49",
+        "description": "@anthropicai: Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences — Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryp...",
+        "published": "2026-11-30T23:24:48.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261130/i49.jpg",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "anthropic",
+          "quantum computer"
         ],
         "category": "ai"
       },
@@ -411,6 +736,96 @@
         "category": "ai"
       },
       {
+        "title": "Dario Amodei outlines AI policy suggestions, Anthropic’s internal safety efforts",
+        "link": "https://siliconangle.com/2026/11/30/dario-amodei-outlines-ai-policy-suggestions-anthropics-internal-safety-efforts/",
+        "description": "Anthropic PBC Chief Executive Dario Amodei today published a set of suggestions on how policymakers can address artificial intelligence risks. He outlined the recommendations in a lengthy essay that also covered the company’s internal safety efforts. According to Amodei, Anthropic has paused the development of its next frontier model to address potential safety risks. A […] The post Dario Amodei outlines AI policy suggestions, Anthropic’s internal safety efforts appeared first on SiliconANGLE.",
+        "published": "2026-11-30T21:28:11.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/Anthropic-3.png",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "anthropic",
+          "dario amodei",
+          "artificial intelligence"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers",
+        "link": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/",
+        "description": "OpenAI on Friday filed a countersuit against Apple [PDF], accusing the Cupertino company of trade secret theft. OpenAI first mentioned the possibility of a counterclaim in October, and has now followed through. According to OpenAI, former Apple worker \"Employee X\" was hired at OpenAI then left after six months to return to Apple. He allegedly sent confidential files to personal accounts, including device designs and manufacturing results of at least one unreleased OpenAI product. The employee wa",
+        "published": "2026-11-30T20:31:46.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2026/05/OpenAI-vs-Apple-Feature-scaled.jpg",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "apple",
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic pauses advanced AI model release to enhance safety & security",
+        "link": "https://appleinsider.com/articles/26/11/30/anthropic-pauses-advanced-ai-model-release-to-enhance-safety-security?utm_source=rss",
+        "description": "Anthropic is taking steps to ensure that AI is safe for use, slowing down its release of new models to do better testing and security hardering, so they can't be easily misused by bad actors. Anthropic makes Claude. AI has become an essential tool for online criminals, especially due to the ability to find and use vulnerabilities that are extremely difficult to uncover by humans. A big example was the discovery Anthropic's Mythos AI model managed to get past security processes in macOS back in M",
+        "published": "2026-11-30T18:41:36.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70073-147691-66549-139583-Claude-xl-xl.jpg",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "anthropic",
+          "ai model",
+          "claude"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic trapt op de rem en stelt training volgend AI-model uit tot 2027",
+        "link": "https://tweakers.net/nieuws/255090/anthropic-trapt-op-de-rem-en-stelt-training-volgend-ai-model-uit-tot-2027.html",
+        "description": "Anthropic-ceo Dario Amodei claimt dat zijn bedrijf het ontwikkelproces op verschillende punten vrijwillig vertraagt van zijn geavanceerdste AI-modellen. Zo stelt het bedrijf de 'pre-training' van het volgende model uit van november naar januari 2027. Ook stelt het bedrijf een wachtperiode in voor het trainen van nieuwe modellen met huidige frontiermodellen.",
+        "published": "2026-11-30T18:04:27.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
+        "priority": 2,
+        "image": null,
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "anthropic",
+          "dario amodei",
+          "ceo"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "AWS and Salesforce bring trusted business data and AI agents together",
+        "link": "https://siliconangle.com/2026/11/30/aws-and-salesforce-bring-trusted-business-data-and-ai-agents-together/",
+        "description": "Salesforce Inc. and Amazon Web Services Inc. today announced a new Salesforce plugin in beta mode for AWS Quick, the company’s agentic AI workspace, that will connect business context across disconnected applications, data and communication channels. This move also deepens an already persistent partnership between AWS and Salesforce that the companies have been tending over […] The post AWS and Salesforce bring trusted business data and AI agents together appeared first on SiliconANGLE.",
+        "published": "2026-11-30T17:00:03.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2025/10/A-man-and-a-woman-AI-agents-sitting-together-wearing-business-formal-attire-speaking-to-a-prospectiv-1.jpeg",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "aws",
+          "salesforce",
+          "ai agent",
+          "amazon"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
         "link": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
         "description": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a mandatory waiting period of 60 to 90 days to guard against recursive self-improvement. The article Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislati",
@@ -425,6 +840,128 @@
           "anthropic",
           "dario amodei",
           "ceo"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
+        "link": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
+        "description": "The Claude developer is postponing its next major training run until January and introducing a two-week waiting period before new frontier models can help build even more capable AI systems.",
+        "published": "2026-11-30T21:26:02.000Z",
+        "source": "Decrypt",
+        "sourceKey": "decrypt",
+        "priority": 3,
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/03/decrypt-style-anthropic-dario-amodei-gID_7.png@png",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "anthropic",
+          "ai model",
+          "claude"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic says its AI hasn’t broken current encryption standards",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+        "description": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile \"break\" in today's encryption methods. The only other information was a placeholder link to a statement that",
+        "published": "2026-11-30T23:06:28.000Z",
+        "source": "The Verge",
+        "sourceKey": "theverge",
+        "priority": 1,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "anthropic",
+          "ibm"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "SpaceX’s AI Coding Tool Cursor Rebrands to Grok Build",
+        "link": "https://www.theinformation.com/briefings/spacexs-ai-coding-tool-cursor-rebrands-grok-build",
+        "description": "Popular AI coding product Cursor, which Elon Musk’s SpaceX bought for $60 billion earlier this year, is renaming itself Grok Build. In dropping the Cursor name, SpaceX is further emphasizing the Grok brand, which encompasses its internal AI model and its agent product Grok Bot. The company said ...",
+        "published": "2026-11-30T22:12:53.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "spacex",
+          "elon musk",
+          "ai model",
+          "billion"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+        "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+        "description": "The Claude maker says its discovery could have implications for future encryption, but the attack cannot practically break systems used today.",
+        "published": "2026-11-30T23:29:27.000Z",
+        "source": "CoinDesk",
+        "sourceKey": "coindesk",
+        "priority": 3,
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/401bfec40039dbd71d0f355d9682b235969fc70b-6808x4539.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "anthropic",
+          "claude"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Australia Delays Review of Anthropic Data Hub That Drew Flak",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-30/queensland-pauses-review-of-anthropic-data-center-to-study-impact",
+        "description": "Australia’s Queensland state has extended its review of a planned data center that has Anthropic PBC as its main tenant to study the facility’s impact on electricity and water resources and the local community.",
+        "published": "2026-11-30T22:43:52.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "anthropic",
+          "data center"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+        "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+        "description": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+        "published": "2026-11-30T17:22:08.000Z",
+        "source": "Ars Technica",
+        "sourceKey": "arstechnica",
+        "priority": 1,
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "anthropic",
+          "ai model"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+        "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+        "description": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+        "published": "2026-11-30T15:59:45.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "anthropic",
+          "ai model"
         ],
         "category": "ai"
       },
@@ -463,6 +1000,38 @@
         "category": "ai"
       },
       {
+        "title": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
+        "link": "https://www.wsj.com/tech/ai/anthropic-research-suggests-quantum-proof-encryption-standards-are-less-robust-than-hoped-98dd3fd4?mod=rss_Technology",
+        "description": "Plus, Israel agreed to allow Trump’s international force to enter Gaza, and Robinhood plans to allow weekend trading starting in January.",
+        "published": "2026-11-30T22:57:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-31899905",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+        "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+        "description": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+        "published": "2026-11-30T20:09:28.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "A cryptographer says he \"obtained a copy of the cryptanalytic result that Anthropic plans to publish this week\" and \"the result does not concern RSA\"",
         "link": "https://www.techmeme.com/261130/p15#a261130p15",
         "description": "A cryptographer says he “obtained a copy of the cryptanalytic result that Anthropic plans to publish this week” and “the result does not concern RSA” — I've obtained a copy of the cryptanalytic result that Anthropic plans to publish this week. Yes, there is a result. Yes, it's very significant. Perhaps uncharacteristically, and as much as I would honestly like to, I won't share more until Anthropic publishes the result, whi...",
@@ -476,6 +1045,75 @@
         "relevanceScore": 8,
         "matchedKeywords": [
           "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "link": "https://openai.com/business/customer-stories/netomi-2026",
+        "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+        "published": "2026-11-30T08:00:00.000Z",
+        "source": "OpenAI",
+        "sourceKey": "openai_news",
+        "priority": 1,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "AWS re:Invent 2026: The cloud desktop becomes the control point for AI agents",
+        "link": "https://siliconangle.com/2026/11/30/aws-reinvent-2026-the-cloud-desktop-becomes-the-control-point-for-ai-agents/",
+        "description": "This week, the 2026 edition of Amazon Web Services Inc.’s re:Invent is taking place in Las Vegas, where, in Amazon.com Inc.’s own words, artificial intelligence agents are “at the center of everything.” The conversation around AI has changed since last year. The question is no longer whether agents can do real work. It’s why so […] The post AWS re:Invent 2026: The cloud desktop becomes the control point for AI agents appeared first on SiliconANGLE.",
+        "published": "2026-11-30T20:43:08.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/RIV2026.png",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "aws",
+          "ai agent",
+          "amazon",
+          "artificial intelligence"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Amazon daagt Microsoft uit met alternatieven voor Word, Excel en PowerPoint",
+        "link": "https://tweakers.net/nieuws/255060/amazon-daagt-microsoft-uit-met-alternatieven-voor-word-excel-en-powerpoint.html",
+        "description": "Amazon gaat kantoorsoftware uitbrengen met AI-integratie om te concurreren met Microsoft. De techgigant onthult alternatieven voor Word, Excel en PowerPoint. Amazon noemt ze Quick Docs, Quick Sheets en Quick Slides. Quick Docs is vanaf december als preview beschikbaar. De overige programma's volgen in januari volgend jaar.",
+        "published": "2026-11-30T16:07:57.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
+        "priority": 2,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "microsoft",
+          "amazon"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Amodei Calls for ‘Speed Limits’ on Self-Improving AI",
+        "link": "https://www.wsj.com/tech/ai/amodei-calls-for-speed-limits-on-self-improving-ai-ae1e7d6a?mod=rss_Technology",
+        "description": "Anthropic’s CEO said the company was delaying training of the company’s next generation model by at least six weeks.",
+        "published": "2026-11-30T16:06:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-94136992",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "anthropic",
+          "ceo"
         ],
         "category": "ai"
       },
@@ -494,6 +1132,56 @@
           "nvidia",
           "foundation model",
           "ceo"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+        "link": "https://cirg.org/statements/1/",
+        "description": "Article URL: https://cirg.org/statements/1/ Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 520 # Comments: 288",
+        "published": "2026-11-30T22:55:32.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+        "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+        "description": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+        "published": "2026-11-30T18:02:03.000Z",
+        "source": "Wired",
+        "sourceKey": "wired",
+        "priority": 2,
+        "image": "https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/master/pass/113026-Abtrophic.jpg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "AWS introduces AI-native office suite and Kiro integration for Quick",
+        "link": "https://siliconangle.com/2026/11/30/aws-introduces-ai-native-office-suite-and-kiro-integration-for-quick/",
+        "description": "Amazon Web Services Inc. today introduced an artificial intelligence-native office suite and productivity updates for AWS Quick, the company’s AI assistant, allowing workers and agents to collaborate directly inside documents, spreadsheets and presentations. The update reflects a broader industry trend: Agents are moving beyond access points within individual applications and becoming persistent, contextual teammates that […] The post AWS introduces AI-native office suite and Kiro integration fo",
+        "published": "2026-11-30T16:05:02.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/amazon-quick-logo.jpg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "aws",
+          "amazon",
+          "artificial intelligence"
         ],
         "category": "ai"
       },
@@ -533,6 +1221,47 @@
         "category": "ai"
       },
       {
+        "title": "An internal Google roadmap outlines plans to transform Search into a proactive \"personal knowledge agent\" starting in 2027, moving beyond information retrieval",
+        "link": "https://www.techmeme.com/261130/p19#a261130p19",
+        "description": "An internal Google roadmap outlines plans to transform Search into a proactive “personal knowledge agent” starting in 2027, moving beyond information retrieval — - AI has already transformed Google Search. Expect even bigger changes. — An internal roadmap shows …",
+        "published": "2026-11-30T13:35:38.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261130/i19.jpg",
+        "via": "Business Insider",
+        "baseScore": 5,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "Android Authority",
+            "title": "Google wants to transform Search into a proactive ‘personal knowledge agent’ powered by your data",
+            "link": "https://www.androidauthority.com/google-search-personal-knowledge-agent-3741411/"
+          }
+        ]
+      },
+      {
+        "title": "Amazon takes another shot at productivity software, this time with AI agents",
+        "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+        "description": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+        "published": "2026-11-30T20:13:36.000Z",
+        "source": "Ars Technica",
+        "sourceKey": "arstechnica",
+        "priority": 1,
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "amazon",
+          "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
         "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
         "description": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
@@ -546,6 +1275,38 @@
         "matchedKeywords": [
           "chatgpt",
           "claude"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "What this year’s Black Friday trends say about how people shop",
+        "link": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+        "description": "This year’s Black Friday trends reveal how shoppers used AI to research, compare, and find gifts.",
+        "published": "2026-11-30T19:00:00.000Z",
+        "source": "Google",
+        "sourceKey": "google_blog",
+        "priority": 1,
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Black_Friday_Shopping_Trends_he.max-600x600.format-webp_KTGGV9r.webp",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google backtracks on controversial AI training policy",
+        "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+        "description": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+        "published": "2026-11-30T16:44:41.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "google"
         ],
         "category": "ai"
       },
@@ -582,23 +1343,6 @@
         "category": "ai"
       },
       {
-        "title": "An internal Google roadmap outlines plans to transform Search into a proactive \"personal knowledge agent\" starting in 2027, moving beyond information retrieval",
-        "link": "https://www.techmeme.com/261130/p19#a261130p19",
-        "description": "An internal Google roadmap outlines plans to transform Search into a proactive “personal knowledge agent” starting in 2027, moving beyond information retrieval — - AI has already transformed Google Search. Expect even bigger changes. — An internal roadmap shows …",
-        "published": "2026-11-30T13:35:38.000Z",
-        "source": "Techmeme",
-        "sourceKey": "techmeme",
-        "priority": 1,
-        "image": "http://www.techmeme.com/261130/i19.jpg",
-        "via": "Business Insider",
-        "baseScore": 5,
-        "relevanceScore": 5,
-        "matchedKeywords": [
-          "google"
-        ],
-        "category": "ai"
-      },
-      {
         "title": "The Week That Will Show Washington’s AI Party Is Over",
         "link": "https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32?mod=rss_Technology",
         "description": "Jensen Huang is set to return to the nation’s capital under the harsh scrutiny of congressional oversight and tighter regulation.",
@@ -612,6 +1356,70 @@
         "matchedKeywords": [
           "jensen huang",
           "regulation"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+        "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+        "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+        "published": "2026-11-30T00:00:00.000Z",
+        "source": "OpenAI",
+        "sourceKey": "openai_news",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+        "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+        "description": "Article URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf Comments URL: https://news.ycombinator.com/item?id=50707904 Points: 232 # Comments: 119",
+        "published": "2026-11-30T23:00:42.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "People must remain in control of the future",
+        "link": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+        "description": "Article URL: https://openai.com/index/people-must-remain-in-control-of-the-future/ Comments URL: https://news.ycombinator.com/item?id=50704063 Points: 209 # Comments: 319",
+        "published": "2026-11-30T18:49:06.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "We Must Pace the Frontier, Part 2",
+        "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "description": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-model... Comments URL: https://news.ycombinator.com/item?id=50699609 Points: 452 # Comments: 892",
+        "published": "2026-11-30T13:35:52.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "anthropic"
         ],
         "category": "ai"
       },
@@ -633,6 +1441,23 @@
         "category": "ai"
       },
       {
+        "title": "Moody’s Sees $1 Trillion AI Spending Boom Raising Lender Risks",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-30/moody-s-sees-1-trillion-ai-spending-boom-raising-lender-risks",
+        "description": "The five biggest US hyperscalers and CoreWeave Inc. are expected to spend more than $1 trillion in 2027, increasing their reliance on debt and raising risks for lenders financing the artificial intelligence boom, according to Moody’s Ratings.",
+        "published": "2026-11-30T23:52:42.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "coreweave",
+          "artificial intelligence"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Greater Zurich: A frontier lab for physical AI",
         "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
         "description": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
@@ -646,6 +1471,38 @@
         "matchedKeywords": [
           "mistral",
           "ceo"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google is adding a new way to opt out of its AI training programs",
+        "link": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
+        "description": "Keep your search history without giving Google yet more data.",
+        "published": "2026-11-30T20:57:05.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/l-intro-1796072158.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google Search will let you opt out of AI training while keeping your history",
+        "link": "https://www.androidauthority.com/google-search-ai-training-opt-out-3741373/",
+        "description": "You’ll soon be able to block Google’s AI training while keeping Search history on.",
+        "published": "2026-11-30T18:13:53.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2025/05/google-ai-mode-vs-google-search-hero-photo-4-scaled.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
         ],
         "category": "ai"
       },
@@ -674,22 +1531,6 @@
         "sourceKey": "9to5mac",
         "priority": 2,
         "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/siri-ai.webp?w=1600",
-        "baseScore": 4,
-        "relevanceScore": 4,
-        "matchedKeywords": [
-          "apple"
-        ],
-        "category": "ai"
-      },
-      {
-        "title": "Apple Announces News Publisher Deals to Improve Siri AI Answers",
-        "link": "https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai/",
-        "description": "Apple today announced commercial agreements with news publishers that will let Siri AI draw on their journalism when answering users' questions. The partnerships cover older reporting as well as breaking news, giving ‌Siri‌ more material to consult when responding to questions about current events. Answers will link to the reporting they draw from, so users can visit the publications to read more. Participants include the Associated Press, BBC, CNN, The Atlantic, The Guardian, The Washington Pos",
-        "published": "2026-11-30T14:12:47.000Z",
-        "source": "MacRumors",
-        "sourceKey": "macrumors",
-        "priority": 2,
-        "image": "https://images.macrumors.com/article-new/2026/11/Siri-AI-Icon.jpeg",
         "baseScore": 4,
         "relevanceScore": 4,
         "matchedKeywords": [
@@ -744,6 +1585,22 @@
         "matchedKeywords": [
           "breakthrough",
           "artificial intelligence"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+        "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+        "description": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+        "published": "2026-11-30T17:00:00.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "google"
         ],
         "category": "ai"
       },
@@ -847,6 +1704,252 @@
           "merger"
         ],
         "category": "ev_autonomous"
+      },
+      {
+        "title": "Tesla Full Self-Driving v15.0.1: the good and the bad",
+        "link": "https://www.teslarati.com/tesla-full-self-driving-v15-good-bad-review/",
+        "description": "Tesla Full Self-Driving version 15 has been out for a couple weeks now, and there is enough information out there from others, along with my own personal experiences, that shows the suite has some good and some bad tendencies. However, it is important to note that early versions of major FSD releases are usually pretty […] The post Tesla Full Self-Driving v15.0.1: the good and the bad appeared first on TESLARATI.",
+        "published": "2026-11-30T16:55:52.000Z",
+        "source": "Teslarati",
+        "sourceKey": "teslarati",
+        "priority": 3,
+        "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "tesla",
+          "self-driving"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "BYD's Price War Has Arrived In Europe",
+        "link": "https://insideevs.com/news/817276/byd-price-war-europe-50/",
+        "description": "BYD turned November into a giant Black Friday sale, discounting cars sold in Europe by up to 50%.",
+        "published": "2026-11-30T21:34:07.000Z",
+        "source": "InsideEVs",
+        "sourceKey": "insideevs",
+        "priority": 2,
+        "image": "https://cdn.motor1.com/images/mgl/OoZ0ge/s3/new-byd-seagull.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "byd"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+        "link": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+        "description": "Half off an electric vehicle for Black Friday? BYD took advantage of the opportunity, offering up to nearly 50% off vehicles in Germany. more…",
+        "published": "2026-11-30T17:33:32.000Z",
+        "source": "Electrek",
+        "sourceKey": "electrek",
+        "priority": 2,
+        "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/BYD-Black-Friday-discounts-50.jpeg?quality=82&#038;strip=all&#038;w=1400",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "byd"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Waymo Is Trying To Find Whoever Left a Loaded Gun in One of Its Cars",
+        "link": "https://www.404media.co/waymo-is-trying-to-find-whoever-left-a-loaded-gun-in-one-of-its-cars/",
+        "description": "A man in San Fransisco discovered he was riding in the backseat of his automated taxi with a loaded handgun.",
+        "published": "2026-11-30T17:20:06.000Z",
+        "source": "404 Media",
+        "sourceKey": "404media",
+        "priority": 2,
+        "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/photo-1735402856128-2baadb82f2d3.jpeg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "waymo"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
+        "link": "https://insideevs.com/news/816475/tesla-model-y-maintenance-guide-schedule/",
+        "description": "The world’s best-selling electric crossover needs a lot less maintenance than a comparable gas car. But it still needs some attention.",
+        "published": "2026-11-30T17:00:00.000Z",
+        "source": "InsideEVs",
+        "sourceKey": "insideevs",
+        "priority": 2,
+        "image": "https://cdn.motor1.com/images/mgl/9qz91/s3/tesla-service.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Tesla Semi charging receipt highlights major energy cost edge over diesel",
+        "link": "https://www.teslarati.com/tesla-semi-charging-major-energy-cost-edge-over-diesel/",
+        "description": "A recent charging session at Tesla’s new Megacharger for Semi in Hodgkins, Illinois, delivered 734.48 kWh to a Tesla Semi for just $161.58, a flat rate of $0.22 per kWh. The receipt, shared publicly, offers one of the first clear looks at public Megacharger pricing for the production Semi as Tesla expands its dedicated truck […] The post Tesla Semi charging receipt highlights major energy cost edge over diesel appeared first on TESLARATI.",
+        "published": "2026-11-30T18:51:56.000Z",
+        "source": "Teslarati",
+        "sourceKey": "teslarati",
+        "priority": 3,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      }
+    ],
+    "crypto": [
+      {
+        "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+        "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+        "description": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said.",
+        "published": "2026-11-30T20:38:01.000Z",
+        "source": "CoinDesk",
+        "sourceKey": "coindesk",
+        "priority": 3,
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/097600320ce0236bbc342c014527badc709c73cc-651x488.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+        "baseScore": 17,
+        "relevanceScore": 17,
+        "matchedKeywords": [
+          "anthropic",
+          "claude",
+          "breakthrough",
+          "bitcoin",
+          "quantum computer"
+        ],
+        "category": "crypto"
+      },
+      {
+        "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
+        "link": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
+        "description": "The all-stock deal, which could close by year’s end and create a roughly $3.5 trillion entity, would consolidate Tesla’s and SpaceX’s combined 30,000-plus BTC.",
+        "published": "2026-11-30T18:48:50.000Z",
+        "source": "Decrypt",
+        "sourceKey": "decrypt",
+        "priority": 3,
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-4-gID_7.png@png",
+        "baseScore": 13,
+        "relevanceScore": 13,
+        "matchedKeywords": [
+          "tesla",
+          "spacex",
+          "merger",
+          "billion",
+          "bitcoin"
+        ],
+        "category": "crypto"
+      },
+      {
+        "title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
+        "link": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+        "description": "Applied cryptographer Nadim Kobeissi says Anthropic’s forthcoming cryptanalysis result is real and “very significant,” but doesn’t involve RSA or threaten Bitcoin or Ethereum as they’re deployed today.",
+        "published": "2026-11-30T16:36:27.000Z",
+        "source": "Decrypt",
+        "sourceKey": "decrypt",
+        "priority": 3,
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png@png",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "anthropic",
+          "breakthrough",
+          "bitcoin"
+        ],
+        "category": "crypto"
+      },
+      {
+        "title": "Coinbase Sees No Immediate Crypto Threat From AI Breakthrough",
+        "link": "https://www.theinformation.com/briefings/coinbase-sees-immediate-crypto-threat-ai-breakthrough",
+        "description": "Coinbase, the biggest U.S. crypto exchange, said it currently doesn’t believe that there’s an artificial intelligence breakthrough that poses an immediate threat to crypto security. In a blog Saturday, the company said it has “deep connectivity across AI and cryptography” and has seen no ...",
+        "published": "2026-11-30T18:50:08.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "coinbase",
+          "breakthrough",
+          "artificial intelligence"
+        ],
+        "category": "crypto"
+      },
+      {
+        "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
+        "link": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
+        "description": "Cryptographer Nadim Kobeissi said Anthropic's upcoming cryptanalytic result does not appear to affect Bitcoin or Ethereum as deployed today.",
+        "published": "2026-11-30T14:18:05.000Z",
+        "source": "The Block",
+        "sourceKey": "theblock",
+        "priority": 3,
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2297777280-scaled-e1796047628916.jpg",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "anthropic",
+          "bitcoin"
+        ],
+        "category": "crypto"
+      },
+      {
+        "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
+        "link": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
+        "description": "Bitcoin is hovering near $60,000 after a 23% monthly drop, as analysts see stabilization rather than a confirmed reversal.",
+        "published": "2026-11-30T12:42:26.000Z",
+        "source": "Decrypt",
+        "sourceKey": "decrypt",
+        "priority": 3,
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/brian-armstrong-coinbase-decrypt-style-2-gID_7.png@png",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "coinbase",
+          "ceo",
+          "bitcoin"
+        ],
+        "category": "crypto"
+      },
+      {
+        "title": "Live updates: Bitcoin slips below $59,000, eyeing almost a 25% loss for November",
+        "link": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
+        "description": "CoreWeave, Cipher Digital and IREN each rose about 2% ahead of the U.S. open, while Nvidia fell 2%.",
+        "published": "2026-11-30T12:10:44.000Z",
+        "source": "CoinDesk",
+        "sourceKey": "coindesk",
+        "priority": 3,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "bitcoin",
+          "nvidia",
+          "coreweave"
+        ],
+        "category": "crypto"
+      },
+      {
+        "title": "Bitcoin is down 23% in November, trading at ~$59,600 and wiping out $350B+ in market value, its steepest fall since June 2022, as institutional sentiment sours",
+        "link": "https://www.techmeme.com/261130/p24#a261130p24",
+        "description": "Bitcoin is down 23% in November, trading at ~$59,600 and wiping out $350B+ in market value, its steepest fall since June 2022, as institutional sentiment sours — Bitcoin headed for its biggest monthly decline in four years, wiping out more than $350 billion in market value in November …",
+        "published": "2026-11-30T14:30:00.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261130/i24.jpg",
+        "via": "Bloomberg",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "bitcoin",
+          "billion"
+        ],
+        "category": "crypto"
       }
     ],
     "regulation": [
@@ -870,6 +1973,24 @@
         "category": "regulation"
       },
       {
+        "title": "Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving",
+        "link": "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/",
+        "description": "Apple is escalating its legal battle against OpenAI, filing a proposed amended complaint on Monday. In the filing, Apple alleges that Tang Tan, OpenAI’s hardware chief, used Migration Assistant to copy tens of thousands of confidential files and his entire Apple work email account to a personal MacBook Air shortly before he left the company in 2024. Apple says court-ordered discovery helped its forensic expert identify several hundred confidential files that Tan accessed after he left. more…",
+        "published": "2026-11-30T23:20:11.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/apple-openai.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 12,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "apple",
+          "openai",
+          "lawsuit"
+        ],
+        "category": "regulation"
+      },
+      {
         "title": "Meta maakt illegale content melden op Facebook en Instagram simpeler na EU-druk",
         "link": "https://tweakers.net/nieuws/255066/meta-maakt-illegale-content-melden-op-facebook-en-instagram-simpeler-na-eu-druk.html",
         "description": "Meta maakt het voor gebruikers makkelijker om illegale content op Facebook en Instagram te melden. Straks kan dat met twee klikken in plaats van elf tot twintig. Dit is een van de verbeteringen die Meta binnen vier maanden doorvoert na druk van de Europese Unie vanwege de Digital Services Act (DSA).",
@@ -886,6 +2007,32 @@
           "instagram"
         ],
         "category": "regulation"
+      },
+      {
+        "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+        "description": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The compliance exec will report to both the CEO and the board of directors, while the other two report to the CEO, who still has",
+        "published": "2026-11-30T15:03:11.000Z",
+        "source": "The Verge",
+        "sourceKey": "theverge",
+        "priority": 1,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25835739/STKP210_JENSEN_HUANG_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "baseScore": 10,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang",
+          "chip",
+          "ceo"
+        ],
+        "category": "regulation",
+        "alsoIn": [
+          {
+            "source": "CNBC",
+            "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+            "link": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+          }
+        ]
       },
       {
         "title": "Dario Amodei releases a new \"pacing the frontier\" essay, urging Congress to pass laws on risk assessments and preventing full RSI, and details Anthropic's moves (Dario Amodei)",
@@ -905,14 +2052,32 @@
         "category": "regulation"
       },
       {
-        "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-        "description": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The compliance exec will report to both the CEO and the board of directors, while the other two report to the CEO, who still has",
-        "published": "2026-11-30T15:03:11.000Z",
-        "source": "The Verge",
-        "sourceKey": "theverge",
+        "title": "Apple responds to UK's authorities over opening its NFC payments to other competitors",
+        "link": "https://www.gsmarena.com/apple_responds_to_uks_authorities_over_opening_its_nfc_payments_to_other_competitors-news-75703.php",
+        "description": "After the EU forced Apple to open up its NFC payment system to third-party banking apps, the UK's Competition and Markets Authority (CMA) is trying to do the same. And unsurprisingly, Apple is trying the same exact argument against these demands as it did with the European Commission. The CMA argues that Apple's rules and fees restrict third-party services from using the NFC technology on modern iPhones to provide payment services, which in turn is an antitrust practice. Apple responded by sayin",
+        "published": "2026-11-30T21:31:02.000Z",
+        "source": "GSMArena",
+        "sourceKey": "gsmarena",
+        "priority": 3,
+        "image": "https://fdn.gsmarena.com/imgroot/news/24/08/apple-opens-up-iphone-nfc-ios-18-1/-184x111/gsmarena_000.jpg",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "apple",
+          "antitrust",
+          "european commission"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Nvidia Adds Three Compliance and Security Roles That Report To Huang",
+        "link": "https://www.theinformation.com/briefings/nvidia-adds-three-compliance-security-roles-report-huang",
+        "description": "Nvidia said Monday it is adding three compliance and security executive roles reporting to CEO Jensen Huang, as U.S. prosecutors, regulators and Congress probe how the company’s chips ended up in the hands of Chinese AI developers that weren’t supposed to get them. Nvidia did not previously have ...",
+        "published": "2026-11-30T18:23:25.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
         "priority": 1,
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25835739/STKP210_JENSEN_HUANG_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "image": null,
         "baseScore": 10,
         "relevanceScore": 10,
         "matchedKeywords": [
@@ -956,6 +2121,23 @@
           "nvidia",
           "jensen huang",
           "chip"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+        "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+        "description": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
+        "published": "2026-11-30T18:28:09.000Z",
+        "source": "Ars Technica",
+        "sourceKey": "arstechnica",
+        "priority": 1,
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2299645290-1024x648.jpg",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang"
         ],
         "category": "regulation"
       },
@@ -1029,6 +2211,23 @@
         "category": "regulation"
       },
       {
+        "title": "Perplexity hit with class action lawsuit over Comet browser's privacy lapse",
+        "link": "https://www.engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse/",
+        "description": "The legal action revolves around the effectiveness of Comet's Browsing History Access Setting toggle.",
+        "published": "2026-11-30T19:33:48.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/perplexity-hit-with-class-action-lawsuit-over-comet-browsers-privacy-lapse/l-intro-1796067175.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "perplexity",
+          "lawsuit"
+        ],
+        "category": "regulation"
+      },
+      {
         "title": "5 web browser alternatives for those looking to ditch Google Chrome",
         "link": "https://www.engadget.com/2326537/ditch-google-chrome-web-browser-alternatives/",
         "description": "Find a Google Chrome alternative with better privacy, fewer distractions or more customization. Compare five options to find the right fit for your needs.",
@@ -1094,6 +2293,90 @@
           "jensen huang",
           "satya nadella",
           "lisa su"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Stocks Rally as Anthropic Rebounds & AI Optimism Returns",
+        "link": "https://www.bloomberg.com/news/videos/2026-11-30/the-close-11-30-2026-video",
+        "description": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are RockCreek Founder & CEO Afsaneh Beschloss, Bloomingdale’s CEO Olivier Bron, Klaviyo CEO & Co-Founder Andrew Bialecki, Shopify President Harley Finkelstein, Interactive Brokers Chief Strategist Steve Sosnick, Bokeh Capital Partners Founder & CIO Kim Forrest, NFIB Executive Director, Research Center Holly Wade, & Caddix CEO & Founder Jac",
+        "published": "2026-11-30T22:56:48.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "anthropic",
+          "ceo"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
+        "link": "https://www.cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html",
+        "description": "The rebound in Anthropic shares changes everything for the AI trade, CNBC's Jim Cramer said Monday.",
+        "published": "2026-11-30T23:27:29.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_top",
+        "priority": 1,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "anthropic"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Netflix taps seasoned WBD execs for new film label",
+        "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+        "description": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
+        "published": "2026-11-30T20:58:36.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_top",
+        "priority": 1,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "netflix",
+          "merger"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Automattic’s troubles continue with more layoffs, sources say",
+        "link": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+        "description": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+        "published": "2026-11-30T19:14:57.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "layoffs",
+          "layoff"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "How agents are reshaping software engineering",
+        "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+        "description": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+        "published": "2026-11-30T17:00:00.000Z",
+        "source": "Google",
+        "sourceKey": "google_blog",
+        "priority": 1,
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "google",
+          "gemini"
         ],
         "category": "business"
       },
@@ -1311,6 +2594,102 @@
         ]
       },
       {
+        "title": "Amazon will Nvidias KI-Beschleunigern Konkurrenz machen",
+        "link": "https://www.heise.de/news/Amazon-will-Nvidias-KI-Beschleunigern-Konkurrenz-machen-11543261.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "description": "AWS verkauft ab Ende 2027 eigene KI-Chips an externe Kunden. Um attraktiver zu werden, will das Unternehmen bei Software aufholen.",
+        "published": "2026-11-30T15:42:00.000Z",
+        "source": "heise online",
+        "sourceKey": "heise",
+        "priority": 2,
+        "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/0/7/7/9/about-amazon-hero-aws-trainium-3-2-8d6f7f7c6fd1095b.jpeg",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "amazon",
+          "nvidia",
+          "aws",
+          "chip"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Tech, Media & Telecom Roundup: Market Talk",
+        "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-19f6bd7e?mod=rss_Technology",
+        "description": "Find insight on Nvidia, Anthropic, Broadcom and more in the latest Market Talks covering Technology, Media and Telecom.",
+        "published": "2026-11-30T22:04:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-84254232",
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "nvidia",
+          "anthropic",
+          "broadcom"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+        "link": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+        "description": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+        "published": "2026-11-30T20:59:55.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang",
+          "chipmaker",
+          "ceo"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "After Nvidia’s crisis, how high will the US chip wall against China go?",
+        "link": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go",
+        "description": "It took Jensen Huang 33 years to build US chipmaker Nvidia into the engine of the artificial intelligence age. Yet last month, the business empire he created nearly slipped from his grasp in just 11 days amid a spiralling series of espionage allegations, extramarital scandals and boardroom turmoil. The crisis has plunged the tech giant into a political storm as the very hardware behind Nvidia’s rise sits at the centre of a geopolitical flashpoint, caught between Beijing’s AI ambitions and...",
+        "published": "2026-11-30T22:00:17.000Z",
+        "source": "SCMP",
+        "sourceKey": "scmp_tech",
+        "priority": 2,
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/8f651533-ffba-4ad2-ad9e-34a53c9f1311_61d03b53.jpg?itok=etE9h26N&v=1796027923",
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "nvidia",
+          "chip",
+          "jensen huang",
+          "artificial intelligence",
+          "chipmaker"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
+        "link": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
+        "description": "The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.",
+        "published": "2026-11-30T22:19:34.000Z",
+        "source": "Decrypt",
+        "sourceKey": "decrypt",
+        "priority": 3,
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png",
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang",
+          "chip",
+          "chipmaker",
+          "ceo"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
         "link": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
         "description": "Jensen Huang prepares to face a series of congressional hearings.",
@@ -1365,6 +2744,62 @@
         "category": "chips_cloud"
       },
       {
+        "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+        "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+        "description": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
+        "published": "2026-11-30T22:02:52.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang",
+          "chip",
+          "ceo"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+        "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+        "description": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
+        "published": "2026-11-30T22:34:10.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang",
+          "ceo"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Filings show nearly a dozen ties between the Trump family and Nvidia, including investments in companies that partner with Nvidia and Trump's own Nvidia stock",
+        "link": "https://www.techmeme.com/261130/p48#a261130p48",
+        "description": "Filings show nearly a dozen ties between the Trump family and Nvidia, including investments in companies that partner with Nvidia and Trump's own Nvidia stock — The Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia, creating new concerns about conflicts of interest.",
+        "published": "2026-11-30T22:30:00.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261130/i48.jpg",
+        "via": "New York Times",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "nvidia",
+          "artificial intelligence",
+          "data center"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "Nuvacore, which is developing powerful, energy-efficient general-purpose CPUs to work alongside AI chips, is finalizing a $200M+ Series A at a $2.2B+ valuation",
         "link": "https://www.techmeme.com/261130/p18#a261130p18",
         "description": "Nuvacore, which is developing powerful, energy-efficient general-purpose CPUs to work alongside AI chips, is finalizing a $200M+ Series A at a $2.2B+ valuation — A group of chip industry veterans who left Apple to form Nuvia, which they sold to Qualcomm, is back with another startup.",
@@ -1385,6 +2820,41 @@
         "category": "chips_cloud"
       },
       {
+        "title": "Vor Anhörungen: Nvidia verspricht bessere Exportkontrollen",
+        "link": "https://www.heise.de/news/Vor-Anhoerungen-Nvidia-verspricht-bessere-Exportkontrollen-11543535.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "description": "Unmittelbar vor einer Befragung im US-Kongress ergreift Nvidia Maßnahmen für sein Exportgeschäft, auf die Jensen Huang in Washington verweisen kann.",
+        "published": "2026-11-30T17:37:00.000Z",
+        "source": "heise online",
+        "sourceKey": "heise",
+        "priority": 2,
+        "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/0/9/1/8/shutterstock_2470895321-a44039cb472a37c7.jpeg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "What to expect during AWS re:Invent: Join theCUBE Dec. 1–4",
+        "link": "https://siliconangle.com/2026/11/30/what-to-expect-during-aws-reinvent-join-thecube-awsreinvent/",
+        "description": "Production AI puts demands on enterprise systems that prototypes rarely expose. Putting an agent to work across an enterprise raises a different set of questions. Amazon Web Services Inc. has made it easier for enterprises to find and catalog AI agents and their tools across their AWS accounts. It has also enabled applications to query […] The post What to expect during AWS re:Invent: Join theCUBE Dec. 1–4 appeared first on SiliconANGLE.",
+        "published": "2026-11-30T16:10:55.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/AWS-reInvent-2026-hero-image.png",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "aws",
+          "amazon",
+          "ai agent"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "Montag: Humanoider Roboter von Samsung, VW-Elektroautos bald als Stromspeicher",
         "link": "https://www.heise.de/news/Montag-Humanoider-Roboter-von-Samsung-VW-Elektroautos-bald-als-Stromspeicher-11541956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
         "description": "Samsungs Haushaltsroboter zur CES + VW-Wallbox für bidirektionales Laden + Kritik an der ePA + Nvidia-GPUs in China + Abfluss von Kreditkartendaten mit WebRTC",
@@ -1399,6 +2869,40 @@
           "samsung",
           "nvidia",
           "gpu"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Nvidia Chip Demand Tested by Unsold Servers, Falling Rental Rates",
+        "link": "https://www.theinformation.com/articles/nvidias-next-test-servers-pile-up-rental-rates-slide",
+        "description": "For the past few years, the assumption of insatiable demand for Nvidia’s advanced chips—and the computing power they provide—has underpinned a massive global build-out of AI infrastructure. But in recent weeks, a sudden overhang of supply has been putting that assumption to the test. Sellers of servers powered by graphics processing units are scrambling to offload inventory, offering faster delivery and lower prices in recent days, according to executives at cloud providers who have received suc",
+        "published": "2026-11-30T17:47:04.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "nvidia",
+          "chip"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+        "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+        "description": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+        "published": "2026-11-30T16:15:45.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "nvidia",
+          "chip"
         ],
         "category": "chips_cloud"
       },
@@ -1439,6 +2943,56 @@
         "category": "chips_cloud"
       },
       {
+        "title": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
+        "link": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
+        "description": "GPUzilla to require inventory monitoring for non-US neoclouds, bolster compliance oversight",
+        "published": "2026-11-30T19:58:00.000Z",
+        "source": "The Register",
+        "sourceKey": "theregister",
+        "priority": 2,
+        "image": "https://image.theregister.com/?imageId=5309407&width=800",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "nvidia",
+          "chip",
+          "gpu"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+        "link": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+        "description": "NVIDIA today announced a massive AI infrastructure buildout in Israel, working with local and global partners Crusoe, Highrise AI, Nebius and SDS AI.",
+        "published": "2026-11-30T17:00:00.000Z",
+        "source": "NVIDIA",
+        "sourceKey": "nvidia_news",
+        "priority": 1,
+        "image": "https://iprsoftwaremedia.com/219/files/202611/94a03693ccd841c8528132ec01031a44/nv-ecosystem-reception-israel-paulo-guglielmini.png",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "nvidia"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+        "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+        "description": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+        "published": "2026-11-30T15:45:19.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "nvidia"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "Chip Startup Nuvacore Valued at $2.2 Billion in Fundraising Push",
         "link": "https://www.bloomberg.com/news/articles/2026-11-30/chip-startup-nuvacore-valued-at-2-2-billion-in-fundraising-push",
         "description": "AI chip startup Nuvacore said it raised more than $200 million from investors including Coatue Management and Arm Holdings Plc in a round that values the company at $2.2 billion and will help it complete product design and testing.",
@@ -1469,6 +3023,23 @@
         "relevanceScore": 5,
         "matchedKeywords": [
           "asml"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Save $400 on Apple Macbook Air 13 with M5 chip and 1TB of storage",
+        "link": "https://www.tomshardware.com/laptops/save-usd400-on-apple-macbook-air-13-with-m5-chip-high-end-config-offers-24-gb-of-unified-memory-and-1-tb-of-storage-for-usd1-399-99",
+        "description": "Grab a high-end MacBook Air 13 config with the M5 chip, 24 GB of unified memory, and 1 TB of storage for $400 off.",
+        "published": "2026-11-30T19:25:53.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/QNatkfe5Ei67Q9vmpwwRPd-1920-80.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "apple",
+          "chip"
         ],
         "category": "chips_cloud"
       },
@@ -1524,6 +3095,58 @@
         "category": "chips_cloud"
       },
       {
+        "title": "AI-optimized processor startup Nuvacore to raise $200M+ in funding",
+        "link": "https://siliconangle.com/2026/11/30/ai-optimized-processor-startup-nuvacore-to-raise-200m-in-funding/",
+        "description": "Nuvacore Inc., a startup that develops central processing units for data centers, is finalizing a funding round set to be worth more than $200 million. Coatue is leading the Series A investment. Nuvacore stated today that Arm Holdings plc is expected to participate as well. According to the company, the round is expected to value […] The post AI-optimized processor startup Nuvacore to raise $200M+ in funding appeared first on SiliconANGLE.",
+        "published": "2026-11-30T23:52:50.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/Nuvacore.png",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "arm holdings",
+          "data center",
+          "funding round"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "For their next big CPU, Nuvacore's founders are putting the ISA on back burner",
+        "link": "https://www.theregister.com/systems/2026/11/30/nuvacore-200m-funding-round-putting-isa-on-the-back-burner/5313515",
+        "description": "Veterans of Apple, Nuvia, and Qualcomm are flipping the script on CPU development with a 'core-first' approach",
+        "published": "2026-11-30T23:07:44.000Z",
+        "source": "The Register",
+        "sourceKey": "theregister",
+        "priority": 2,
+        "image": "https://image.theregister.com/?imageId=5313520&width=800",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple",
+          "qualcomm"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Nederlands bedrijf verkoopt kantoorsuite op basis van Franse overheidssoftware",
+        "link": "https://tweakers.net/nieuws/255072/nederlands-bedrijf-verkoopt-kantoorsuite-op-basis-van-franse-overheidssoftware.html",
+        "description": "Het Nederlandse mosa.cloud introduceerde deze zomer een kantoorsoftwarepakket op basis van LaSuite, opensourcesoftware van de Franse overheid. Voor zover bekend is mosa.cloud de eerste Nederlandse partij die een eigen versie van de Franse software aan bedrijven verkoopt. De software wordt in Finland gehost en moet een alternatief voor Microsoft 365 en Google Workspace zijn.",
+        "published": "2026-11-30T19:59:44.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
+        "priority": 2,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google",
+          "microsoft"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "AWS baut eigene Office-Apps für KI-Agenten",
         "link": "https://www.heise.de/news/AWS-baut-eigene-Office-Apps-fuer-KI-Agenten-11542936.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
         "description": "AWS erweitert Quick um Docs, Sheets und Slides. KI-Agenten arbeiten künftig direkt in Dokumenten mit und reagieren auf Datenänderungen.",
@@ -1536,6 +3159,40 @@
         "relevanceScore": 4,
         "matchedKeywords": [
           "aws"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "GMKtec EVO-X5 Pro Review 192GB AMD Gorgon Halo Arrives with 10GbE",
+        "link": "https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/",
+        "description": "We test our first AMD Gorgon Halo platform, the GMKtec EVO-X5 Pro brings the AMD Ryzen AI MAX+ 495 with dual 10GbE, USB4v2 and more The post GMKtec EVO-X5 Pro Review 192GB AMD Gorgon Halo Arrives with 10GbE appeared first on ServeTheHome.",
+        "published": "2026-11-30T23:00:43.000Z",
+        "source": "ServeTheHome",
+        "sourceKey": "servethehome",
+        "priority": 3,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "amd"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Cool Britannia: Chatting chips with UK Semiconductor Centre CEO Andy McLean",
+        "link": "https://www.datacenterdynamics.com/en/analysis/cool-britannia-chatting-chips-with-uk-semiconductor-centre-ceo-andy-mclean/",
+        "description": "Why the UKSC chief predicts a bright future for the country’s chip sector",
+        "published": "2026-11-30T17:00:54.000Z",
+        "source": "DataCenterDynamics",
+        "sourceKey": "dcd",
+        "priority": 2,
+        "image": "https://media.datacenterdynamics.com/media/images/Analog-075.e796c2d3.fill-750x500.jpg",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "semiconductor",
+          "chip",
+          "ceo"
         ],
         "category": "chips_cloud"
       },
@@ -1677,6 +3334,72 @@
         ]
       },
       {
+        "title": "Apple releases beta 3 for iPadOS 27.3, watchOS 27.3, and more",
+        "link": "https://9to5mac.com/2026/11/30/apple-releases-beta-3-for-ipados-27-3-watchos-27-3-and-more/",
+        "description": "Apple has just released new beta software for developers, with iPadOS 27.3 beta 3 and more rolling out now for testing. more…",
+        "published": "2026-11-30T21:33:47.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/ios-27-apple-product-devices-lineup-bg.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other",
+        "alsoIn": [
+          {
+            "source": "9to5Mac",
+            "title": "Apple releases iOS 27.3 beta 3 for iPhone",
+            "link": "https://9to5mac.com/2026/11/30/apple-releases-ios-27-3-beta-3-for-iphone/"
+          },
+          {
+            "source": "MacRumors",
+            "title": "Apple Releases Third watchOS 27.3, tvOS 27.3 and visionOS 27.3 Betas",
+            "link": "https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3/"
+          },
+          {
+            "source": "MacRumors",
+            "title": "Apple Releases Third Betas of iOS 27.3 and iPadOS 27.3",
+            "link": "https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3/"
+          },
+          {
+            "source": "9to5Mac",
+            "title": "Apple enables Siri AI on HomePod mini 2 with iOS 27.3 beta 3",
+            "link": "https://9to5mac.com/2026/11/30/apple-enables-siri-ai-on-homepod-mini-2-with-ios-27-3-beta-3/"
+          },
+          {
+            "source": "AppleInsider",
+            "title": "Siri AI now in beta on HomePod mini 2, Apple clarifies iPhone Duo face unlocks",
+            "link": "https://appleinsider.com/articles/26/11/30/siri-ai-now-in-beta-on-homepod-mini-2-apple-clarifies-iphone-duo-face-unlocks?utm_source=rss"
+          }
+        ]
+      },
+      {
+        "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
+        "link": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+        "description": "Today, Apple shared the most popular podcasts of 2026 with year-end charts.",
+        "published": "2026-11-30T15:59:04.228Z",
+        "source": "Apple Newsroom",
+        "sourceKey": "apple_news",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other",
+        "alsoIn": [
+          {
+            "source": "AppleInsider",
+            "title": "Apple Podcasts Replay shows which podcasts you played most in 2026",
+            "link": "https://appleinsider.com/articles/26/11/30/apple-podcasts-replay-shows-which-podcasts-you-played-most-in-2026?utm_source=rss"
+          }
+        ]
+      },
+      {
         "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
         "link": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
         "description": "Today, Apple Music debuted Replay ’26, introduced Replay All Time, and released its 2026 year-end charts.",
@@ -1723,6 +3446,23 @@
         ]
       },
       {
+        "title": "Belkin’s 3-in-1 Qi2.2 Samsung charging station drops to a record low",
+        "link": "https://www.androidauthority.com/belkin-qi2-2-3-in-1-samsung-charging-station-deal-3741319/",
+        "description": "Belkin's 25W three-in-one charging station for Samsung users is 34% off on Amazon, its lowest price yet.",
+        "published": "2026-11-30T16:25:34.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/Belkin-UltraCharge-3-in-1-Wireless-Charging-Station-Featured.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "samsung",
+          "amazon"
+        ],
+        "category": "other"
+      },
+      {
         "title": "UK may ban smart glasses as worldwide backlash continues ahead of Apple’s launch",
         "link": "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/",
         "description": "The UK government is considering calls to ban the use of smart glasses with cameras like Meta Ray-Ban after growing concern about abuse of the ability to film people without their knowledge. A growing number of organizations around the world have already banned the use of the devices, but it’s unclear whether next year’s Apple Glasses would be affected … more…",
@@ -1736,6 +3476,54 @@
         "matchedKeywords": [
           "apple",
           "meta"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Apple launches its first (RED) products in three years",
+        "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+        "description": "(RED) Apple products return for World AIDS day.",
+        "published": "2026-11-30T21:27:12.000Z",
+        "source": "Ars Technica",
+        "sourceKey": "arstechnica",
+        "priority": 1,
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Apple-RED-product-lineup-1152x648.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Google announces expansion of SMS verification to unlock suspended accounts",
+        "link": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+        "description": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
+        "published": "2026-11-30T17:39:34.000Z",
+        "source": "Ars Technica",
+        "sourceKey": "arstechnica",
+        "priority": 1,
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/google-logo-big-g-floating-1152x648.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
+        "link": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
+        "description": "After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions.",
+        "published": "2026-11-30T16:05:58.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "amazon"
         ],
         "category": "other"
       },
@@ -1772,6 +3560,183 @@
         "category": "other"
       },
       {
+        "title": "Apple's Spotlight can do a lot more than just search for apps",
+        "link": "https://www.engadget.com/2328187/apple-spotlight-search-capabilities/",
+        "description": "Spotlight can search the corners of your Apple devices quickly and fetch information online, all in one place.",
+        "published": "2026-11-30T23:30:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/apples-spotlight-can-do-a-lot-more-than-just-search-for-apps/l-intro-1795616655.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Status Pro X triple-driver earbuds are half price on Amazon",
+        "link": "https://www.androidauthority.com/status-pro-x-deal-3741438/",
+        "description": "Status Audio's triple-driver Pro X earbuds with LDAC are $150 off on Amazon, their lowest price yet.",
+        "published": "2026-11-30T21:10:10.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/Status-Pro-X-SoundGuys.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "amazon"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "JMGO’s N1S 4K triple laser projector hits a record-low $629",
+        "link": "https://www.androidauthority.com/jmgo-n1s-projector-deal-3741434/",
+        "description": "JMGO's 4K triple laser N1S projector with Google TV is $200 off on Amazon, its lowest price yet.",
+        "published": "2026-11-30T20:56:39.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/JMGO-N1S-4K-Smart-Portable-Projector-Featured.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google",
+          "amazon"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Google nimmt Abstand von umstrittener Richtlinie zum KI-Training",
+        "link": "https://www.heise.de/news/Google-rnimmt-Abstand-von-umstrittener-Richtlinie-zum-KI-Training-11543621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "description": "Der Suchmaschinenkonzern kündigt eine neue Einstellung an, die es Usern ermöglicht, ihren Suchverlauf aktiviert zu lassen, ohne damit KI-Modelle zu trainieren.",
+        "published": "2026-11-30T20:37:00.000Z",
+        "source": "heise online",
+        "sourceKey": "heise",
+        "priority": 2,
+        "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/0/9/6/1/shutterstock_1612871302-37918cece92fd4d9.jpeg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Wine gets native Apple Silicon support for all of your Windows emulation needs",
+        "link": "https://www.engadget.com/2331352/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs/",
+        "description": "This should improve performance, as it will no longer require Rosetta 2.",
+        "published": "2026-11-30T19:31:06.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs/l-intro-1796066990.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Five useful features you will only find on Apple devices",
+        "link": "https://www.engadget.com/2328000/apple-devices-exclusive-features/",
+        "description": "One of Apple's biggest strengths is how well all its products work with each other.",
+        "published": "2026-11-30T19:00:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/five-useful-features-you-will-only-find-on-apple-devices/l-intro-1795618416.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Amazon wants you to forget it killed its last office suite so you’ll try its new office suite",
+        "link": "https://www.theregister.com/saas/2026/11/30/amazon-wants-you-to-forget-it-killed-its-last-office-suite-so-youll-try-its-new-office-suite/5313451",
+        "description": "This time, Charlie Brown will actually get to kick the football",
+        "published": "2026-11-30T18:59:00.000Z",
+        "source": "The Register",
+        "sourceKey": "theregister",
+        "priority": 2,
+        "image": "https://image.theregister.com/?imageId=5313454&width=800",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "amazon"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Amazon Connect Customer aims to fix complex problems now, rather than putting customers on hold",
+        "link": "https://siliconangle.com/2026/11/30/with-new-updates-amazon-connect-customer-aims-to-fix-complex-problems-now-rather-than-putting-customers-on-hold/",
+        "description": "If there’s one thing that everyone agrees they hate, it’s the prospect of having to call a customer service hotline, explain their problem, only to be put on hold and eventually told that someone will get back to them, leaving them to wait and wonder if it will ever be resolved. It’s an annoyance that […] The post Amazon Connect Customer aims to fix complex problems now, rather than putting customers on hold appeared first on SiliconANGLE.",
+        "published": "2026-11-30T17:00:10.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/Screenshot-from-2026-11-30-09-28-59.png",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "amazon"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Apple Podcasts Now Has Its Own Year-End Replay",
+        "link": "https://www.macrumors.com/2026/11/30/apple-podcasts-replay/",
+        "description": "Apple today launched Apple Podcasts Replay, letting users see which shows and podcast categories they spent the year listening to and watching. In its announcement, Apple explained that Replay displays each user's results on cards that fill the screen, just like it does in Apple Music. Users can share individual highlights, such as their favorite shows and categories, or an overall summary of their year. support document with more information about the feature. Apple also published its annual po",
+        "published": "2026-11-30T16:32:23.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2026/11/apple-podcasts-replay-2026.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Apple Podcasts launches Replay 2026, its first-ever listening recap",
+        "link": "https://9to5mac.com/2026/11/30/apple-podcasts-launches-replay-2026-its-first-ever-listening-recap/",
+        "description": "Today Apple Music Replay debuted, and for the first time, Apple Podcasts has launched its own Replay feature too. Here are the details. more…",
+        "published": "2026-11-30T16:24:10.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/apple-podcasts-replay-2026.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Apple Music's Most Popular Song in 2026 Revealed",
+        "link": "https://www.macrumors.com/2026/11/30/apple-music-most-popular-song-in-2026/",
+        "description": "Apple today released year-end charts for Apple Music and Shazam. Apple said country singer Ella Langley's \"Choosin' Texas\" was 2026's most popular song on Apple Music, at least through November 11, with the company noting that the song spent more than 50 days atop Apple Music's Daily Top 100: Global chart this year. Tag: Apple Music This article, \"Apple Music's Most Popular Song in 2026 Revealed\" first appeared on MacRumors.com Discuss this article in our forums",
+        "published": "2026-11-30T16:19:03.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2026/10/apple-music-new-logo-red.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other"
+      },
+      {
         "title": "Apple Pay Supporting the Fight Against AIDS This Week",
         "link": "https://www.macrumors.com/2026/11/30/apple-pay-global-fund-donations/",
         "description": "Apple has announced that it will again donate $5 to the Global Fund to Fight AIDS, Tuberculosis and Malaria for every purchase made using Apple Pay on Apple.com, through the Apple Store app, or at an Apple Store in the U.S. and many other countries from today through December 4. Apple's donation this year will be capped at $3 million. The Global Fund is a public-private partnership that aims to combat diseases such as HIV/AIDS, tuberculosis, and malaria throughout the developing world. Apple say",
@@ -1784,6 +3749,22 @@
         "relevanceScore": 4,
         "matchedKeywords": [
           "apple"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Microsoft keeps Agent Framework offline after malware mess",
+        "link": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
+        "description": "Credential-stealing PyPI releases trigger cleanup warnings, but there's still no timetable for restoring repo access",
+        "published": "2026-11-30T14:45:00.000Z",
+        "source": "The Register",
+        "sourceKey": "theregister",
+        "priority": 2,
+        "image": "https://image.theregister.com/?imageId=5274310&width=800",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "microsoft"
         ],
         "category": "other"
       },
@@ -2056,6 +4037,30 @@
         ]
       },
       {
+        "title": "Amazon's $599 MacBook Neo deal ends on Cyber Monday",
+        "link": "https://appleinsider.com/articles/26/11/30/amazons-599-macbook-neo-deal-ends-on-cyber-monday?utm_source=rss",
+        "description": "Amazon's $599 MacBook Neo deal has been a popular choice over the Black Friday weekend. But act fast, as the $100 discount ends on Cyber Monday. Save $100 on Apple's MacBook Neo for Cyber Monday. With the $100 discount ending on Cyber Monday, now is the time to pick up Apple's 256GB MacBook Neo for $599 at Amazon. All four colors are eligible for the reduced price, but inventory is extremely limited. Buy 256GB MacBook Neo for $599 Continue Reading on AppleInsider | Discuss on our Forums",
+        "published": "2026-11-30T04:50:21.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70055-147664-macbook-neo-cyber-monday-deal-xl.jpg",
+        "baseScore": 6,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "amazon",
+          "apple"
+        ],
+        "category": "devices",
+        "alsoIn": [
+          {
+            "source": "Android Authority",
+            "title": "Apple’s MacBook Neo drops to $599 for Cyber Monday",
+            "link": "https://www.androidauthority.com/macbook-neo-deal-3741435/"
+          }
+        ]
+      },
+      {
         "title": "Samsung quietly ends free screen protector replacements for its foldables in the US",
         "link": "https://www.androidauthority.com/samsung-galaxy-z-screen-protector-replacement-promo-ends-3741162/",
         "description": "Even the latest Galaxy Z Flip 8 and Fold 8 series users won't get free screen protector replacements.",
@@ -2131,18 +4136,281 @@
         ]
       },
       {
-        "title": "Amazon's $599 MacBook Neo deal ends on Cyber Monday",
-        "link": "https://appleinsider.com/articles/26/11/30/amazons-599-macbook-neo-deal-ends-on-cyber-monday?utm_source=rss",
-        "description": "Amazon's $599 MacBook Neo deal has been a popular choice over the Black Friday weekend. But act fast, as the $100 discount ends on Cyber Monday. Save $100 on Apple's MacBook Neo for Cyber Monday. With the $100 discount ending on Cyber Monday, now is the time to pick up Apple's 256GB MacBook Neo for $599 at Amazon. All four colors are eligible for the reduced price, but inventory is extremely limited. Buy 256GB MacBook Neo for $599 Continue Reading on AppleInsider | Discuss on our Forums",
-        "published": "2026-11-30T04:50:21.000Z",
-        "source": "AppleInsider",
-        "sourceKey": "appleinsider",
+        "title": "Samsung’s Galaxy Tab S10 FE drops to $349.99, S Pen included",
+        "link": "https://www.androidauthority.com/galaxy-tab-s10-fe-cyber-monday-deal-3741432/",
+        "description": "Samsung's IP68-rated Galaxy Tab S10 FE is $200 off on Amazon, its lowest price in almost a year.",
+        "published": "2026-11-30T20:34:11.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
         "priority": 2,
-        "image": "https://media.appleinsider.com/gallery/70055-147664-macbook-neo-cyber-monday-deal-xl.jpg",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2025/05/Samsung-Galaxy-Tab-S10-FE-with-S-Pen.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "samsung",
+          "amazon"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "AirPods Max 2 fall to a record-low $399 on Amazon",
+        "link": "https://www.androidauthority.com/airpods-max-2-record-low-deal-3741437/",
+        "description": "Apple's AirPods Max 2 are $150 off on Amazon, $20 less than last week's deal and their lowest price yet.",
+        "published": "2026-11-30T19:37:07.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/08/Apple-AirPods-Max-2-SoundGuys-scaled.jpg",
         "baseScore": 6,
         "relevanceScore": 6,
         "matchedKeywords": [
           "amazon",
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Save $170 on the 256GB Samsung Galaxy A57 for Cyber Monday",
+        "link": "https://www.androidauthority.com/samsung-galaxy-a57-deal-cyber-monday-3741378/",
+        "description": "Samsung's 256GB Galaxy A57 is $170 off on Amazon, its lowest price in three months.",
+        "published": "2026-11-30T18:53:33.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/04/Samsung-Galaxy-A57-back.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "samsung",
+          "amazon"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Government Malware Was Just Sitting on the Apple App Store for Months",
+        "link": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
+        "description": "Researchers found what they call “UltraMob,” a piece of government malware, on the Apple App Store. It could turn on a phone’s mic, track its location, and in some cases access WhatsApp chats.",
+        "published": "2026-11-30T17:30:00.000Z",
+        "source": "404 Media",
+        "sourceKey": "404media",
+        "priority": 2,
+        "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/11/VIENNA_POLICE_VIENNA_26331516295218.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "apple",
+          "whatsapp"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Cellular Apple Watch Series 12 drops $99 to a record low",
+        "link": "https://www.androidauthority.com/apple-watch-series-12-cellular-deal-3741322/",
+        "description": "The 42mm Apple Watch Series 12 with cellular is 20% off, its lowest price yet on Amazon.",
+        "published": "2026-11-30T16:50:05.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/Apple-Watch-Series-12_12.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "apple",
+          "amazon"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "PSA: Apple’s Black Friday Shopping Event ends tonight",
+        "link": "https://9to5mac.com/2026/11/30/psa-apples-black-friday-shopping-event-ends-tonight/",
+        "description": "You have just a few more hours to take advantage of Apple’s Black Friday Event. You can score an Apple Gift Card of up to $300 when you buy an eligible Apple device. The event kicked off on Friday, and it wraps up tonight at 11:59 p.m. PT. Apple’s promo, of course, comes as the Apple deals with cash discounts continue on Amazon. M5 MacBook Air Up to $400 off Apple Studio Display $1,399 (Reg. $1,599) Apple Watch Series 12 from $299 (Reg. $399) Single AirTag 2 $18 (Reg. $29) AirPods Pro 3 $149 (Re",
+        "published": "2026-11-30T15:32:52.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/apple-black-friday-sale.jpeg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "apple",
+          "amazon"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Apple Calendar users are getting two new features with iOS 27.3",
+        "link": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
+        "description": "The update moves Calendar's main buttons and expands what Siri AI can do with it.",
+        "published": "2026-11-30T21:00:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/apple-calendar-users-are-getting-two-new-features-with-ios-27-3/l-intro-1795622010.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Samsung Cloud backups are getting ready to support upcoming Android laptops",
+        "link": "https://www.androidauthority.com/samsung-cloud-backups-laptops-3741452/",
+        "description": "Samsung seems to be preparing to extend Cloud backups to rumored \"Origin\" laptops.",
+        "published": "2026-11-30T20:56:23.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2019/10/Samsung-Galaxy-Book-Ion-laying-flat-3.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Apple reportedly moves away from unit replacements for cracked iPhone Duo displays",
+        "link": "https://9to5mac.com/2026/11/30/apple-reportedly-moves-away-from-unit-replacements-for-cracked-iphone-duo-displays/",
+        "description": "With replacement parts now available to service providers, Apple is reportedly prioritizing repairs over whole-unit replacements for iPhone Duo devices affected by the inner display cracking issue. Here are the details. more…",
+        "published": "2026-11-30T19:58:44.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/iphone-duo-display-crack-issue.jpg?quality=82&#038;strip=all&#038;w=1500",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "This magnetic wallet for Google Pixel has Android Find Hub built in and actually fits all of your cards [Gallery]",
+        "link": "https://9to5google.com/2026/11/30/journey-loc8-android-find-hub-wallet-pixel/",
+        "description": "Find Hub trackers are everywhere now, with the wallet cards perhaps among the most useful because, after all, losing your wallet is everyone’s nightmare. Lately, though, I’ve been checking out the “LOC8” wallet from Journey, a magnetic wallet that has a Find Hub tracker baked in, and happens to fit my Pixel perfectly too. more…",
+        "published": "2026-11-30T19:30:00.000Z",
+        "source": "9to5Google",
+        "sourceKey": "9to5google",
+        "priority": 2,
+        "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/journey-loc8-wallet-pixel-1.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Samsung Galaxy S27 and S27 Plus could launch in Black, Blue, Light Pink, and White colors",
+        "link": "https://www.androidauthority.com/samsung-galaxy-s27-s27-plus-colors-leak-3741390/",
+        "description": "A familiar palette.",
+        "published": "2026-11-30T19:25:15.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/02/Samsung-Galaxy-S26-Ultra-white-stood-up-side-angle.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Samsung Galaxy phones could start warning you to back up data when they get wet",
+        "link": "https://www.androidauthority.com/samsung-water-backups-3741370/",
+        "description": "Your phone may be water-resistant, but that's not the same as waterproof.",
+        "published": "2026-11-30T19:22:37.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/04/Galaxy-S26-Ultra-rock-background-scaled.jpeg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Apple TV comedy from Ted Lasso creator hailed as ‘TV’s funniest show’ in return",
+        "link": "https://9to5mac.com/2026/11/30/apple-tv-comedy-from-ted-lasso-creator-hailed-as-tvs-funniest-show-in-return/",
+        "description": "Apple TV (now only $6.99 for Cyber Monday) debuts a new season of Bad Monkey this week from the co-creator of Ted Lasso and Shrinking, and critics call it a “must-see.” Here a roundup of the first reviews for Bad Monkey season 2. more…",
+        "published": "2026-11-30T18:52:27.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/12/bad-monkey-season-2.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "WhatsApp Drops Support for Older iPhones, Warns About Security Vulnerabilities",
+        "link": "https://www.macrumors.com/2026/11/30/whatsapp-drops-support-older-iphones/",
+        "description": "WhatsApp today ended support for iPhones running older versions of iOS. iOS 15.5 is now the earliest version of iOS WhatsApp supports, up from iOS 15.1. All iPhones that can run iOS 15.1 can also run iOS 15.5, so WhatsApp users on iOS 15.1 just need to update to iOS 15.5. The change affects the iPhone 6s, the iPhone 6s Plus, the first-generation iPhone Se, the iPhone 7, and the iPhone 7 Plus, all of which can't be upgraded past iOS 15.8.8. first announced plans to phase out some versions of iOS",
+        "published": "2026-11-30T18:31:33.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2026/05/Whatsapp-Feature.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "whatsapp"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "At just $249, Beats 360 are a great Cyber Monday alternative to AirPods Max 2",
+        "link": "https://appleinsider.com/articles/26/11/30/at-just-249-beats-360-are-a-great-cyber-monday-alternative-to-airpods-max-2?utm_source=rss",
+        "description": "The Beats 360 wireless ANC headphones are a Cyber Monday steal right now, with Amazon selling a pair for a new low of just $249 right now. That's more than $100 off their usual $350 retail price, with the black and cloud colors both available. Beats 360 are just $249 for Cyber Monday This limited-time $249 Beats 360 Cyber Monday deal makes them a compelling alternative to AirPods Max 2, despite Apple's over-ear headphones also benefiting from their own Cyber Monday deal. They're also down to the",
+        "published": "2026-11-30T17:48:19.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/69047-145623-beats360rvw-7-xl.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple",
+          "amazon"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Cyber Monday: AirPods Pro 3 for $149 (selling out quickly!), AirPods Max, more",
+        "link": "https://9to5mac.com/2026/11/30/cyber-monday-airpods-pro-3-for-149-selling-out-quickly-airpods-max-more/",
+        "description": "The official 2026 Amazon Cyber Monday main event is now live and loaded with brilliant Apple deals, from the crazy $400 price drops on M5 MacBook Air right through to MacBook Neo at $599 ($100 off), we are also tracking the best prices of the year on AirPods Pro 3 at $100 off and AirPods Max 2 at $150 off. Stock is a little bit touch and go right now on AirPods Pro 3, but you’ll want to get in there as fast as possible before the $100 price drop is gone for good (and check back shortly if it dis",
+        "published": "2026-11-30T15:59:13.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/iphone-18-pro-rc-airpods-pro-3.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple",
+          "amazon"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "GTA VI auf Apple Silicon: Projekt zeigt erste Erfolge",
+        "link": "https://www.heise.de/news/GTA-VI-auf-dem-Mac-Erste-Experimente-mit-mickriger-Framerate-11543313.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "description": "Ein Open-Source-Projekt bringt die Xbox-Version von GTA VI mittels Rosetta 2, CrossOver Wine und D3DMetal auf Apple-Silicon-Macs – spielbar ist es noch nicht.",
+        "published": "2026-11-30T15:46:00.000Z",
+        "source": "heise online",
+        "sourceKey": "heise",
+        "priority": 2,
+        "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/0/8/0/6/723353037-6aaefdbd-88fb-42c2-a9eb-2b19b298af6c-be42cc9db28af6d6.jpeg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
           "apple"
         ],
         "category": "devices"
@@ -2308,6 +4576,22 @@
         "category": "devices"
       },
       {
+        "title": "Apple introduces new Product (Red) device lineup",
+        "link": "https://www.gsmarena.com/apple_introduces_new_product_red_device_lineup_-news-75702.php",
+        "description": "Apple introduced its new Product (Red) collection today, which includes versions of the Watch Series 12, AirPods Max 2, AirPods Pro 3, HomePod mini 2 and AirTag FineWoven Key Ring. The new device lineup commemorates 20 years of partnership between Apple and (Red) and launches a day ahead of World AIDS Day (December 1). The charitable organization was founded by U2 frontman Bono alongside activist Bobby Shriver. The new Apple Watch Series 12 (Red) features a natural titanium case and (RED) engrav",
+        "published": "2026-11-30T17:33:02.000Z",
+        "source": "GSMArena",
+        "sourceKey": "gsmarena",
+        "priority": 3,
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/11/apple-product-red-lineup-2026/-184x111/gsmarena_00.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
         "title": "Google Pixel 11 vs. Pixel 10",
         "link": "https://www.gsmarena.com/pixel_11_vs_pixel_10_battery_camera_price_compared-news-75373.php",
         "description": "If you're looking for a relatively compact Android flagship, Google's Pixels are obvious contenders. The latest Pixel 11 brings several upgrades over the similar-looking Pixel 10, but the older model can now be found for considerably less. The difference can approach €300 if you're comparing the cheapest available versions, though it narrows substantially when matching their storage capacities. So are the Pixel 11's improvements worth paying extra for, or is last year's model still the smarter b",
@@ -2377,6 +4661,23 @@
         "category": "robotics"
       },
       {
+        "title": "Xpeng Says Robots Could Overtake Cars in Profits by Decade’s End",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-30/xpeng-says-robots-could-overtake-cars-in-profits-by-decade-s-end",
+        "description": "Xpeng Inc. expects its humanoid robot business to generate more profit than automotive operations within three to five years, Chief Executive Officer He Xiaopeng said, laying out an ambitious timeline for a technology that’s yet to be commercialized at scale.",
+        "published": "2026-11-30T23:00:00.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "humanoid robot",
+          "humanoid"
+        ],
+        "category": "robotics"
+      },
+      {
         "title": "China Curbs Some Humanoid Robot Exports Over Security Concerns",
         "link": "https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns",
         "description": "China plans to impose export controls on certain advanced robots with legs and related components and software, citing the need to safeguard national security.",
@@ -2392,82 +4693,61 @@
           "humanoid"
         ],
         "category": "robotics"
-      }
-    ],
-    "crypto": [
-      {
-        "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
-        "link": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
-        "description": "Cryptographer Nadim Kobeissi said Anthropic's upcoming cryptanalytic result does not appear to affect Bitcoin or Ethereum as deployed today.",
-        "published": "2026-11-30T14:18:05.000Z",
-        "source": "The Block",
-        "sourceKey": "theblock",
-        "priority": 3,
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2297777280-scaled-e1796047628916.jpg",
-        "baseScore": 8,
-        "relevanceScore": 8,
-        "matchedKeywords": [
-          "anthropic",
-          "bitcoin"
-        ],
-        "category": "crypto"
       },
       {
-        "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
-        "link": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
-        "description": "Bitcoin is hovering near $60,000 after a 23% monthly drop, as analysts see stabilization rather than a confirmed reversal.",
-        "published": "2026-11-30T12:42:26.000Z",
-        "source": "Decrypt",
-        "sourceKey": "decrypt",
-        "priority": 3,
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/brian-armstrong-coinbase-decrypt-style-2-gID_7.png@png",
-        "baseScore": 6,
-        "relevanceScore": 6,
-        "matchedKeywords": [
-          "coinbase",
-          "ceo",
-          "bitcoin"
-        ],
-        "category": "crypto"
-      },
-      {
-        "title": "Live updates: Bitcoin slips below $59,000, eyeing almost a 25% loss for November",
-        "link": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
-        "description": "CoreWeave, Cipher Digital and IREN each rose about 2% ahead of the U.S. open, while Nvidia fell 2%.",
-        "published": "2026-11-30T12:10:44.000Z",
-        "source": "CoinDesk",
-        "sourceKey": "coindesk",
-        "priority": 3,
-        "image": null,
-        "baseScore": 5,
-        "relevanceScore": 5,
-        "matchedKeywords": [
-          "bitcoin",
-          "nvidia",
-          "coreweave"
-        ],
-        "category": "crypto"
-      },
-      {
-        "title": "Bitcoin is down 23% in November, trading at ~$59,600 and wiping out $350B+ in market value, its steepest fall since June 2022, as institutional sentiment sours",
-        "link": "https://www.techmeme.com/261130/p24#a261130p24",
-        "description": "Bitcoin is down 23% in November, trading at ~$59,600 and wiping out $350B+ in market value, its steepest fall since June 2022, as institutional sentiment sours — Bitcoin headed for its biggest monthly decline in four years, wiping out more than $350 billion in market value in November …",
-        "published": "2026-11-30T14:30:00.000Z",
-        "source": "Techmeme",
-        "sourceKey": "techmeme",
+        "title": "China’s new export rules may block US access to robotics hardware",
+        "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+        "description": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+        "published": "2026-11-30T22:07:30.000Z",
+        "source": "Ars Technica",
+        "sourceKey": "arstechnica",
         "priority": 1,
-        "image": "http://www.techmeme.com/261130/i24.jpg",
-        "via": "Bloomberg",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
         "baseScore": 3,
         "relevanceScore": 3,
         "matchedKeywords": [
-          "bitcoin",
-          "billion"
+          "tesla"
         ],
-        "category": "crypto"
+        "category": "robotics"
       }
     ],
     "space": [
+      {
+        "title": "SpaceX to Use Bloom Energy Systems at Huge Texas Data Center",
+        "link": "https://www.bloomberg.com/news/articles/2026-11-30/spacex-to-use-bloom-energy-systems-at-massive-texas-data-center",
+        "description": "SpaceX plans to use Bloom Energy Corp. systems to power a $24 billion super-compute facility at the rocket company’s main hub in Texas, according to an air quality permit filed with a regulator in the state.",
+        "published": "2026-11-30T20:52:06.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "spacex",
+          "data center",
+          "billion"
+        ],
+        "category": "space"
+      },
+      {
+        "title": "SpaceX says it has 'no evidence' Iran used Starlink to attack US military bases",
+        "link": "https://www.space.com/space-exploration/satellites/spacex-says-it-has-no-evidence-iran-used-starlink-to-attack-us-military-bases",
+        "description": "A new report claims that Iran has been using SpaceX's Starlink satellites to support attacks against U.S. troops. But the company says there's no evidence of this.",
+        "published": "2026-11-30T19:31:59.000Z",
+        "source": "Space.com",
+        "sourceKey": "spacecom",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/aZJJ5cZpmHHXe6iWBKro9P-1920-80.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "spacex",
+          "starlink",
+          "satellite"
+        ],
+        "category": "space"
+      },
       {
         "title": "Trump spreekt eigen ministerie tegen: Iran gebruikte mogelijk Starlink",
         "link": "https://tweakers.net/nieuws/255054/trump-spreekt-eigen-ministerie-tegen-iran-gebruikte-mogelijk-starlink.html",
@@ -2519,8 +4799,56 @@
           "spacex"
         ],
         "category": "space"
+      },
+      {
+        "title": "SpaceX: Sorgen in Mexiko wegen Raketenstarts",
+        "link": "https://www.heise.de/news/SpaceX-Sorgen-in-Mexiko-wegen-Raketenstarts-11543640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "description": "Bis zu einer Million Satelliten will SpaceX von Texas aus ins All schießen. In Mexiko sorgt das für Bedenken. Dort gehen immer wieder Trümmerteile nieder.",
+        "published": "2026-11-30T21:17:00.000Z",
+        "source": "heise online",
+        "sourceKey": "heise",
+        "priority": 2,
+        "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/0/9/7/0/shutterstock_2768343379-e7ca847f220bc529.jpeg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "spacex"
+        ],
+        "category": "space"
+      },
+      {
+        "title": "SpaceX gives Cursor a new name and faster interface",
+        "link": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/",
+        "description": "SpaceX is renaming Cursor to Grok Build as it brings its AI coding tools under one brand. The change also comes with a faster desktop interface and an updated terminal app. more…",
+        "published": "2026-11-30T18:56:06.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/cursor.webp?w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "spacex"
+        ],
+        "category": "space"
+      },
+      {
+        "title": "SpaceX launches classified Space Force mission on 2nd leg of spaceflight doubleheader (video)",
+        "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader-video",
+        "description": "SpaceX launched a classified mission for the U.S. Space Force on Sunday night (Nov. 29), the company's second liftoff in less than 13 hours.",
+        "published": "2026-11-30T16:01:35.000Z",
+        "source": "Space.com",
+        "sourceKey": "spacecom",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/pZTVFZLUcJqhLV6JMiXdgh-1920-80.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "spacex"
+        ],
+        "category": "space"
       }
     ]
   },
-  "totalArticles": 127
+  "totalArticles": 257
 }
