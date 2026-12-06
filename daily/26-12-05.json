@@ -4,7 +4,7 @@
   "title": "Saturday, Dec 5",
   "dateRange": "December 5, 2026",
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T20:33:43.063Z",
+  "generatedAt": "2026-12-06T03:16:53.105Z",
   "highlights": [
     {
       "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
@@ -154,6 +154,23 @@
       "category": "ev_autonomous"
     },
     {
+      "title": "Anthropic and OpenAI Tighten Access to Research After Encryption Threat",
+      "link": "https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a?mod=rss_Technology",
+      "description": "The AI labs are accelerating a shift to new encryption standard and coordinating with U.S. officials after uncovering potential vulnerabilities in internet encryption.",
+      "published": "2026-12-05T21:28:00.000Z",
+      "source": "WSJ",
+      "sourceKey": "wsj_tech",
+      "priority": 1,
+      "image": "https://images.wsj.net/im-95056640",
+      "baseScore": 15,
+      "relevanceScore": 15,
+      "matchedKeywords": [
+        "openai",
+        "anthropic"
+      ],
+      "category": "ai"
+    },
+    {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
@@ -202,24 +219,6 @@
         "openai",
         "anthropic",
         "ai model"
-      ],
-      "category": "ai"
-    },
-    {
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-      "description": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
-      "published": "2026-12-05T17:56:00.000Z",
-      "source": "CoinDesk",
-      "sourceKey": "coindesk",
-      "priority": 3,
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/f7984e16334ada4a66a960f49ac4931cf820bd4b-1124x533.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-      "baseScore": 15,
-      "relevanceScore": 15,
-      "matchedKeywords": [
-        "openai",
-        "anthropic",
-        "bitcoin"
       ],
       "category": "ai"
     }
@@ -334,6 +333,23 @@
         ]
       },
       {
+        "title": "Anthropic and OpenAI Tighten Access to Research After Encryption Threat",
+        "link": "https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a?mod=rss_Technology",
+        "description": "The AI labs are accelerating a shift to new encryption standard and coordinating with U.S. officials after uncovering potential vulnerabilities in internet encryption.",
+        "published": "2026-12-05T21:28:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-95056640",
+        "baseScore": 15,
+        "relevanceScore": 15,
+        "matchedKeywords": [
+          "openai",
+          "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
         "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
         "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
@@ -376,6 +392,24 @@
         "sourceKey": "thedecoder",
         "priority": 2,
         "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_openai-2.png",
+        "baseScore": 15,
+        "relevanceScore": 15,
+        "matchedKeywords": [
+          "openai",
+          "anthropic",
+          "ai model"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+        "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+        "description": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
+        "published": "2026-12-05T21:31:28.000Z",
+        "source": "The Block",
+        "sourceKey": "theblock",
+        "priority": 3,
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sam-roy-jlNzAXIUvMo-unsplash.jpg",
         "baseScore": 15,
         "relevanceScore": 15,
         "matchedKeywords": [
@@ -526,6 +560,22 @@
           "gemini",
           "sundar pichai",
           "google"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic is not living up to its ideals",
+        "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+        "description": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 306 # Comments: 206",
+        "published": "2026-12-05T20:43:01.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "anthropic"
         ],
         "category": "ai"
       },
@@ -989,6 +1039,24 @@
         ]
       },
       {
+        "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+        "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+        "description": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
+        "published": "2026-12-05T21:18:36.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang",
+          "ceo"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
         "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
         "description": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
@@ -1226,6 +1294,23 @@
           "jensen huang",
           "nvidia",
           "ceo"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
+        "link": "https://www.techmeme.com/261205/p14#a261205p14",
+        "description": "The Information: Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew — Earlier this year, SoftBank Group acquired the U.S. corporate entity of SkyVault AI, a young data center company led in part by a former executive …",
+        "published": "2026-12-05T21:30:00.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261205/i14.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "softbank",
+          "data center"
         ],
         "category": "chips_cloud"
       },
@@ -2051,6 +2136,22 @@
     ],
     "other": [
       {
+        "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+        "description": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard was arrested for assaulting a Hell Gate reporter covering protests outside the event. According to reports, most staff only found out who was renting the spa",
+        "published": "2026-12-05T22:46:47.000Z",
+        "source": "The Verge",
+        "sourceKey": "theverge",
+        "priority": 1,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "palantir"
+        ],
+        "category": "other"
+      },
+      {
         "title": "Apple's First Product(RED) Collection in Years Leaves Some Fans Wanting More",
         "link": "https://www.bloomberg.com/news/articles/2026-12-05/apple-s-first-product-red-collection-in-years-leaves-some-fans-wanting-more",
         "description": "Bloomberg got hands-on with the new special-edition devices, which some customers say are too understated compared with earlier efforts.",
@@ -2095,6 +2196,22 @@
         "relevanceScore": 4,
         "matchedKeywords": [
           "first ever"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Here's where Samsung's One UI still has room to improve",
+        "link": "https://www.engadget.com/2332452/samsung-one-ui-still-room-to-improve/",
+        "description": "There's a lot to like about One UI, including its sleek interface and exclusive features, but there are still some pain points Samsung should address.",
+        "published": "2026-12-05T22:30:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/heres-where-samsungs-one-ui-still-has-room-to-improve/l-intro-1796099386.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
         ],
         "category": "other"
       },
@@ -2162,7 +2279,27 @@
         ],
         "category": "other"
       }
+    ],
+    "robotics": [
+      {
+        "title": "Xpeng puts a bullish price on its consumer humanoid robots",
+        "link": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
+        "description": "XPeng chairman and CEO He Xiaopeng is bullish about the prospects of his new humanoid robots, predicting the company’s profits from robot sales would surpaass those of its automotive business in the next 5 years. more…",
+        "published": "2026-12-05T22:16:15.000Z",
+        "source": "Electrek",
+        "sourceKey": "electrek",
+        "priority": 2,
+        "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/XPENG-IRON-Robots-Group.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "humanoid robot",
+          "humanoid",
+          "ceo"
+        ],
+        "category": "robotics"
+      }
     ]
   },
-  "totalArticles": 108
+  "totalArticles": 116
 }
