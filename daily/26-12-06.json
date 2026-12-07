@@ -4,7 +4,7 @@
   "title": "Sunday, Dec 6",
   "dateRange": "December 6, 2026",
   "date": "2026-12-06",
-  "generatedAt": "2026-12-07T03:32:29.923Z",
+  "generatedAt": "2026-12-07T15:28:39.687Z",
   "highlights": [
     {
       "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI",
@@ -861,6 +861,29 @@
         "category": "chips_cloud"
       },
       {
+        "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+        "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+        "description": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 282 # Comments: 135",
+        "published": "2026-12-06T07:53:47.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "intel"
+        ],
+        "category": "chips_cloud",
+        "alsoIn": [
+          {
+            "source": "Hacker News",
+            "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+            "link": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned"
+          }
+        ]
+      },
+      {
         "title": "China AI Gap With US Likely to Widen on New Chip Curbs, BI Says",
         "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says",
         "description": "American AI labs will widen their lead over Chinese rivals in 2027, when US chip trade restrictions and escalating competition compress margins at local leaders from Alibaba Group Holding Ltd. to Moonshot AI, Bloomberg Intelligence said in a report.",
@@ -890,22 +913,6 @@
         "relevanceScore": 4,
         "matchedKeywords": [
           "nvidia"
-        ],
-        "category": "chips_cloud"
-      },
-      {
-        "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-        "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-        "description": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 282 # Comments: 135",
-        "published": "2026-12-06T07:53:47.000Z",
-        "source": "Hacker News",
-        "sourceKey": "hackernews",
-        "priority": 2,
-        "image": null,
-        "baseScore": 4,
-        "relevanceScore": 4,
-        "matchedKeywords": [
-          "intel"
         ],
         "category": "chips_cloud"
       },
@@ -1283,6 +1290,22 @@
         "category": "devices"
       },
       {
+        "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+        "link": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+        "description": "Article URL: https://ashutoshai.com/showcase/guides/local-family-medical-companion Comments URL: https://news.ycombinator.com/item?id=50787943 Points: 219 # Comments: 87",
+        "published": "2026-12-06T21:26:22.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "devices"
+      },
+      {
         "title": "The downsides of switching from Fitbit to Apple Watch",
         "link": "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/",
         "description": "The Apple Watch is an impressive, do-it-all smartwatch with fitness tracking features, but it might not be a straightforward replacement for your Fitbit.",
@@ -1478,5 +1501,5 @@
       }
     ]
   },
-  "totalArticles": 71
+  "totalArticles": 72
 }

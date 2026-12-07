@@ -5,7 +5,7 @@
   "year": 2026,
   "title": "Week 49",
   "dateRange": "Nov 30 – Dec 6, 2026",
-  "generatedAt": "2026-12-07T03:32:30.285Z",
+  "generatedAt": "2026-12-07T15:28:40.219Z",
   "highlights": [
     {
       "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography (Anthropic)",
@@ -12636,6 +12636,29 @@
         "category": "chips_cloud"
       },
       {
+        "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+        "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+        "description": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 282 # Comments: 135",
+        "published": "2026-12-06T07:53:47.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "intel"
+        ],
+        "category": "chips_cloud",
+        "alsoIn": [
+          {
+            "source": "Hacker News",
+            "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+            "link": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned"
+          }
+        ]
+      },
+      {
         "title": "AWS gives itself kick in the IaaS by adding agents for easier deployments",
         "link": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-gives-itself-kick-in-the-iaas-by-adding-agents-for-easier-deployments/5313574",
         "description": "Cloud giant admits you need help to get apps running so turns up the volume for the Amplify service",
@@ -12738,22 +12761,6 @@
         "relevanceScore": 4,
         "matchedKeywords": [
           "nvidia"
-        ],
-        "category": "chips_cloud"
-      },
-      {
-        "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-        "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-        "description": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 282 # Comments: 135",
-        "published": "2026-12-06T07:53:47.000Z",
-        "source": "Hacker News",
-        "sourceKey": "hackernews",
-        "priority": 2,
-        "image": null,
-        "baseScore": 4,
-        "relevanceScore": 4,
-        "matchedKeywords": [
-          "intel"
         ],
         "category": "chips_cloud"
       },
@@ -24633,6 +24640,22 @@
         "category": "devices"
       },
       {
+        "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+        "link": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+        "description": "Article URL: https://ashutoshai.com/showcase/guides/local-family-medical-companion Comments URL: https://news.ycombinator.com/item?id=50787943 Points: 219 # Comments: 87",
+        "published": "2026-12-06T21:26:22.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "devices"
+      },
+      {
         "title": "Apple Working on New Material Following 'FineWoven' and 'TechWoven'",
         "link": "https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement/",
         "description": "In 2023, Apple stopped selling leather accessories and introduced a replacement material called \"FineWoven,\" but iPhone cases using this fabric were prone to scratches and stains. Apple went back to the drawing board and introduced a more durable \"TechWoven\" fabric a few years later, and now it is working on another new material. In his Power On newsletter today, Bloomberg's Mark Gurman said Apple is in the early stages of exploring a replacement for TechWoven that \"feels a lot more like real le",
@@ -26723,5 +26746,5 @@
       }
     ]
   },
-  "totalArticles": 1449
+  "totalArticles": 1450
 }
