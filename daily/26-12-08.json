@@ -4,7 +4,7 @@
   "title": "Tuesday, Dec 8",
   "dateRange": "December 8, 2026",
   "date": "2026-12-08",
-  "generatedAt": "2026-12-09T04:49:53.154Z",
+  "generatedAt": "2026-12-09T21:07:23.607Z",
   "highlights": [
     {
       "title": "Nvidia falls 6% after delaying its 10-Q, Anthropic drops 8%, CoreWeave 6%, and the Philadelphia Semiconductor index 4%; the Nasdaq is 13%+ below its October ATH",
@@ -317,6 +317,32 @@
         ]
       },
       {
+        "title": "CEO linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+        "link": "https://www.euronews.com/2026/12/08/ceo-linked-to-megaspeed-charged-with-conspiring-to-divert-nvidia-chips-to-china",
+        "description": "Megaspeed has been at the centre of an ongoing scandal involving Nvidia CEO Jensen Huang, who had an affair with a Megaspeed executive suspected of spying for Beijing.",
+        "published": "2026-12-08T18:38:53.000Z",
+        "source": "Euronews Next",
+        "sourceKey": "euronews_next",
+        "priority": 2,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "nvidia",
+          "chip",
+          "ceo",
+          "jensen huang"
+        ],
+        "category": "chips_cloud",
+        "alsoIn": [
+          {
+            "source": "CNBC",
+            "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+            "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+          }
+        ]
+      },
+      {
         "title": "Samsung to Buy Modexus for $14.5 Billion in Data Center Push",
         "link": "https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push",
         "description": "Samsung Electronics Co. has agreed to acquire cooling-systems maker Modexus Solutions Inc. for an equity value of about $14.5 billion, clinching the largest-ever overseas takeover by a South Korean company.",
@@ -587,24 +613,6 @@
           "nvidia",
           "jensen huang",
           "ceo"
-        ],
-        "category": "chips_cloud"
-      },
-      {
-        "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-        "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-        "description": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
-        "published": "2026-12-08T18:25:40.000Z",
-        "source": "CNBC",
-        "sourceKey": "cnbc_tech",
-        "priority": 1,
-        "image": null,
-        "baseScore": 7,
-        "relevanceScore": 7,
-        "matchedKeywords": [
-          "nvidia",
-          "ceo",
-          "gpu"
         ],
         "category": "chips_cloud"
       },
@@ -1263,6 +1271,24 @@
         "category": "ai"
       },
       {
+        "title": "Who decides when AI should slow down? OpenAI and Anthropic agree on measuring, not on the limit",
+        "link": "https://www.euronews.com/2026/12/08/who-decides-when-ai-should-slow-down-openai-and-anthropic-agree-on-measuring-not-on-the-li",
+        "description": "Anthropic and OpenAI are sharing data on how fast their AI models are improving but they disagree on how to measure it and when to slow down.",
+        "published": "2026-12-08T10:01:49.000Z",
+        "source": "Euronews Next",
+        "sourceKey": "euronews_next",
+        "priority": 2,
+        "image": null,
+        "baseScore": 15,
+        "relevanceScore": 15,
+        "matchedKeywords": [
+          "openai",
+          "anthropic",
+          "ai model"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
         "link": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
         "description": "Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing.",
@@ -1672,6 +1698,26 @@
           "meta",
           "openai",
           "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "China says it backs global framework for AI safety",
+        "link": "https://www.euronews.com/2026/12/08/china-says-it-backs-global-framework-for-ai-safety",
+        "description": "Beijing has said it agrees with calls to make sure artificial intelligence remains safe and under control, following Anthropic CEO Dario Amodei’s call for a global pause or slowdown involving China.",
+        "published": "2026-12-08T08:30:55.000Z",
+        "source": "Euronews Next",
+        "sourceKey": "euronews_next",
+        "priority": 2,
+        "image": null,
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "ai safety",
+          "anthropic",
+          "dario amodei",
+          "artificial intelligence",
+          "ceo"
         ],
         "category": "ai"
       },
@@ -3556,6 +3602,23 @@
         "category": "other"
       },
       {
+        "title": "UK social media ban for children starts in May 2027: What changes?",
+        "link": "https://www.euronews.com/2026/12/08/uk-social-media-ban-for-children-starts-in-may-2027-what-changes",
+        "description": "The ban is due to cover YouTube, TikTok, Instagram and other platforms, while messaging and gaming apps will be exempt. Most Britons support it, but only a third think it will work.",
+        "published": "2026-12-08T10:05:12.000Z",
+        "source": "Euronews Next",
+        "sourceKey": "euronews_next",
+        "priority": 2,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "instagram",
+          "tiktok"
+        ],
+        "category": "other"
+      },
+      {
         "title": "6 features that make Google Keep far more than just a basic notepad",
         "link": "https://www.androidauthority.com/underrated-google-keep-features-3743228/",
         "description": "There's more to Keep beyond creating checklists and color-coding, labeling, and pinning notes.",
@@ -3963,6 +4026,24 @@
           "microsoft",
           "amazon",
           "antitrust"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "EU brings Amazon and Microsoft cloud services under Big Tech rules",
+        "link": "https://www.euronews.com/2026/12/08/eu-brings-amazon-and-microsoft-cloud-services-under-big-tech-rules",
+        "description": "The European Commission has designated Amazon Web Services and Microsoft Azure as ‘gatekeepers’ under the Digital Markets Act, giving the US tech giants six months to comply with EU rules aimed at improving competition.",
+        "published": "2026-12-08T10:26:00.000Z",
+        "source": "Euronews Next",
+        "sourceKey": "euronews_next",
+        "priority": 2,
+        "image": null,
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "microsoft",
+          "amazon",
+          "european commission"
         ],
         "category": "regulation"
       },
@@ -5040,5 +5121,5 @@
       }
     ]
   },
-  "totalArticles": 269
+  "totalArticles": 273
 }
