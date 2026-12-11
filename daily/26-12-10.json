@@ -4,7 +4,7 @@
   "title": "Thursday, Dec 10",
   "dateRange": "December 10, 2026",
   "date": "2026-12-10",
-  "generatedAt": "2026-12-11T05:55:30.298Z",
+  "generatedAt": "2026-12-11T23:36:31.150Z",
   "highlights": [
     {
       "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Amid Financing Holdup",
@@ -182,6 +182,32 @@
       ]
     },
     {
+      "title": "Sources: DeepSeek is targeting a $250B valuation for its upcoming Shanghai IPO, aiming to file documents by February 6, 2027, ahead of a mid-2027 debut (Reuters)",
+      "link": "https://www.techmeme.com/261210/p9#a261210p9",
+      "description": "Reuters: Sources: DeepSeek is targeting a $250B valuation for its upcoming Shanghai IPO, aiming to file documents by February 6, 2027, ahead of a mid-2027 debut — Chinese AI startup DeepSeek is seeking a valuation of around $250 billion in an IPO and aims to file documents for the planned Shanghai listing …",
+      "published": "2026-12-10T09:55:02.000Z",
+      "source": "Techmeme",
+      "sourceKey": "techmeme",
+      "priority": 1,
+      "image": "http://www.techmeme.com/261210/i9.jpg",
+      "baseScore": 13,
+      "relevanceScore": 14,
+      "matchedKeywords": [
+        "deepseek",
+        "ipo",
+        "valuation",
+        "billion"
+      ],
+      "category": "business",
+      "alsoIn": [
+        {
+          "source": "Hacker News",
+          "title": "DeepSeek weighs $250B IPO, filing by February",
+          "link": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+        }
+      ]
+    },
+    {
       "title": "DeepSeek Plans IPO at $250 Billion Valuation, Reuters Says",
       "link": "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports",
       "description": "Chinese AI pioneer DeepSeek is planning an initial public offering at a valuation of around $250 billion, Reuters reported, setting the stage for one of the most highly anticipated Chinese market debuts in years.",
@@ -231,24 +257,6 @@
           "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
         }
       ]
-    },
-    {
-      "title": "Nscale and Anyscale end acquisition talks, construction paused at Anthropic Monarch campus",
-      "link": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/",
-      "description": "Neocloud's IPO also delayed",
-      "published": "2026-12-10T10:27:00.000Z",
-      "source": "DataCenterDynamics",
-      "sourceKey": "dcd",
-      "priority": 2,
-      "image": "https://media.datacenterdynamics.com/media/images/nscalelogo-black-large.2e16d0ba.fill-750x500.png",
-      "baseScore": 14,
-      "relevanceScore": 14,
-      "matchedKeywords": [
-        "anthropic",
-        "acquisition",
-        "ipo"
-      ],
-      "category": "business"
     }
   ],
   "byCategory": {
@@ -314,7 +322,7 @@
         "priority": 1,
         "image": "https://images.wsj.net/im-86141590",
         "baseScore": 11,
-        "relevanceScore": 12,
+        "relevanceScore": 13,
         "matchedKeywords": [
           "nvidia",
           "jensen huang",
@@ -328,6 +336,11 @@
             "source": "Nikkei Asia",
             "title": "Nvidia cuts Jensen Huang's salary to $1 after reinstatement",
             "link": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-cuts-jensen-huang-s-salary-to-1-after-reinstatement"
+          },
+          {
+            "source": "Decrypt",
+            "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+            "link": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries"
           }
         ]
       },
@@ -347,6 +360,27 @@
           "jensen huang",
           "artificial intelligence",
           "chip",
+          "chipmaker",
+          "ceo"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+        "link": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
+        "description": "Nvidia's CEO returned to Capitol Hill for a classified hearing Thursday, a day after the chipmaker warned investors of potentially substantial fines tied to semiconductor shipments to a customer in Taiwan.",
+        "published": "2026-12-10T21:07:22.000Z",
+        "source": "Decrypt",
+        "sourceKey": "decrypt",
+        "priority": 3,
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/07/nvidia-logo-decrypt-style-02-gID_7.png@png",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang",
+          "chip",
+          "semiconductor",
           "chipmaker",
           "ceo"
         ],
@@ -1684,6 +1718,24 @@
         "matchedKeywords": [
           "meta",
           "adobe",
+          "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
+        "link": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
+        "description": "Researchers at Anthropic found that some undesirable AI behaviors originate in training data and can survive subsequent safety training, but removing problematic material doesn't consistently make AI agents safer overall.",
+        "published": "2026-12-10T19:16:03.000Z",
+        "source": "Decrypt",
+        "sourceKey": "decrypt",
+        "priority": 3,
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png@png",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "anthropic",
+          "ai model",
           "ai agent"
         ],
         "category": "ai"
@@ -3094,6 +3146,32 @@
     ],
     "business": [
       {
+        "title": "Sources: DeepSeek is targeting a $250B valuation for its upcoming Shanghai IPO, aiming to file documents by February 6, 2027, ahead of a mid-2027 debut (Reuters)",
+        "link": "https://www.techmeme.com/261210/p9#a261210p9",
+        "description": "Reuters: Sources: DeepSeek is targeting a $250B valuation for its upcoming Shanghai IPO, aiming to file documents by February 6, 2027, ahead of a mid-2027 debut — Chinese AI startup DeepSeek is seeking a valuation of around $250 billion in an IPO and aims to file documents for the planned Shanghai listing …",
+        "published": "2026-12-10T09:55:02.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261210/i9.jpg",
+        "baseScore": 13,
+        "relevanceScore": 14,
+        "matchedKeywords": [
+          "deepseek",
+          "ipo",
+          "valuation",
+          "billion"
+        ],
+        "category": "business",
+        "alsoIn": [
+          {
+            "source": "Hacker News",
+            "title": "DeepSeek weighs $250B IPO, filing by February",
+            "link": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+          }
+        ]
+      },
+      {
         "title": "DeepSeek Plans IPO at $250 Billion Valuation, Reuters Says",
         "link": "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports",
         "description": "Chinese AI pioneer DeepSeek is planning an initial public offering at a valuation of around $250 billion, Reuters reported, setting the stage for one of the most highly anticipated Chinese market debuts in years.",
@@ -3134,25 +3212,6 @@
           "anthropic",
           "acquisition",
           "ipo"
-        ],
-        "category": "business"
-      },
-      {
-        "title": "Sources: DeepSeek is targeting a $250B valuation for its upcoming Shanghai IPO, aiming to file documents by February 6, 2027, ahead of a mid-2027 debut (Reuters)",
-        "link": "https://www.techmeme.com/261210/p9#a261210p9",
-        "description": "Reuters: Sources: DeepSeek is targeting a $250B valuation for its upcoming Shanghai IPO, aiming to file documents by February 6, 2027, ahead of a mid-2027 debut — Chinese AI startup DeepSeek is seeking a valuation of around $250 billion in an IPO and aims to file documents for the planned Shanghai listing …",
-        "published": "2026-12-10T09:55:02.000Z",
-        "source": "Techmeme",
-        "sourceKey": "techmeme",
-        "priority": 1,
-        "image": "http://www.techmeme.com/261210/i9.jpg",
-        "baseScore": 13,
-        "relevanceScore": 13,
-        "matchedKeywords": [
-          "deepseek",
-          "ipo",
-          "valuation",
-          "billion"
         ],
         "category": "business"
       },
@@ -3611,6 +3670,26 @@
         "category": "regulation"
       },
       {
+        "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
+        "link": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
+        "description": "Music publishers allege Dario Amodei personally authorized downloading pirated material containing copyrighted musical compositions, with potential damages exceeding $107 million for the torrenting claims alone.",
+        "published": "2026-12-10T17:06:15.000Z",
+        "source": "Decrypt",
+        "sourceKey": "decrypt",
+        "priority": 3,
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/03/decrypt-style-anthropic-dario-amodei-gID_7.png@png",
+        "baseScore": 13,
+        "relevanceScore": 13,
+        "matchedKeywords": [
+          "anthropic",
+          "ceo",
+          "lawsuit",
+          "billion",
+          "dario amodei"
+        ],
+        "category": "regulation"
+      },
+      {
         "title": "Meta Loses Top Court Spat Over EU’s Antitrust Document Demands",
         "link": "https://www.bloomberg.com/news/articles/2026-12-10/meta-loses-top-court-spat-over-eu-s-antitrust-document-demands",
         "description": "Meta Platforms Inc. lost a challenge to demands by European Union watchdogs for internal documents during antitrust investigations, including one that ultimately led to a nearly €800 million ($868 million) fine.",
@@ -3854,6 +3933,22 @@
         "sourceKey": "google_blog",
         "priority": 1,
         "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.max-600x600.format-webp.webp",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+        "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+        "description": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+        "published": "2026-12-10T22:56:36.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
         "baseScore": 5,
         "relevanceScore": 5,
         "matchedKeywords": [
@@ -4808,6 +4903,40 @@
     ],
     "crypto": [
       {
+        "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+        "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+        "description": "The exchange is moving customers’ funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security upgrades.",
+        "published": "2026-12-10T19:46:03.000Z",
+        "source": "Decrypt",
+        "sourceKey": "decrypt",
+        "priority": 3,
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg@png",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "coinbase",
+          "bitcoin"
+        ],
+        "category": "crypto"
+      },
+      {
+        "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
+        "link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+        "description": "Another 500 BTC wallet linked to Clifton Collins sent its coins to Coinbase on Wednesday, the sixth to move this year, Arkham data shows.",
+        "published": "2026-12-10T14:02:20.000Z",
+        "source": "Decrypt",
+        "sourceKey": "decrypt",
+        "priority": 3,
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-town-gID_7.png@png",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "coinbase",
+          "bitcoin"
+        ],
+        "category": "crypto"
+      },
+      {
         "title": "Several Fintech, Crypto Firms Hit by Bank Payment Disruptions",
         "link": "https://www.theinformation.com/briefings/several-fintech-crypto-firms-hit-bank-payment-disruptions",
         "description": "Customers Bank, a key crypto-friendly bank that serves exchanges, custodians and stablecoin firms, said it experienced temporary disruptions in payment processing after a security incident involving a third-party payments provider. Several of the bank’s customers, including Coinbase and Kraken, ...",
@@ -4844,5 +4973,5 @@
       }
     ]
   },
-  "totalArticles": 261
+  "totalArticles": 267
 }
