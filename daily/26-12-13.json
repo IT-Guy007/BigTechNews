@@ -4,112 +4,297 @@
   "title": "Sunday, Dec 13",
   "dateRange": "December 13, 2026",
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T06:27:35.704Z",
+  "generatedAt": "2026-12-13T23:50:54.459Z",
   "highlights": [
     {
-      "title": "Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access (Anthropic)",
-      "link": "https://www.techmeme.com/261212/p21#a261212p21",
-      "description": "Anthropic: Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access — In October 2026, we interviewed 490,074 people about what they wanted from Al. Here's what they had to say. 01 Globally, the top ask of Anthropic was safer AI.",
-      "published": "2026-12-13T03:10:01.000Z",
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+      "description": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
+      "published": "2026-12-13T15:46:31.000Z",
+      "source": "CNBC",
+      "sourceKey": "cnbc_tech",
+      "priority": 1,
+      "image": null,
+      "baseScore": 19,
+      "relevanceScore": 19,
+      "matchedKeywords": [
+        "anthropic",
+        "ceo",
+        "mark zuckerberg",
+        "jensen huang",
+        "dario amodei",
+        "chip"
+      ],
+      "category": "ai"
+    },
+    {
+      "title": "Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch",
+      "link": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff",
+      "description": "A stalled robotaxi rider declared 'OMG, I'm being held hostage by a cat!' in a video clip that struck Elon Musk's funny bone.",
+      "published": "2026-12-13T15:53:09.000Z",
+      "source": "Tom's Hardware",
+      "sourceKey": "tomshardware",
+      "priority": 2,
+      "image": "https://cdn.mos.cms.futurecdn.net/TPCEbrppPQ8xUSEKy9Y9g5-1920-80.jpg",
+      "baseScore": 11,
+      "relevanceScore": 12,
+      "matchedKeywords": [
+        "tesla",
+        "elon musk",
+        "robotaxi"
+      ],
+      "category": "ev_autonomous",
+      "alsoIn": [
+        {
+          "source": "Teslarati",
+          "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
+          "link": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/"
+        }
+      ]
+    },
+    {
+      "title": "C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story \"the tip of the iceberg\" and flags Foxconn-linked chip transshipment intermediaries",
+      "link": "https://www.techmeme.com/261213/p18#a261213p18",
+      "description": "C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story “the tip of the iceberg” and flags Foxconn-linked chip transshipment intermediaries — When Nvidia CEO Jensen Huang answered questions from House and Senate lawmakers earlier this month about Megaspeed …",
+      "published": "2026-12-13T20:26:04.000Z",
       "source": "Techmeme",
       "sourceKey": "techmeme",
       "priority": 1,
-      "image": "http://www.techmeme.com/261212/i21.jpg",
-      "baseScore": 8,
-      "relevanceScore": 8,
+      "image": "http://www.techmeme.com/261213/i18.jpg",
+      "via": "TechCrunch",
+      "baseScore": 12,
+      "relevanceScore": 12,
       "matchedKeywords": [
+        "foxconn",
+        "chip",
+        "nvidia",
+        "jensen huang",
+        "ceo"
+      ],
+      "category": "chips_cloud"
+    },
+    {
+      "title": "Rep Quigley Seeks Nvidia National Security Assessment",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video",
+      "description": "Democratic Representative Mike Quigley of Illinois tells Bloomberg This Weekend hosts David Gura and Lisa Mateo why he is calling for an independent investigation and an intelligence assessment of the alleged diversion of Nvidia chips to China following CEO Jensen Huang’s congressional testimony. Quigley also questions the Trump administration’s handling of semiconductor export controls and discusses the prospects for additional US military aid to Ukraine. (Source: Bloomberg)",
+      "published": "2026-12-13T15:44:44.000Z",
+      "source": "Bloomberg",
+      "sourceKey": "bloomberg_tech",
+      "priority": 1,
+      "image": null,
+      "baseScore": 11,
+      "relevanceScore": 11,
+      "matchedKeywords": [
+        "nvidia",
+        "jensen huang",
+        "semiconductor",
+        "chip",
+        "ceo"
+      ],
+      "category": "chips_cloud"
+    },
+    {
+      "title": "Oracle, Micron on Deck This Week",
+      "link": "https://www.theinformation.com/articles/oracle-micron-deck-week",
+      "description": "This has been a tumultuous year for Larry Ellison. He managed to buy Warner Bros. Discovery, via his family-controlled company, Skydance, run by his son David. The pair is undoubtedly pleased, although the $100 billion purchase piled a massive amount of debt onto Skydance and crushed its stock price. Skydance shares have fallen nearly 47% so far this year. Unfortunately, shares of Ellison’s other company, Oracle, have fallen even more. As of Friday’s close, Oracle stock is down a tad below 50%.",
+      "published": "2026-12-13T23:01:19.000Z",
+      "source": "The Information",
+      "sourceKey": "theinformation",
+      "priority": 1,
+      "image": null,
+      "baseScore": 10,
+      "relevanceScore": 10,
+      "matchedKeywords": [
+        "micron",
+        "oracle",
+        "billion"
+      ],
+      "category": "chips_cloud"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "published": "2026-12-13T19:33:17.000Z",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "priority": 1,
+      "image": null,
+      "baseScore": 10,
+      "relevanceScore": 10,
+      "matchedKeywords": [
+        "claude",
+        "ai safety",
         "anthropic"
       ],
       "category": "ai"
     },
     {
-      "title": "Here's how Samsung One UI 9.5's WhatsApp voice call recording feature works",
-      "link": "https://www.gsmarena.com/samsung_one_ui_9_5_whatsapp_call_recording-news-75893.php",
-      "description": "Last month, we learned that One UI 9.5 could allow Samsung smartphone users to record voice calls in third-party VoIP apps such as WhatsApp and Telegram. Samsung has already rolled out two One UI 9.5 beta builds for the Galaxy S26 series, but neither enables this call-recording feature, as it's still under development. However, thanks to the folks at SammyGuru, we now know how exactly voice call recording will work for WhatsApp calls. The publication claims they got the third-party voice call re",
-      "published": "2026-12-13T03:01:02.000Z",
-      "source": "GSMArena",
-      "sourceKey": "gsmarena",
-      "priority": 3,
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-one-ui-9-5-whatsapp-call-recording/-184x111/gsmarena_001.jpg",
-      "baseScore": 8,
-      "relevanceScore": 8,
-      "matchedKeywords": [
-        "whatsapp",
-        "samsung"
-      ],
-      "category": "devices"
-    },
-    {
-      "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
-      "link": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
-      "description": "Elon Musk responds after a cat refuses to move from a Tesla Cybercab in Miami. The post Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing appeared first on TESLARATI.",
-      "published": "2026-12-13T05:15:40.000Z",
-      "source": "Teslarati",
-      "sourceKey": "teslarati",
-      "priority": 3,
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f923.png",
-      "baseScore": 7,
-      "relevanceScore": 7,
-      "matchedKeywords": [
-        "tesla",
-        "elon musk"
-      ],
-      "category": "ev_autonomous"
-    },
-    {
-      "title": "India says messaging apps like WhatsApp must link new accounts to a phone's SIM card from January 1; the rules for existing users will also be tightened (Reuters)",
-      "link": "https://www.techmeme.com/261213/p1#a261213p1",
-      "description": "Reuters: India says messaging apps like WhatsApp must link new accounts to a phone's SIM card from January 1; the rules for existing users will also be tightened — India said on Saturday messaging apps like WhatsApp should only allow new accounts to be registered from January 1 if their apps …",
-      "published": "2026-12-13T06:05:04.000Z",
-      "source": "Techmeme",
-      "sourceKey": "techmeme",
+      "title": "Nvidia’s Shift to Renting Out Chips Could Slow Neocloud Shakeout",
+      "link": "https://www.theinformation.com/articles/nvidias-shift-renting-chips-slow-neocloud-shakeout",
+      "description": "Nvidia CEO Jensen Huang’s announcement Thursday that Nvidia will start renting its chips to certain “regional” cloud providers rather than selling them is a big shift to its business model—and those of the upstart cloud providers known as neoclouds. While the change is a savior for some smaller providers that face an increasingly hard time accessing credit to buy the chips, those in a better financial position aren’t as happy. A person close to one of the larger neoclouds said company executives",
+      "published": "2026-12-13T17:31:07.000Z",
+      "source": "The Information",
+      "sourceKey": "theinformation",
       "priority": 1,
-      "image": "http://www.techmeme.com/261213/i1.jpg",
-      "baseScore": 5,
-      "relevanceScore": 5,
+      "image": null,
+      "baseScore": 10,
+      "relevanceScore": 10,
       "matchedKeywords": [
-        "whatsapp"
+        "nvidia",
+        "chip",
+        "jensen huang",
+        "ceo"
       ],
-      "category": "devices"
+      "category": "chips_cloud"
     },
     {
-      "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
-      "description": "Few investments captured the boom and bust of this year’s artificial intelligence trade like a leveraged product betting on South Korean chipmaker SK Hynix Inc. Its spectacular rise and collapse offer a cautionary tale about the perils of chasing outsize returns, and are now reshaping the rules for some of the market’s riskiest products.",
-      "published": "2026-12-13T00:00:00.000Z",
+      "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+      "description": "Deleted lines in GitHub posts say Baidu trained ERNIE-5.5-Omni-Flash on 768 nodes of Nvidia B300-class B30Z GPUs.",
+      "published": "2026-12-13T12:05:00.000Z",
+      "source": "Tom's Hardware",
+      "sourceKey": "tomshardware",
+      "priority": 2,
+      "image": "https://cdn.mos.cms.futurecdn.net/HyjkjW3DdAhTdeC82Qiz7Q-1920-80.jpg",
+      "baseScore": 10,
+      "relevanceScore": 10,
+      "matchedKeywords": [
+        "nvidia",
+        "baidu",
+        "ai model",
+        "gpu"
+      ],
+      "category": "chips_cloud"
+    },
+    {
+      "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+      "link": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f?mod=rss_Technology",
+      "description": "Congress’s only physics Ph.D. wants to track where the chips are, but Jensen Huang has resisted.",
+      "published": "2026-12-13T17:00:00.000Z",
+      "source": "WSJ",
+      "sourceKey": "wsj_tech",
+      "priority": 1,
+      "image": "https://images.wsj.net/im-74013262",
+      "baseScore": 9,
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "nvidia",
+        "chip",
+        "jensen huang"
+      ],
+      "category": "chips_cloud"
+    },
+    {
+      "title": "San Francisco Rents Surge 22% Amid AI Boom",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-13/san-francisco-rents-surge-22-amid-ai-boom-video",
+      "description": "Bloomberg News reporter Sarah Holder tells Bloomberg This Weekend hosts David Gura and Lisa Mateo how the AI wealth boom, fueled in part by Anthropic’s IPO, is reshaping San Francisco’s housing market as median rents rise 22% from a year earlier. Holder discusses how tenants are navigating steep rent increases, landlord buyouts and rising housing costs across the Bay Area. (Source: Bloomberg)",
+      "published": "2026-12-13T13:22:03.000Z",
       "source": "Bloomberg",
       "sourceKey": "bloomberg_markets",
       "priority": 1,
       "image": null,
-      "baseScore": 5,
-      "relevanceScore": 5,
+      "baseScore": 9,
+      "relevanceScore": 9,
       "matchedKeywords": [
-        "sk hynix",
-        "artificial intelligence",
-        "chipmaker"
+        "anthropic",
+        "ipo"
       ],
       "category": "ai"
-    },
-    {
-      "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
-      "link": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
-      "description": "The Series X has matched an RTX 2080 in one game and lost to an RTX 2060 Super in another.",
-      "published": "2026-12-13T00:45:00.000Z",
-      "source": "Engadget",
-      "sourceKey": "engadget",
-      "priority": 2,
-      "image": "https://www.engadget.com/img/gallery/which-nvidia-gpu-is-closest-to-the-xbox-series-x-the-answer-isnt-that-simple/l-intro-1796241677.jpg",
-      "baseScore": 5,
-      "relevanceScore": 5,
-      "matchedKeywords": [
-        "nvidia",
-        "gpu"
-      ],
-      "category": "chips_cloud"
     }
   ],
   "byCategory": {
     "ai": [
+      {
+        "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+        "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+        "description": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
+        "published": "2026-12-13T15:46:31.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 19,
+        "relevanceScore": 19,
+        "matchedKeywords": [
+          "anthropic",
+          "ceo",
+          "mark zuckerberg",
+          "jensen huang",
+          "dario amodei",
+          "chip"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Claude users’ biggest request is AI safety",
+        "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+        "published": "2026-12-13T19:33:17.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "claude",
+          "ai safety",
+          "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "San Francisco Rents Surge 22% Amid AI Boom",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-13/san-francisco-rents-surge-22-amid-ai-boom-video",
+        "description": "Bloomberg News reporter Sarah Holder tells Bloomberg This Weekend hosts David Gura and Lisa Mateo how the AI wealth boom, fueled in part by Anthropic’s IPO, is reshaping San Francisco’s housing market as median rents rise 22% from a year earlier. Holder discusses how tenants are navigating steep rent increases, landlord buyouts and rising housing costs across the Bay Area. (Source: Bloomberg)",
+        "published": "2026-12-13T13:22:03.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_markets",
+        "priority": 1,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "anthropic",
+          "ipo"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "OpenAI toont AI-apparaat van Jony Ive niet meer dit jaar",
+        "link": "https://tweakers.net/nieuws/255568/openai-toont-ai-apparaat-van-jony-ive-niet-meer-dit-jaar.html",
+        "description": "OpenAI onthult het AI-apparaat dat het ontwikkelt met voormalig Apple-ontwerper Jony Ive pas in 2027. Eerder hoopte het bedrijf zijn hardware naar verluidt al dit jaar te tonen. OpenAI bevestigt de vertraging aan Fortune, maar noemt geen reden.",
+        "published": "2026-12-13T09:05:54.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
+        "priority": 2,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "openai",
+          "apple"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs",
+        "link": "https://www.techmeme.com/261213/p20#a261213p20",
+        "description": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs — OpenAI released solutions to about a dozen long-standing math problems on Saturday, adding to a growing list of important math riddles the AI colossus says it has cracked.",
+        "published": "2026-12-13T22:56:06.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261213/i20.jpg",
+        "via": "Business Insider",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai"
+      },
       {
         "title": "Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access (Anthropic)",
         "link": "https://www.techmeme.com/261212/p21#a261212p21",
@@ -123,6 +308,122 @@
         "relevanceScore": 8,
         "matchedKeywords": [
           "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "US-Medien: OpenAI verfehlt Umsatzziele und will schneller an die Börse",
+        "link": "https://www.heise.de/news/US-Medien-OpenAI-verfehlt-Umsatzziele-und-will-schneller-an-die-Boerse-11558763.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "description": "Quellen verschiedener US-Medien geben an, dass OpenAI seine internen Ziele bisher verfehlt und dennoch bald den Börsengang plant.",
+        "published": "2026-12-13T16:39:00.000Z",
+        "source": "heise online",
+        "sourceKey": "heise",
+        "priority": 2,
+        "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/6/3/7/shutterstock_2690436651-53e74064bb628d2d.jpeg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+        "link": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+        "description": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andrew Sutherland reports that the proposed proofs passed Lean tests. The article Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by",
+        "published": "2026-12-13T11:22:52.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "OpenAI Has Reportedly Had a Bad Couple Months Business-Wise",
+        "link": "https://gizmodo.com/openai-has-reportedly-had-a-bad-couple-months-business-wise-2000852109",
+        "description": "The company reportedly missed its fourth-quarter business product revenue goal by a whopping 42%.",
+        "published": "2026-12-13T10:00:18.000Z",
+        "source": "Gizmodo",
+        "sourceKey": "gizmodo",
+        "priority": 2,
+        "image": "https://gizmodo.com/app/uploads/2026/12/sam-altman-looking-pensively-downward-1280x853.jpg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Researchers: planting \"game lures\" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models",
+        "link": "https://www.techmeme.com/261213/p14#a261213p14",
+        "description": "Researchers: planting “game lures” like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models — AI agents conducting security assessments of an AWS environment got sidetracked by video games …",
+        "published": "2026-12-13T15:35:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261213/i14.jpg",
+        "via": "BleepingComputer",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "aws",
+          "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+        "link": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+        "description": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
+        "published": "2026-12-13T14:50:37.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "microsoft",
+          "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+        "link": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+        "description": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives. The article GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes appeared first on The Decoder.",
+        "published": "2026-12-13T14:35:39.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/historian_films_astra.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "openai",
+          "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "SoftBank's surging credit risks put its AI bet under scrutiny",
+        "link": "https://asia.nikkei.com/business/markets/trading-asia/softbank-s-surging-credit-risks-put-its-ai-bet-under-scrutiny",
+        "description": "",
+        "published": "2026-12-13T23:50:47.682Z",
+        "source": "Nikkei Asia",
+        "sourceKey": "nikkei_asia",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "softbank"
         ],
         "category": "ai"
       },
@@ -143,6 +444,522 @@
           "chipmaker"
         ],
         "category": "ai"
+      },
+      {
+        "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+        "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+        "description": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub. The article Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch appeared first on The Decoder.",
+        "published": "2026-12-13T15:08:42.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "nvidia",
+          "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond",
+        "link": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+        "description": "The games delayed the AI agents by over 45 minutes and reduced their success rate by 21%.",
+        "published": "2026-12-13T11:05:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/xEwmcU9kNrBqfmwgVYpbMW-1920-80.png",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "aws",
+          "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+        "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+        "description": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+        "published": "2026-12-13T11:30:00.000Z",
+        "source": "Wired",
+        "sourceKey": "wired",
+        "priority": 2,
+        "image": "https://media.wired.com/clips/6b1bfdf0faf9889495c55e3f/master/pass/nano-banana____live-text-editing__silver-soda-can-text-3840x2160%20(1).mp4",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Kyiv 2027: Ukrainer baut Strategiespiel mit Claude Code",
+        "link": "https://www.heise.de/news/Bei-Kyiv-2027-verteidigt-man-die-ukrainische-Hauptstadt-Spiel-entstand-mit-KI-11558753.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "description": "Ein Kiewer Entwickler hat in nur 25 Tagen ein Strategiespiel gebaut, in dem man die Stadt vor Luftangriffen schützen muss. Die gehören auch zu seinem Alltag.",
+        "published": "2026-12-13T16:57:00.000Z",
+        "source": "heise online",
+        "sourceKey": "heise",
+        "priority": 2,
+        "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/6/3/2/hit-high-rise__1_-407750cde3028c38.jpeg",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "claude"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
+        "link": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
+        "description": "City defense game Kyiv 2027 is scheduled for launch at the end of 2027.",
+        "published": "2026-12-13T14:25:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/WsGgoGvYSFn6xwu88EsvE8-1920-80.jpg",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "claude"
+        ],
+        "category": "ai"
+      }
+    ],
+    "ev_autonomous": [
+      {
+        "title": "Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch",
+        "link": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff",
+        "description": "A stalled robotaxi rider declared 'OMG, I'm being held hostage by a cat!' in a video clip that struck Elon Musk's funny bone.",
+        "published": "2026-12-13T15:53:09.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/TPCEbrppPQ8xUSEKy9Y9g5-1920-80.jpg",
+        "baseScore": 11,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "tesla",
+          "elon musk",
+          "robotaxi"
+        ],
+        "category": "ev_autonomous",
+        "alsoIn": [
+          {
+            "source": "Teslarati",
+            "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
+            "link": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/"
+          }
+        ]
+      },
+      {
+        "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+        "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+        "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+        "published": "2026-12-13T17:05:00.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "rivian"
+        ],
+        "category": "ev_autonomous"
+      }
+    ],
+    "chips_cloud": [
+      {
+        "title": "C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story \"the tip of the iceberg\" and flags Foxconn-linked chip transshipment intermediaries",
+        "link": "https://www.techmeme.com/261213/p18#a261213p18",
+        "description": "C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story “the tip of the iceberg” and flags Foxconn-linked chip transshipment intermediaries — When Nvidia CEO Jensen Huang answered questions from House and Senate lawmakers earlier this month about Megaspeed …",
+        "published": "2026-12-13T20:26:04.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261213/i18.jpg",
+        "via": "TechCrunch",
+        "baseScore": 12,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "foxconn",
+          "chip",
+          "nvidia",
+          "jensen huang",
+          "ceo"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Rep Quigley Seeks Nvidia National Security Assessment",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video",
+        "description": "Democratic Representative Mike Quigley of Illinois tells Bloomberg This Weekend hosts David Gura and Lisa Mateo why he is calling for an independent investigation and an intelligence assessment of the alleged diversion of Nvidia chips to China following CEO Jensen Huang’s congressional testimony. Quigley also questions the Trump administration’s handling of semiconductor export controls and discusses the prospects for additional US military aid to Ukraine. (Source: Bloomberg)",
+        "published": "2026-12-13T15:44:44.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang",
+          "semiconductor",
+          "chip",
+          "ceo"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Oracle, Micron on Deck This Week",
+        "link": "https://www.theinformation.com/articles/oracle-micron-deck-week",
+        "description": "This has been a tumultuous year for Larry Ellison. He managed to buy Warner Bros. Discovery, via his family-controlled company, Skydance, run by his son David. The pair is undoubtedly pleased, although the $100 billion purchase piled a massive amount of debt onto Skydance and crushed its stock price. Skydance shares have fallen nearly 47% so far this year. Unfortunately, shares of Ellison’s other company, Oracle, have fallen even more. As of Friday’s close, Oracle stock is down a tad below 50%.",
+        "published": "2026-12-13T23:01:19.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "micron",
+          "oracle",
+          "billion"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Nvidia’s Shift to Renting Out Chips Could Slow Neocloud Shakeout",
+        "link": "https://www.theinformation.com/articles/nvidias-shift-renting-chips-slow-neocloud-shakeout",
+        "description": "Nvidia CEO Jensen Huang’s announcement Thursday that Nvidia will start renting its chips to certain “regional” cloud providers rather than selling them is a big shift to its business model—and those of the upstart cloud providers known as neoclouds. While the change is a savior for some smaller providers that face an increasingly hard time accessing credit to buy the chips, those in a better financial position aren’t as happy. A person close to one of the larger neoclouds said company executives",
+        "published": "2026-12-13T17:31:07.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "nvidia",
+          "chip",
+          "jensen huang",
+          "ceo"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+        "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+        "description": "Deleted lines in GitHub posts say Baidu trained ERNIE-5.5-Omni-Flash on 768 nodes of Nvidia B300-class B30Z GPUs.",
+        "published": "2026-12-13T12:05:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/HyjkjW3DdAhTdeC82Qiz7Q-1920-80.jpg",
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "nvidia",
+          "baidu",
+          "ai model",
+          "gpu"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+        "link": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f?mod=rss_Technology",
+        "description": "Congress’s only physics Ph.D. wants to track where the chips are, but Jensen Huang has resisted.",
+        "published": "2026-12-13T17:00:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-74013262",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "nvidia",
+          "chip",
+          "jensen huang"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B",
+        "link": "https://www.techmeme.com/261213/p19#a261213p19",
+        "description": "Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B — Samsung Electronics Co. is considering an equity investment of around 300 billion won (US$225.9 million) in Rebellions Inc. …",
+        "published": "2026-12-13T21:50:02.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261213/i19.jpg",
+        "via": "Yonhap News Agency",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "samsung",
+          "chip",
+          "valuation",
+          "billion"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says",
+        "description": "Samsung Electronics Co. is considering an equity investment of about 300 billion won ($226 million) in South Korean chip designer Rebellions Inc., Yonhap News reported on Sunday, citing unidentified industry sources.",
+        "published": "2026-12-13T06:45:42.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "samsung",
+          "chip",
+          "billion"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Burns Warns Chip Curbs Could Trigger China Retaliation",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-13/burns-warns-chip-curbs-could-trigger-china-retaliation-video",
+        "description": "Former US Ambassador to China and NATO Nicholas Burns tells Bloomberg This Weekend host David Gura that the Nvidia controversy and proposed congressional restrictions on advanced semiconductor exports could threaten US-China relations ahead of the G20 summit. Burns also discusses prospects for extending the trade truce, the risk of Chinese retaliation and what he sees as a need for stronger US leadership in NATO amid escalating tensions with Russia. (Source: Bloomberg)",
+        "published": "2026-12-13T14:05:23.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_markets",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "chip",
+          "nvidia",
+          "semiconductor"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Apple's move to more powerful Private Cloud Compute infrastructure continues in 2027",
+        "link": "https://appleinsider.com/articles/26/12/13/apples-move-to-more-powerful-private-cloud-compute-infrastructure-continues-in-2027?utm_source=rss",
+        "description": "Private Cloud Compute infrastructure is currently based on M2 Ultra, but that should move to M5 Ultra in 2027 and enable more powerful cloud AI compute. Private Cloud Compute server infrastructure should see upgrades through 2027 A repeated rumor suggests that Apple's plans to enhance its Private Cloud Compute infrastructure is going forward. The current server chips are built around M2 Ultra, but that should change in 2027. According to the \"Power On\" newsletter from Bloomberg, Apple will begin",
+        "published": "2026-12-13T16:16:19.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70237-148040-Mac-mini-Mac-Studio-stack-xl.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "apple",
+          "chip"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC",
+        "link": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+        "description": "SMIC co-founder Xie Zhifeng says China has fallen five or six years behind TSMC in chipmaking, up from one year at its best.",
+        "published": "2026-12-13T13:30:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/RSn2ANs3fmrEwYFfVNm3fg-1920-80.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "tsmc",
+          "chipmaker"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
+        "link": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+        "description": "Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027.",
+        "published": "2026-12-13T13:05:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/ANu9aBzADbe49opeKu4gnP-1920-80.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "huawei",
+          "hbm"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve",
+        "link": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
+        "description": "Five TSMC Lego sets are up for pre-order on the official employee store.",
+        "published": "2026-12-13T12:35:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/QAc94FAnbCqDd3DrHkqAkN-1920-80.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "tsmc",
+          "chip"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader",
+        "link": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
+        "description": "An intrepid developer has released a version of Microsoft Word for Windows 1.0 that runs 'entirely inside WebGPU WGSL shaders.'",
+        "published": "2026-12-13T11:35:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/4MURHWxbWtHd8cUDb7jLhC-1920-80.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "microsoft",
+          "gpu"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
+        "link": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
+        "description": "The Series X has matched an RTX 2080 in one game and lost to an RTX 2060 Super in another.",
+        "published": "2026-12-13T00:45:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/which-nvidia-gpu-is-closest-to-the-xbox-series-x-the-answer-isnt-that-simple/l-intro-1796241677.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "nvidia",
+          "gpu"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules (Financial Times)",
+        "link": "https://www.techmeme.com/261213/p16#a261213p16",
+        "description": "Financial Times: Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules — Rules from Washington on access to chips and Nvidia scandal are complicating talks — Talks between the US and China over AI …",
+        "published": "2026-12-13T17:30:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261213/i16.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "chip",
+          "nvidia"
+        ],
+        "category": "chips_cloud"
+      }
+    ],
+    "other": [
+      {
+        "title": "5 downsides of switching from Google to Microsoft",
+        "link": "https://www.engadget.com/2339152/downsides-switching-from-google-to-microsoft/",
+        "description": "Moving from Google's platform to Microsoft's isn't as simple as you'd hope. Here are some common hang-ups to consider.",
+        "published": "2026-12-13T23:30:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/5-downsides-of-switching-from-google-to-microsoft/l-intro-1796739774.jpg",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "google",
+          "microsoft"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "The useful food apps you probably never knew were available on Apple CarPlay",
+        "link": "https://www.engadget.com/2338829/useful-food-apps-never-knew-apple-carplay/",
+        "description": "If you absolutely need to order lunch without taking your eyes off the road, a handful of chains have apps that can be used right in your car's touchscreen.",
+        "published": "2026-12-13T23:00:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/the-useful-food-apps-you-probably-never-knew-were-available-on-apple-carplay/l-intro-1796657964.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Ex-Apple Towson employees prepare to open their own repair store",
+        "link": "https://appleinsider.com/articles/26/12/13/ex-apple-towson-employees-prepare-to-open-their-own-repair-store?utm_source=rss",
+        "description": "Former Apple employees who worked at the now-closed unionized Towsons Apple Store are preparing to get back to work, by opening a tech repair co-op. Apple Towson Town Center, before closure. Image credit: Apple Apple Towson Town Center in Towson, Maryland was closed on June 20, 2026, as part of a trio of Apple Stores in struggling mall locations. The Towson store was a major closure due to its status of being unionized, but that didn't stop it from being shuttered. Half a year later, it seems th",
+        "published": "2026-12-13T13:45:03.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70233-148037-67804-142890-IMG_4565-xl-xl.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Franse schatkist haalt IT-diensten offline na hack via Microsoft-lek",
+        "link": "https://tweakers.net/nieuws/255576/franse-schatkist-haalt-it-diensten-offline-na-hack-via-microsoft-lek.html",
+        "description": "De Franse ministeries van Economische Zaken en Financiën, Arbeid en Volksgezondheid zijn gehackt. Bij het eerstgenoemde ministerie kwamen de hackers binnen via een kwetsbaarheid in software van Microsoft. Het is niet bekend of de hackers gegevens hebben gestolen.",
+        "published": "2026-12-13T12:21:03.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
+        "priority": 2,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "microsoft"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Microsoft brengt tweede Windows-noodupdate in twee dagen tijd uit",
+        "link": "https://tweakers.net/nieuws/255572/microsoft-brengt-tweede-windows-noodupdate-in-twee-dagen-tijd-uit.html",
+        "description": "Microsoft heeft op 11 december de tweede noodupdate uitgebracht sinds de Patch Tuesday-update van december 2026. Update KB5143899 voor Windows 11 verhelpt een bug waardoor apparaten niet meer via bluetooth konden bellen of gebeld konden worden.",
+        "published": "2026-12-13T10:45:24.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
+        "priority": 2,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "microsoft"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
+        "link": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
+        "description": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”",
+        "published": "2026-12-13T10:00:00.000Z",
+        "source": "Wired",
+        "sourceKey": "wired",
+        "priority": 2,
+        "image": "https://media.wired.com/photos/6b1c78dd7cebfaba95c78c08/master/pass/Origin-of-Life-cr.Mark-Belan-Lede.jpg",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "breakthrough"
+        ],
+        "category": "other"
       }
     ],
     "devices": [
@@ -164,6 +981,110 @@
         "category": "devices"
       },
       {
+        "title": "Apple Watch SE 3 drops to $179, marking return of Black Friday price",
+        "link": "https://appleinsider.com/articles/26/12/13/apple-watch-se-3-drops-to-179-marking-return-of-black-friday-price?utm_source=rss",
+        "description": "Amazon has dropped the Apple Watch SE 3 to $179, a $70 discount that matches its Black Friday price. Pick up an Apple Watch SE 3 for just $179. Perfect for holiday gift-giving, the 40mm Apple Watch SE 3 is on sale for $179 at Amazon right now. It's a good fit for first-time Apple Watch users, as well as those looking for a budget-friendly, yet highly capable, smartwatch. Buy Apple Watch SE 3 for $179 Continue Reading on AppleInsider | Discuss on our Forums",
+        "published": "2026-12-13T14:41:48.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70234-148038-apple-watch-se-3-in-hand-xl.jpg",
+        "baseScore": 6,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "apple",
+          "amazon"
+        ],
+        "category": "devices",
+        "alsoIn": [
+          {
+            "source": "MacRumors",
+            "title": "Apple Watch SE 3 Available at Black Friday Pricing, Starting at $179",
+            "link": "https://www.macrumors.com/2026/12/13/apple-watch-se-3-starting-at-179/"
+          }
+        ]
+      },
+      {
+        "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more",
+        "link": "https://www.techmeme.com/261213/p15#a261213p15",
+        "description": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more — Also: The company is working on a multitasking rethink for iOS 28. … Apple is planning its biggest-ever new product cycle next year, timed to the iPhone's 20th anniversary.",
+        "published": "2026-12-13T16:20:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261213/i15.jpg",
+        "via": "Bloomberg",
+        "baseScore": 5,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices",
+        "alsoIn": [
+          {
+            "source": "9to5Mac",
+            "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
+            "link": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
+          }
+        ]
+      },
+      {
+        "title": "Apple 2027 Product Roadmap: iPhone 20, Glasses, Robot, M7; iOS 28 Multitasking",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking",
+        "description": "Also: The company is working on a multitasking rethink for iOS 28.",
+        "published": "2026-12-13T15:00:02.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices",
+        "alsoIn": [
+          {
+            "source": "9to5Mac",
+            "title": "iOS 28 could revamp iPhone multitasking, per report",
+            "link": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+          }
+        ]
+      },
+      {
+        "title": "Apple's M4 iPad Air dips to $599, save $150 with delivery by Christmas",
+        "link": "https://appleinsider.com/articles/26/12/13/apples-m4-ipad-air-dips-to-599-save-150-with-delivery-by-christmas?utm_source=rss",
+        "description": "Save up to $150 on Apple's M4 iPad Air, with prices as low as $599 and delivery by Christmas. Save $150 on an M4 iPad Air with delivery by Christmas. After slashing prices on MacBook Airs and AirPods, Amazon is now discounting Apple's M4 iPad Air. You can score an 11-inch M4 iPad Air for $599, a discount of $150 off MSRP. Buy M4 iPad Air from $599 Continue Reading on AppleInsider | Discuss on our Forums",
+        "published": "2026-12-13T18:44:20.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70239-148043-ipad-air-m4-sale-xl.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "apple",
+          "amazon"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "description": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+        "published": "2026-12-13T21:51:05.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
         "title": "India says messaging apps like WhatsApp must link new accounts to a phone's SIM card from January 1; the rules for existing users will also be tightened (Reuters)",
         "link": "https://www.techmeme.com/261213/p1#a261213p1",
         "description": "Reuters: India says messaging apps like WhatsApp must link new accounts to a phone's SIM card from January 1; the rules for existing users will also be tightened — India said on Saturday messaging apps like WhatsApp should only allow new accounts to be registered from January 1 if their apps …",
@@ -178,46 +1099,288 @@
           "whatsapp"
         ],
         "category": "devices"
-      }
-    ],
-    "ev_autonomous": [
+      },
       {
-        "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
-        "link": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
-        "description": "Elon Musk responds after a cat refuses to move from a Tesla Cybercab in Miami. The post Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing appeared first on TESLARATI.",
-        "published": "2026-12-13T05:15:40.000Z",
-        "source": "Teslarati",
-        "sourceKey": "teslarati",
-        "priority": 3,
-        "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f923.png",
-        "baseScore": 7,
-        "relevanceScore": 7,
-        "matchedKeywords": [
-          "tesla",
-          "elon musk"
-        ],
-        "category": "ev_autonomous"
-      }
-    ],
-    "chips_cloud": [
-      {
-        "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
-        "link": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
-        "description": "The Series X has matched an RTX 2080 in one game and lost to an RTX 2060 Super in another.",
-        "published": "2026-12-13T00:45:00.000Z",
-        "source": "Engadget",
-        "sourceKey": "engadget",
+        "title": "9to5Mac Overtime 094: A proof of concept",
+        "link": "https://9to5mac.com/2026/12/13/9to5mac-overtime-094-a-proof-of-concept/",
+        "description": "Online shopping used to scare people. Will handing tasks to AI agents feel normal soon too? We talk about where we draw the line with bookings, email, and money. Plus, the iPhone Duo is finally easy to find in stores, and we ask whether anyone really needs a HomeView. Sponsored by Memoket: Memoket Gem is an AI wearable that slots beside your Apple Watch. One press captures a conversation, and KITE memory connects it to what you said weeks ago. Save 10% with code LL86MDO6 on Amazon and Memoket’s",
+        "published": "2026-12-13T21:41:36.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
         "priority": 2,
-        "image": "https://www.engadget.com/img/gallery/which-nvidia-gpu-is-closest-to-the-xbox-series-x-the-answer-isnt-that-simple/l-intro-1796241677.jpg",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/9to5Mac-Overtime-094.jpg?quality=82&#038;strip=all&#038;w=1600",
         "baseScore": 5,
         "relevanceScore": 5,
         "matchedKeywords": [
-          "nvidia",
-          "gpu"
+          "apple",
+          "amazon",
+          "ai agent"
         ],
-        "category": "chips_cloud"
+        "category": "devices"
+      },
+      {
+        "title": "Apple Aims to Release These New Macs Next Year",
+        "link": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/",
+        "description": "Apple plans to release new MacBook Neo, MacBook Air, and MacBook Pro models next year, according to the latest word from Bloomberg's Mark Gurman. Here is what is expected for these Macs: MacBook Neo: A19 Pro chip, 12GB of RAM, and potentially new color options. MacBook Air: M6 chip. MacBook Pro: An updated 14-inch MacBook Pro base model with an M7 chip and potentially a Dynamic Island and an illuminated Apple logo. MacBook Pro (PROLED XDR): M7 Pro and M7 Max chips. Apple is skipping M6 Pro, M6 M",
+        "published": "2026-12-13T16:50:07.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2026/10/MacBook-Pro-PROLED-Touch-1.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "apple",
+          "chip"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Apple Reportedly Plans to Release These New Products by March",
+        "link": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/",
+        "description": "Bloomberg's Mark Gurman today reiterated that Apple plans to unveil an iPhone 18e, iPhone 18, updated entry-level iPad, and new MacBook Neo and MacBook Air models \"by March\" next year. He said none will be \"particularly significant upgrades.\" Here is what is rumored for these devices: iPhone 18e: A20 chip, 9GB of RAM, and longer battery life. iPhone 18: A20 chip, 9GB of RAM, and longer battery life. iPad: A19 chip with Apple Intelligence support, N1 chip with Wi-Fi 7 support, and Apple's power-e",
+        "published": "2026-12-13T16:24:49.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2026/06/MacBook-Neo-on-Yellow-Feature.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "apple",
+          "chip"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "5 Android phones with more RAM than the Samsung Galaxy S26",
+        "link": "https://www.engadget.com/2337903/android-phones-more-ram-than-samsung-galaxy-s26/",
+        "description": "The Samsung Galaxy S26's 12GB of RAM is adequate for most, but there are plenty of good reasons to need more. If so, these are some phones to consider.",
+        "published": "2026-12-13T22:00:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/5-android-phones-with-more-ram-than-the-samsung-galaxy-s26/l-intro-1796367858.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "What to do if your Samsung Weather app is showing the wrong location",
+        "link": "https://www.engadget.com/2339132/samsung-weather-app-wrong-location-what-to-do/",
+        "description": "Stuck with the wrong forecast on your Galaxy phone? Here's how to fix Samsung Weather's location by adjusting permissions, GPS, battery and widgets.",
+        "published": "2026-12-13T21:30:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/what-to-do-if-your-samsung-weather-app-is-showing-the-wrong-location/l-intro-1796738934.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "What is Apple's iCloud Activation Lock and can it be removed?",
+        "link": "https://www.engadget.com/2338824/what-is-apple-icloud-activation-lock/",
+        "description": "Whether you've lost your iPhone or are buying a secondhand one, understanding iCloud Activation Lock can save you from a costly and frustrating mistake.",
+        "published": "2026-12-13T21:00:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/what-is-apples-icloud-activation-lock-and-can-it-be-removed/l-intro-1796584447.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Apple's early 2027 launches will include iPhones, MacBook Neo",
+        "link": "https://appleinsider.com/articles/26/12/13/apples-early-2027-launches-will-include-iphones-macbook-neo?utm_source=rss",
+        "description": "Apple's early 2027 product launches will be fast and furious, with new iPhones joined by updates to the MacBook lines and a refresh of the entry-level iPad. The current iPhone 17 and iPhone 17e Following the massive amount of fall launches, Apple tends to hold off from bringing out anything new until a few months into the new year. When it comes to spring 2027, it seems Apple will be quite busy with its updates. In Sunday's \"Power On\" newsletter for Bloomberg, Mark Gurman recaps reporting on App",
+        "published": "2026-12-13T18:09:58.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70238-148042-69670-146892-67410-141897-Screenshot-2026-04-20-at-81044-PM-Cropped-xl-xl-xl.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Entire Apple Watch range expected to have a major 2027 overhaul",
+        "link": "https://appleinsider.com/articles/26/12/13/entire-apple-watch-range-expected-to-have-a-major-2027-overhaul?utm_source=rss",
+        "description": "The Apple Watch could get a big overhaul in 2027, with the Ultra, standard, and Apple Watch SE models all expected to get a redesign. Apple Watch Series 12 The physical design of the Apple Watch hasn't really changed much over the years, even across multiple models. Rather than a massive revamp each time, Apple has periodic changes to the design, then very minor updates in subsequent years. If Mark Gurman in Sunday's \"Power On\" newsletter for Bloomberg is to be believed 2027 could be the year wh",
+        "published": "2026-12-13T16:34:08.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70236-148041-Apple-Watch-Series-12-Siri-Modular-face-held-xl.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Two New Apple Pencils Expected Alongside Three New iPads Next Year",
+        "link": "https://www.macrumors.com/2026/12/13/two-new-apple-pencils-in-2027-rumor/",
+        "description": "Two new Apple Pencil models will be released alongside new iPad, iPad Air, and iPad Pro models in the first half of 2027, according to Bloomberg's Mark Gurman. Specifically, he said new versions of the lower-end Apple Pencil with a USB-C port and the higher-end Apple Pencil Pro are in the works. reported that Apple was working to satisfy upcoming EU requirements related to making batteries more replaceable, leading him to believe that the new Apple Pencil models could be equipped with \"new batte",
+        "published": "2026-12-13T16:11:00.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2023/10/Apple-Pencil-USB-C-sliding-cap-feature.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Apple Watch May Receive 'Full Redesign' Alongside 'Major Changes' to watchOS 28 Next Year",
+        "link": "https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/",
+        "description": "Bloomberg's Mark Gurman today said to expect \"major changes\" to the Apple Watch on both the hardware and software fronts next year. In his Power On newsletter, Gurman wrote that Apple is preparing to \"shake up\" the Apple Watch experience, with \"full redesigns\" possible for the Apple Watch Series 13, Apple Watch Ultra 5, and Apple Watch SE 4 next year. He said the overhaul will go beyond hardware, with Apple apparently also eyeing a \"fundamental rethinking\" of watchOS. Gurman said the watchOS 28",
+        "published": "2026-12-13T15:54:14.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2026/09/apple-watch-series-12.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "How I’m setting up my Google Pixel to unplug for a week",
+        "link": "https://9to5google.com/2026/12/13/google-pixel-vacation-mode/",
+        "description": "By the time you’re reading this, I’m off to disconnect from the web for a week. Here’s how I’m setting up my Google Pixel 10 to help out with that. 9to5Google Weekender by Ben Schoon is a part of our free newsletter that also includes ‘Inbox,’ a twice-weekly roundup of key stories from around the web by Daniel Bader. Sign up here to get Weekender delivered to your inbox every Sunday along with ‘Inbox’ on Tuesday and Thursday. You can find past issues here. Sign up below to access the web version",
+        "published": "2026-12-13T14:00:00.000Z",
+        "source": "9to5Google",
+        "sourceKey": "9to5google",
+        "priority": 2,
+        "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/01/pixel-10-matte-2.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "I tested the iPhone 18 Pro Max’s 60W charging, and Google’s Pixel looks embarrassingly slow",
+        "link": "https://www.androidauthority.com/iphone-18-pro-charging-test-3745183/",
+        "description": "iPhone 18 Pro Max vs Galaxy S26 Ultra vs Pixel 11 Pro XL: Which charges the fastest?",
+        "published": "2026-12-13T12:00:38.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/iPhone-vs-Galaxy-vs-Pixel-cameras.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Huawei launches EMUI 16 beta program testing",
+        "link": "https://www.gsmarena.com/huawei_launches_emui_16_beta_program_testing-news-75885.php",
+        "description": "Huawei's Chinese smartphones migrated to HarmonyOS some time ago, but the global units are still running EMUI, which in turn is based on older open-source Android versions. It took nearly two years for the company to introduce a major OS upgrade and is now launching the EMUI 16 beta program for eligible devices. The Huawei Pura X Max launched with EMUI 16 and older devices can expect the update in the coming months. But for now, only users who are willing to be beta testers can try out the brand",
+        "published": "2026-12-13T18:31:02.000Z",
+        "source": "GSMArena",
+        "sourceKey": "gsmarena",
+        "priority": 3,
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-emui-16-beta-open/-184x111/gsmarena_000.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "huawei"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Samsung is reportedly preparing sleep detection for the Galaxy Buds4 and Buds4 Pro",
+        "link": "https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php",
+        "description": "Samsung's Galaxy Buds On, its first clip-on earbuds, came with a feature that automatically pauses media once you fall asleep. Today, signs that it's also on its way to the Galaxy Buds4 and Galaxy Buds4 Pro have been spotted. A code string reading \"pause_media_when_you_are_asleep\" has turned up in a new version of the Buds Manager app for the Buds4 series. This way, music, podcasts, or audiobooks you put on before bed won't keep playing all night. That said, sleeping with these earbuds in probab",
+        "published": "2026-12-13T16:01:02.000Z",
+        "source": "GSMArena",
+        "sourceKey": "gsmarena",
+        "priority": 3,
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-buds4-sleep/-184x111/gsmarena_000.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Huawei Pura X Max camera samples: A walk through Istanbul",
+        "link": "https://www.gsmarena.com/huawei_pura_x_max_camera_samples_a_walk_through_istanbul-news-75889.php",
+        "description": "We were in Istanbul earlier this week for the global launch of Huawei's Pura X Max. It's been a while since the phone launched in China, but it's only now making its way overseas. We've had the opportunity to spend several weeks with the device, and our full review is already up. Still, taking a phone out on a trip is a rather different experience from putting it through our usual review routine. Istanbul, with its narrow streets, colorful architecture, bustling markets and expansive waterfront,",
+        "published": "2026-12-13T13:37:02.000Z",
+        "source": "GSMArena",
+        "sourceKey": "gsmarena",
+        "priority": 3,
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-pura-x-max-istanbul/-184x111/gsmarena_003.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "huawei"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Weekly poll: What do you think about the Xiaomi 18? Would you rather have it or the Xiaomi 18 Pro?",
+        "link": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_xiaomi_18_would_you_rather_have_it_or_the_xiaomi_18_pro-news-75856.php",
+        "description": "We ran two polls for the Xiaomi 18 Pro and the 18 Pro Max. The first one was after the Pro pair was announced in China and was won by the larger phone. The second poll was after the steep global pricing was unveiled and the smaller, cheaper 18 Pro took the win. But did it win because it was smaller or because it was cheaper? Hold on to that thought as the Xiaomi 18 was just unveiled in China. The phone is essentially identical to the Pro model except for two display features: one, there is no se",
+        "published": "2026-12-13T11:02:02.000Z",
+        "source": "GSMArena",
+        "sourceKey": "gsmarena",
+        "priority": 3,
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-poll-xiaomi-18/-184x111/gsmarena_000.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "xiaomi"
+        ],
+        "category": "devices"
+      }
+    ],
+    "regulation": [
+      {
+        "title": "Microsoft President Calls on Congress to Move Faster on AI Rules",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules",
+        "description": "Microsoft Corp. President Brad Smith called on the incoming Democratic-led Congress to speed up the pace of artificial intelligence regulation, saying legal guardrails are needed to give Americans confidence that AI can be a force for good.",
+        "published": "2026-12-13T18:25:35.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "microsoft",
+          "artificial intelligence",
+          "regulation"
+        ],
+        "category": "regulation"
       }
     ]
   },
-  "totalArticles": 6
+  "totalArticles": 67
 }
