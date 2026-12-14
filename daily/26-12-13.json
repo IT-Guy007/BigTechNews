@@ -4,7 +4,7 @@
   "title": "Sunday, Dec 13",
   "dateRange": "December 13, 2026",
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T23:50:54.459Z",
+  "generatedAt": "2026-12-14T14:13:41.845Z",
   "highlights": [
     {
       "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
@@ -861,6 +861,22 @@
           "nvidia"
         ],
         "category": "chips_cloud"
+      },
+      {
+        "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
+        "link": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+        "description": "Bad update, not a cyberattack, was the cause of 11-hour SNAFU",
+        "published": "2026-12-13T22:22:10.000Z",
+        "source": "The Register",
+        "sourceKey": "theregister",
+        "priority": 2,
+        "image": "https://image.theregister.com/?imageId=257741&width=800",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "microsoft"
+        ],
+        "category": "chips_cloud"
       }
     ],
     "other": [
@@ -894,6 +910,22 @@
         "relevanceScore": 4,
         "matchedKeywords": [
           "apple"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Google Fi adds Verizon as a second 5G network",
+        "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+        "description": "https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n... https://arstechnica.com/google/2026/11/google-fi-adds-suppor... Comments URL: https://news.ycombinator.com/item?id=50879762 Points: 259 # Comments: 182",
+        "published": "2026-12-13T18:56:23.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
         ],
         "category": "other"
       },
@@ -1382,5 +1414,5 @@
       }
     ]
   },
-  "totalArticles": 67
+  "totalArticles": 69
 }
