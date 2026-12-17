@@ -4,7 +4,7 @@
   "title": "Wednesday, Dec 16",
   "dateRange": "December 16, 2026",
   "date": "2026-12-16",
-  "generatedAt": "2026-12-17T13:11:29.938Z",
+  "generatedAt": "2026-12-17T19:03:02.527Z",
   "highlights": [
     {
       "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
@@ -563,6 +563,31 @@
         "category": "ai"
       },
       {
+        "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+        "link": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+        "description": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them",
+        "published": "2026-12-16T22:06:52.000Z",
+        "source": "The Register",
+        "sourceKey": "theregister",
+        "priority": 2,
+        "image": "https://image.theregister.com/?imageId=5314884&width=800",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "lawsuit",
+          "openai",
+          "anthropic"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "The Register",
+            "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+            "link": "https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165"
+          }
+        ]
+      },
+      {
         "title": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it (Claude)",
         "link": "https://www.techmeme.com/261216/p60#a261216p60",
         "description": "Claude: Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it — ShareCopy link — Starting today, users can sign up or sign in to supported plugins with their Claude account. Plugins connect Claude to apps and tools.",
@@ -617,20 +642,20 @@
         "category": "ai"
       },
       {
-        "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
-        "link": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
-        "description": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them",
-        "published": "2026-12-16T22:06:52.000Z",
-        "source": "The Register",
-        "sourceKey": "theregister",
+        "title": "OpenAI claims another breakthrough in million-dollar maths challenge",
+        "link": "https://www.euronews.com/2026/12/16/openai-claims-another-breakthrough-in-million-dollar-maths-challenge",
+        "description": "The company says one of its AI models has proved Beal's conjecture, but the result has yet to be independently verified, amid growing questions about what AI's mathematical advances could mean for online security.",
+        "published": "2026-12-16T12:03:38.000Z",
+        "source": "Euronews Next",
+        "sourceKey": "euronews_next",
         "priority": 2,
-        "image": "https://image.theregister.com/?imageId=5314884&width=800",
+        "image": null,
         "baseScore": 11,
         "relevanceScore": 11,
         "matchedKeywords": [
-          "lawsuit",
           "openai",
-          "anthropic"
+          "breakthrough",
+          "ai model"
         ],
         "category": "ai"
       },
@@ -5546,5 +5571,5 @@
       }
     ]
   },
-  "totalArticles": 294
+  "totalArticles": 295
 }
