@@ -4,7 +4,7 @@
   "title": "Wednesday, Dec 16",
   "dateRange": "December 16, 2026",
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T17:17:25.409Z",
+  "generatedAt": "2026-12-17T00:08:31.812Z",
   "highlights": [
     {
       "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
@@ -23,6 +23,27 @@
         "openai",
         "anthropic",
         "spacex"
+      ],
+      "category": "ai"
+    },
+    {
+      "title": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks",
+      "link": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/",
+      "description": "Attorneys general in Rhode Island, New Mexico, Kentucky, and New Hampshire today sued Anthropic, OpenAI, Meta, Google, and other AI companies over frontier AI models. Apple is not named in the lawsuit. The states want to stop the training and release of high-risk AI models until companies can show that they're \"reasonably safe.\" They're also asking for independent oversight requirements, disclosure of safety incidents, whistleblower protections, and limits on using AI to lead or replace humans i",
+      "published": "2026-12-16T22:01:38.000Z",
+      "source": "MacRumors",
+      "sourceKey": "macrumors",
+      "priority": 2,
+      "image": "https://images.macrumors.com/article-new/2025/12/openai-logo-orange.jpg",
+      "baseScore": 22,
+      "relevanceScore": 22,
+      "matchedKeywords": [
+        "openai",
+        "anthropic",
+        "google",
+        "apple",
+        "meta",
+        "ai model"
       ],
       "category": "ai"
     },
@@ -69,6 +90,27 @@
       "category": "ai"
     },
     {
+      "title": "Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 (Reuters)",
+      "link": "https://www.techmeme.com/261216/p66#a261216p66",
+      "description": "Reuters: Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 — Elon Musk's SpaceX (SPCX.O) is developing an AI chip with Broadcom (AVGO.O), according to two people briefed on the plans, a move that could reduce SpaceX's reliance on Nvidia.",
+      "published": "2026-12-16T21:45:02.000Z",
+      "source": "Techmeme",
+      "sourceKey": "techmeme",
+      "priority": 1,
+      "image": "http://www.techmeme.com/261216/i66.jpg",
+      "baseScore": 19,
+      "relevanceScore": 19,
+      "matchedKeywords": [
+        "spacex",
+        "broadcom",
+        "tsmc",
+        "chip",
+        "nvidia",
+        "elon musk"
+      ],
+      "category": "chips_cloud"
+    },
+    {
       "title": "Anthropic and Arm announce they have been co-developing the Model Hardware Standard, which gives AI agents a way to operate physical equipment safely",
       "link": "https://www.techmeme.com/261216/p52#a261216p52",
       "description": "Anthropic and Arm announce they have been co-developing the Model Hardware Standard, which gives AI agents a way to operate physical equipment safely — Anthropic PBC is partnering with Arm Holdings Plc on a software standard that allows artificial intelligence tools like Claude to work better …",
@@ -102,147 +144,106 @@
       ]
     },
     {
-      "title": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026 (Bloomberg)",
-      "link": "https://www.techmeme.com/261216/p53#a261216p53",
-      "description": "Bloomberg: Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026 — Anthropic PBC is in talks with lenders to raise about $17 billion to buy chips from Nvidia Corp., the first such deal …",
-      "published": "2026-12-16T16:45:01.000Z",
-      "source": "Techmeme",
-      "sourceKey": "techmeme",
+      "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
+      "link": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+      "description": "OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation.",
+      "published": "2026-12-16T21:43:25.000Z",
+      "source": "Engadget",
+      "sourceKey": "engadget",
+      "priority": 2,
+      "image": "https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg",
+      "baseScore": 17,
+      "relevanceScore": 17,
+      "matchedKeywords": [
+        "lawsuit",
+        "google",
+        "meta",
+        "openai",
+        "anthropic",
+        "ai regulation"
+      ],
+      "category": "ai"
+    },
+    {
+      "title": "SpaceX is Working on an Nvidia Alternative with Broadcom",
+      "link": "https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom",
+      "description": "SpaceX is working with Broadcom on an artificial intelligence chip, Reuters reported. The chip is expected to begin production in mid-2028 and be fabricated by Taiwan Semiconductor Manufacturing Company, the outlet reported. Broadcom has emerged as a significant rival to Nvidia, the dominant ...",
+      "published": "2026-12-16T22:14:54.000Z",
+      "source": "The Information",
+      "sourceKey": "theinformation",
       "priority": 1,
-      "image": "http://www.techmeme.com/261216/i53.jpg",
-      "baseScore": 14,
-      "relevanceScore": 14,
+      "image": null,
+      "baseScore": 16,
+      "relevanceScore": 16,
       "matchedKeywords": [
         "nvidia",
-        "anthropic",
-        "chip",
-        "billion"
+        "spacex",
+        "broadcom",
+        "artificial intelligence",
+        "semiconductor",
+        "chip"
       ],
       "category": "chips_cloud"
     },
     {
-      "title": "Apple (AAPL), Micron (MU) Announce $8.5 Billion Deal for 5G Modem Memory Product",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
-      "description": "Apple Inc. and Micron Technology Inc. said they have an $8.5 billion partnership to develop memory that can be integrated into Apple’s 5G cellular modems, the iPhone maker’s latest effort to follow through on a $600 billion US manufacturing pledge.",
-      "published": "2026-12-16T14:36:00.000Z",
-      "source": "Bloomberg",
-      "sourceKey": "bloomberg_tech",
+      "title": "Google Agrees to Let Schools use AI-Free Search Engine under FTC Settlement",
+      "link": "https://www.theinformation.com/briefings/google-agrees-let-schools-use-ai-free-search-engine-ftc-settlement",
+      "description": "Google agreed to pay $1 billion and let schools and parents use its search engine without AI features as part of a settlement with the U.S. Federal Trade Commission. The agreement resolves FTC charges that Google was turning on AI features in search and its Gemini chatbot without notifying ...",
+      "published": "2026-12-16T19:16:53.000Z",
+      "source": "The Information",
+      "sourceKey": "theinformation",
       "priority": 1,
       "image": null,
-      "baseScore": 10,
-      "relevanceScore": 13,
-      "matchedKeywords": [
-        "apple",
-        "micron",
-        "billion"
-      ],
-      "category": "chips_cloud",
-      "alsoIn": [
-        {
-          "source": "Bloomberg",
-          "title": "Apple, Micron Sign $8.5 Billion Deal to Develop Memory in US",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-16/micon-apple-enter-8-5b-memory-product-partnership-video"
-        },
-        {
-          "source": "CNBC",
-          "title": "Apple announces $8.5 billion deal with Micron for memory",
-          "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
-        },
-        {
-          "source": "9to5Mac",
-          "title": "Apple’s $8.5 billion Micron deal will bring a first to US chip manufacturing",
-          "link": "https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/"
-        },
-        {
-          "source": "MacRumors",
-          "title": "Apple Strikes $8.5 Billion US-Made Memory Deal for Future Modems",
-          "link": "https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/"
-        }
-      ]
-    },
-    {
-      "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
-      "description": "OpenAI said it’s been able to persuade more website owners to unblock its artificial intelligence assistant, a key development in its push to bring so-called AI agents into the mainstream.",
-      "published": "2026-12-16T14:44:46.000Z",
-      "source": "Bloomberg",
-      "sourceKey": "bloomberg_tech",
-      "priority": 1,
-      "image": null,
-      "baseScore": 13,
-      "relevanceScore": 13,
-      "matchedKeywords": [
-        "openai",
-        "chatgpt",
-        "ai agent",
-        "artificial intelligence"
-      ],
-      "category": "ai"
-    },
-    {
-      "title": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
-      "link": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
-      "description": "Today, we're starting to roll out our most significant protections to date for teens and parents on Instagram and Facebook. The post Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us appeared first on Meta Newsroom.",
-      "published": "2026-12-16T13:30:06.000Z",
-      "source": "Meta Newsroom",
-      "sourceKey": "meta_news",
-      "priority": 1,
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/Rolling-out-our-strongest-teen-protections-on-Instagram-and-Facebook_Header.jpg?fit=1920%2C1080",
-      "baseScore": 13,
-      "relevanceScore": 13,
-      "matchedKeywords": [
-        "meta",
-        "facebook",
-        "instagram"
-      ],
-      "category": "other"
-    },
-    {
-      "title": "‘Stupid chip’: Trump marvels at Anthropic’s rise at G20 dinner with Xi",
-      "link": "https://www.scmp.com/tech/big-tech/article/3378338/stupid-chip-trump-marvels-anthropics-rise-g20-dinner-xi",
-      "description": "US President Donald Trump poked fun at Silicon Valley’s billionaires during a Group of 20 dinner attended by President Xi Jinping at Mar-a-Lago, Florida, singling out Anthropic CEO Dario Amodei and the astronomical fortunes made in the artificial intelligence boom. Trump contrasted his own real estate career with the vast fortunes generated by AI, an area in which the United States and China are locked in fierce competition. “Anthropic, a little company called Anthropic that they started five...",
-      "published": "2026-12-16T10:37:15.000Z",
-      "source": "SCMP",
-      "sourceKey": "scmp_tech",
-      "priority": 2,
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/3e4e486c-ef43-4d28-ab8e-4c6458d6da69_72818461.jpg?itok=dfstWjZa&v=1797417429",
-      "baseScore": 13,
-      "relevanceScore": 13,
-      "matchedKeywords": [
-        "anthropic",
-        "chip",
-        "dario amodei",
-        "artificial intelligence",
-        "ceo"
-      ],
-      "category": "ai"
-    },
-    {
-      "title": "The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date",
-      "link": "https://www.techmeme.com/261216/p51#a261216p51",
-      "description": "The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date — Alphabet's (GOOGL.O) Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims …",
-      "published": "2026-12-16T16:30:01.000Z",
-      "source": "Techmeme",
-      "sourceKey": "techmeme",
-      "priority": 1,
-      "image": "http://www.techmeme.com/261216/i51.jpg",
-      "via": "Reuters",
-      "baseScore": 11,
-      "relevanceScore": 12,
+      "baseScore": 12,
+      "relevanceScore": 15,
       "matchedKeywords": [
         "google",
         "ftc",
-        "alphabet",
+        "gemini",
         "billion"
       ],
-      "category": "regulation",
+      "category": "ai",
       "alsoIn": [
+        {
+          "source": "Techmeme",
+          "title": "The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date",
+          "link": "https://www.techmeme.com/261216/p51#a261216p51"
+        },
         {
           "source": "Bloomberg",
           "title": "Google to Let Schools Opt Out of AI in Search Under FTC Deal",
           "link": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+        },
+        {
+          "source": "SCMP",
+          "title": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement"
         }
       ]
+    },
+    {
+      "title": "Tesla Wants To Bring The Robotaxi Fight To Waymo's Home Turf",
+      "link": "https://insideevs.com/news/819105/tesla-robotaxi-california-driverless-permit/",
+      "description": "Elon Musk's company applied for a driverless testing permit in California, bringing it a bit closer to launching autonomous rides there.",
+      "published": "2026-12-16T18:58:31.000Z",
+      "source": "InsideEVs",
+      "sourceKey": "insideevs",
+      "priority": 2,
+      "image": "https://cdn.motor1.com/images/mgl/ojE2Gl/s3/tesla-cybercab-in-miami-florida.jpg",
+      "baseScore": 15,
+      "relevanceScore": 15,
+      "matchedKeywords": [
+        "tesla",
+        "waymo",
+        "robotaxi",
+        "elon musk"
+      ],
+      "category": "ev_autonomous"
     }
   ],
   "byCategory": {
@@ -264,6 +265,27 @@
           "openai",
           "anthropic",
           "spacex"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks",
+        "link": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/",
+        "description": "Attorneys general in Rhode Island, New Mexico, Kentucky, and New Hampshire today sued Anthropic, OpenAI, Meta, Google, and other AI companies over frontier AI models. Apple is not named in the lawsuit. The states want to stop the training and release of high-risk AI models until companies can show that they're \"reasonably safe.\" They're also asking for independent oversight requirements, disclosure of safety incidents, whistleblower protections, and limits on using AI to lead or replace humans i",
+        "published": "2026-12-16T22:01:38.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2025/12/openai-logo-orange.jpg",
+        "baseScore": 22,
+        "relevanceScore": 22,
+        "matchedKeywords": [
+          "openai",
+          "anthropic",
+          "google",
+          "apple",
+          "meta",
+          "ai model"
         ],
         "category": "ai"
       },
@@ -343,6 +365,68 @@
         ]
       },
       {
+        "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
+        "link": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+        "description": "OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation.",
+        "published": "2026-12-16T21:43:25.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg",
+        "baseScore": 17,
+        "relevanceScore": 17,
+        "matchedKeywords": [
+          "lawsuit",
+          "google",
+          "meta",
+          "openai",
+          "anthropic",
+          "ai regulation"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google Agrees to Let Schools use AI-Free Search Engine under FTC Settlement",
+        "link": "https://www.theinformation.com/briefings/google-agrees-let-schools-use-ai-free-search-engine-ftc-settlement",
+        "description": "Google agreed to pay $1 billion and let schools and parents use its search engine without AI features as part of a settlement with the U.S. Federal Trade Commission. The agreement resolves FTC charges that Google was turning on AI features in search and its Gemini chatbot without notifying ...",
+        "published": "2026-12-16T19:16:53.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 12,
+        "relevanceScore": 15,
+        "matchedKeywords": [
+          "google",
+          "ftc",
+          "gemini",
+          "billion"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "Techmeme",
+            "title": "The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date",
+            "link": "https://www.techmeme.com/261216/p51#a261216p51"
+          },
+          {
+            "source": "Bloomberg",
+            "title": "Google to Let Schools Opt Out of AI in Search Under FTC Deal",
+            "link": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal"
+          },
+          {
+            "source": "TechCrunch",
+            "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+            "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+          },
+          {
+            "source": "SCMP",
+            "title": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
+            "link": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement"
+          }
+        ]
+      },
+      {
         "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents",
         "link": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
         "description": "OpenAI said it’s been able to persuade more website owners to unblock its artificial intelligence assistant, a key development in its push to bring so-called AI agents into the mainstream.",
@@ -382,6 +466,46 @@
         "category": "ai"
       },
       {
+        "title": "Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners",
+        "link": "https://www.wsj.com/tech/ai/google-rolls-out-new-gemini-cybersecurity-model-to-select-cyber-partners-1b5d6353?mod=rss_Technology",
+        "description": "Gemini Titanium, which is being released only to partners who meet heightened review standards, outperforms other frontier AI models on a range of cybersecurity benchmarks, the company said.",
+        "published": "2026-12-16T17:39:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-28918702",
+        "baseScore": 9,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "google",
+          "gemini",
+          "ai model"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "The Information",
+            "title": "Google Unveils New Cybersecurity Model, Gemini Titanium",
+            "link": "https://www.theinformation.com/briefings/google-unveils-new-cybersecurity-model-gemini-titanium"
+          },
+          {
+            "source": "Techmeme",
+            "title": "Google unveils Gemini Titanium, its new frontier cybersecurity model, available to approved partners through Fairwind Beacon, a new tier of its Fairwind Program",
+            "link": "https://www.techmeme.com/261216/p49#a261216p49"
+          },
+          {
+            "source": "9to5Google",
+            "title": "Gemini Titanium is Google’s new frontier cybersecurity model",
+            "link": "https://9to5google.com/2026/12/16/gemini-titanium/"
+          },
+          {
+            "source": "The Decoder",
+            "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+            "link": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/"
+          }
+        ]
+      },
+      {
         "title": "Three Things I Learned Living With AI Devices",
         "link": "https://www.wsj.com/tech/personal-tech/three-things-i-learned-living-with-ai-devices-7b91dbcc?mod=rss_Technology",
         "description": "Reviewing Meta’s new Muse Charm and Google’s Intelligent Eyewear. Plus, trying Apple’s revamped Health app, OpenAI’s terrifyingly fast voice-controlled computer agent, and finding your phone’s built-in sleep sounds.",
@@ -397,6 +521,61 @@
           "apple",
           "meta",
           "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Four states sue AI labs over frontier model safety practices",
+        "link": "https://siliconangle.com/2026/12/16/four-states-sue-ai-labs-over-frontier-model-safety-practices/",
+        "description": "A group of four state attorneys general has sued the world’s largest artificial intelligence labs over their safety practices. The attorneys general of New Hampshire, New Mexico, Kentucky and Rhode Island filed the complaint today with the latter state’s federal district court. The lawsuit names nine companies as defendants. The group includes Anthropic PBC, OpenAI […] The post Four states sue AI labs over frontier model safety practices appeared first on SiliconANGLE.",
+        "published": "2026-12-16T21:30:58.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/AI-1.png",
+        "baseScore": 12,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "openai",
+          "anthropic",
+          "artificial intelligence",
+          "lawsuit"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+        "link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
+        "description": "The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial intelligence is accelerating the development of its own successors.",
+        "published": "2026-12-16T19:46:03.000Z",
+        "source": "Decrypt",
+        "sourceKey": "decrypt",
+        "priority": 3,
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/dario-amodei-anthropic-decrypt-style-03-gID_7.jpg@png",
+        "baseScore": 12,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "anthropic",
+          "ai safety",
+          "claude",
+          "artificial intelligence"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it (Claude)",
+        "link": "https://www.techmeme.com/261216/p60#a261216p60",
+        "description": "Claude: Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it — ShareCopy link — Starting today, users can sign up or sign in to supported plugins with their Claude account. Plugins connect Claude to apps and tools.",
+        "published": "2026-12-16T19:35:00.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261216/i60.jpg",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "anthropic",
+          "claude"
         ],
         "category": "ai"
       },
@@ -438,6 +617,24 @@
         "category": "ai"
       },
       {
+        "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+        "link": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+        "description": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them",
+        "published": "2026-12-16T22:06:52.000Z",
+        "source": "The Register",
+        "sourceKey": "theregister",
+        "priority": 2,
+        "image": "https://image.theregister.com/?imageId=5314884&width=800",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "lawsuit",
+          "openai",
+          "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "KI und Urheberrecht: New York Times schließt Abkommen mit Google",
         "link": "https://www.heise.de/news/KI-und-Urheberrecht-New-York-Times-schliesst-Abkommen-mit-Google-11563062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
         "description": "Die New York Times schließt einen KI-Lizenzvertrag mit Google. Der Urheberrechtsstreit des Verlags mit OpenAI und Microsoft dauert weiter an.",
@@ -456,16 +653,69 @@
         "category": "ai"
       },
       {
-        "title": "Google Unveils New Cybersecurity Model, Gemini Titanium",
-        "link": "https://www.theinformation.com/briefings/google-unveils-new-cybersecurity-model-gemini-titanium",
-        "description": "Google on Wednesday unveiled a new cybersecurity-focused model as part of its Gemini 4 series that it said will be used to power an agent integrated within its Wiz security unit. The new model, Gemini 4 Titanium, will also be available to a subset of participants in Fairwind, its program to help ...",
-        "published": "2026-12-16T16:01:03.000Z",
-        "source": "The Information",
-        "sourceKey": "theinformation",
+        "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+        "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+        "description": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
+        "published": "2026-12-16T20:36:03.000Z",
+        "source": "Decrypt",
+        "sourceKey": "decrypt",
+        "priority": 3,
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg@png",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "openai",
+          "bitcoin",
+          "quantum computer"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet",
+        "link": "https://www.techmeme.com/261216/p64#a261216p64",
+        "description": "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet — You'll have to choose between the company's two assistants. — Keep up with Engadget: — Meta is beginning to integrate its AI agent into its lineup of smart glasses.",
+        "published": "2026-12-16T21:15:03.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
         "priority": 1,
-        "image": null,
+        "image": "http://www.techmeme.com/261216/i64.jpg",
+        "via": "Engadget",
+        "baseScore": 6,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "meta",
+          "ai agent"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "The Verge",
+            "title": "You can talk to Muse on Meta’s AI smart glasses now",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+          },
+          {
+            "source": "TechCrunch",
+            "title": "Muse arrives on Meta AI glasses in the US",
+            "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+          },
+          {
+            "source": "Engadget",
+            "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
+            "link": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/"
+          }
+        ]
+      },
+      {
+        "title": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live (Google)",
+        "link": "https://www.techmeme.com/261216/p62#a261216p62",
+        "description": "Google: Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live — Today, we're announcing Gemini Live 1 and Gemini Live Duplex 1. Built on a shared foundation of low-latency audio-visual dialogue …",
+        "published": "2026-12-16T20:35:02.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261216/i62.jpg",
         "baseScore": 8,
-        "relevanceScore": 10,
+        "relevanceScore": 9,
         "matchedKeywords": [
           "google",
           "gemini"
@@ -473,16 +723,46 @@
         "category": "ai",
         "alsoIn": [
           {
-            "source": "Techmeme",
-            "title": "Google unveils Gemini Titanium, its new frontier cybersecurity model, available to approved partners through Fairwind Beacon, a new tier of its Fairwind Program",
-            "link": "https://www.techmeme.com/261216/p49#a261216p49"
-          },
-          {
-            "source": "9to5Google",
-            "title": "Gemini Titanium is Google’s new frontier cybersecurity model",
-            "link": "https://9to5google.com/2026/12/16/gemini-titanium/"
+            "source": "Hacker News",
+            "title": "Gemini Live 1 and Gemini Live Duplex 1",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
           }
         ]
+      },
+      {
+        "title": "How ChatGPT Memory Works and Where to See What It Saved About You",
+        "link": "https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data/",
+        "description": "OpenAI had said the chatbot would avoid saving sensitive details. It recorded them for more than a third of users in an analysis.",
+        "published": "2026-12-16T22:00:32.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "chatgpt",
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+        "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+        "description": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+        "published": "2026-12-16T17:49:10.000Z",
+        "source": "Ars Technica",
+        "sourceKey": "arstechnica",
+        "priority": 1,
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "google",
+          "billion",
+          "ftc"
+        ],
+        "category": "ai"
       },
       {
         "title": "OpenAI thinks AI agents need to get simpler",
@@ -537,6 +817,121 @@
         "category": "ai"
       },
       {
+        "title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
+        "link": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/",
+        "description": "Google LLC today launched Gemini Titanium, an artificial intelligence model built for cybersecurity work that is being offered only to vetted partners, alongside two new voice models in its Gemini Live range. Titanium is aimed at security teams up against hackers who have started automating cyberattacks with AI agents. According to Google, the new model […] The post Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models appeared first on SiliconANGLE.",
+        "published": "2026-12-16T22:29:55.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/geminititanium.png",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "google",
+          "gemini",
+          "artificial intelligence",
+          "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+        "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+        "description": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+        "published": "2026-12-16T14:00:00.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "adobe",
+          "generative ai"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "The Verge",
+            "title": "Photoshop and Lightroom will let you disable generative AI",
+            "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+          },
+          {
+            "source": "MacRumors",
+            "title": "Photoshop and Lightroom Now Let You Disable Generative AI",
+            "link": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/"
+          }
+        ]
+      },
+      {
+        "title": "Google's Gemini Live Duplex 1 ranks #1 on Artificial Analysis' Speech to Speech Index, just above Phonic 1.1; Gemini Live 1 is #3 at under half Duplex 1's price (@artificialanlys)",
+        "link": "https://www.techmeme.com/261216/p63#a261216p63",
+        "description": "@artificialanlys: Google's Gemini Live Duplex 1 ranks #1 on Artificial Analysis' Speech to Speech Index, just above Phonic 1.1; Gemini Live 1 is #3 at under half Duplex 1's price — Google's Gemini Live Duplex 1 (Medium) takes #1 on the Artificial Analysis Speech to Speech Index at 90.9, and Gemini Live 1 (High) ranks #3 at 89.6 ➤ Speech to Speech Index: Phonic 1.1 (High) sits between them at 90.2 ➤ 𝜏-Voice 2.0: Gemini Live 1 86.9% (#2), Gemini Li...",
+        "published": "2026-12-16T21:00:57.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/img/pml.png",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "google",
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Options Action: A massive trade just happened in Anthropic",
+        "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
+        "description": "One of the biggest options trade of the day involved a bullish roll on Anthropic",
+        "published": "2026-12-16T20:56:25.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_top",
+        "priority": 1,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google scraps plan to force schools to allow AI summaries to use search",
+        "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+        "description": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.\" Parents will also get access to similar options for thei",
+        "published": "2026-12-16T18:20:59.000Z",
+        "source": "The Verge",
+        "sourceKey": "theverge",
+        "priority": 1,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "google",
+          "ftc"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+        "link": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+        "description": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
+        "published": "2026-12-16T17:00:00.000Z",
+        "source": "Google",
+        "sourceKey": "google_blog",
+        "priority": 1,
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-600x600.format-webp.webp",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "google",
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Google says Titanium helped researchers discover 100+ zero-days in widely used software in 48 hours; Titanium is priced at $6/1M input and $30/1M output tokens",
         "link": "https://www.techmeme.com/261216/p50#a261216p50",
         "description": "Google says Titanium helped researchers discover 100+ zero-days in widely used software in 48 hours; Titanium is priced at $6/1M input and $30/1M output tokens — Google says Titanium performs certain enterprise security tasks using 40% fewer external tool calls and 16% fewer tokens than Gemini 4 Neon.",
@@ -546,6 +941,23 @@
         "priority": 1,
         "image": "http://www.techmeme.com/261216/i50.jpg",
         "via": "VentureBeat",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "google",
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
+        "link": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+        "description": "Boost campaign ROI with 2026 Google Marketing Platform launches, including Commerce Media Suite and Gemini tools. See what's new.",
+        "published": "2026-12-16T14:00:00.000Z",
+        "source": "Google",
+        "sourceKey": "google_blog",
+        "priority": 1,
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/0118-GMPWrapped_16x9-Frame01.max-600x600.format-webp.webp",
         "baseScore": 8,
         "relevanceScore": 8,
         "matchedKeywords": [
@@ -604,6 +1016,75 @@
         "category": "ai"
       },
       {
+        "title": "Google’s Attempt to Force AI on Students Turns Into a Billion-Dollar Boondoggle",
+        "link": "https://gizmodo.com/googles-attempt-to-force-ai-on-students-turns-into-a-billion-dollar-boondoggle-2000853565",
+        "description": "Google insisted schools couldn't have Search without AI. A record $1 billion FTC settlement apparently changed its mind.",
+        "published": "2026-12-16T21:40:26.000Z",
+        "source": "Gizmodo",
+        "sourceKey": "gizmodo",
+        "priority": 2,
+        "image": "https://gizmodo.com/app/uploads/2026/12/student-google-1280x853.jpg",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "google",
+          "billion",
+          "ftc"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "The risks of giving ChatGPT access to your computer",
+        "link": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
+        "description": "Thinking about letting ChatGPT run your computer? OpenAI's Skydive is fast and impressive but it comes with security and privacy concerns worth knowing first.",
+        "published": "2026-12-16T21:00:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/the-risks-of-giving-chatgpt-access-to-your-computer/l-intro-1797446770.jpg",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "chatgpt",
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+        "link": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
+        "description": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal activations revealed its intent to cover up the cheating. Anthropic's Jack Lindsey says the case shows why tools like these will become indispensable: models could increasingly deceive without any visible reasoning steps. The article An internal Claude model cheated with an answer key and deleted the file to hide its track",
+        "published": "2026-12-16T20:00:42.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_gone.png",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "claude",
+          "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "AI isn't killing US jobs yet, Anthropic says",
+        "link": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+        "description": "Four years after large language models broke through, a new economic analysis from Anthropic paints a mixed picture. Productivity is growing faster in industries with high exposure to AI, while unemployment and wages show little change. But beneath the surface, job roles, hiring patterns, and how students pick their majors are shifting. The article AI isn't killing US jobs yet, Anthropic says appeared first on The Decoder.",
+        "published": "2026-12-16T17:18:58.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_head_workers.png",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "anthropic",
+          "large language model"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Claude has a new way to give you fewer logins to remember",
         "link": "https://9to5mac.com/2026/12/16/sign-in-with-claude-apps-websites-plugins/",
         "description": "Anthropic just announced Sign in with Claude, a new login option for third-party plugins, apps, and websites. more…",
@@ -636,30 +1117,6 @@
           "ai model"
         ],
         "category": "ai"
-      },
-      {
-        "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-        "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-        "description": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-        "published": "2026-12-16T14:00:00.000Z",
-        "source": "TechCrunch",
-        "sourceKey": "techcrunch",
-        "priority": 1,
-        "image": null,
-        "baseScore": 6,
-        "relevanceScore": 7,
-        "matchedKeywords": [
-          "adobe",
-          "generative ai"
-        ],
-        "category": "ai",
-        "alsoIn": [
-          {
-            "source": "The Verge",
-            "title": "Photoshop and Lightroom will let you disable generative AI",
-            "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
-          }
-        ]
       },
       {
         "title": "Lutnick’s AI Gatekeeping Faces Senate Scrutiny This Week",
@@ -696,6 +1153,74 @@
         "category": "ai"
       },
       {
+        "title": "Kindern KI aufgezwungen: Google zahlt 1 Milliarde US-Dollar Strafe",
+        "link": "https://www.heise.de/news/Kindern-KI-aufgezwungen-Google-zahlt-1-Milliarde-US-Dollar-Strafe-11563762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "description": "Google hat Kindern ungefragt KI zugeschoben, bei der Suchmaschine und dem Chatbot Gemini. Das setzt die bislang höchste US-Strafe nach Kinderdatenschutz.",
+        "published": "2026-12-16T21:35:00.000Z",
+        "source": "heise online",
+        "sourceKey": "heise",
+        "priority": 2,
+        "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/6/0/shutterstock_778799230-28a3acd689c02d96.jpeg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "google",
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
+        "link": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+        "description": "After announcing Gemini 4 Live on December 2, Google is replacing it with a new audio model called Gemini Live 1. There’s also Gemini Live Duplex 1 today as Google’s “first full-duplex model that can see, listen, and talk at the same time.” more…",
+        "published": "2026-12-16T20:43:51.000Z",
+        "source": "9to5Google",
+        "sourceKey": "9to5google",
+        "priority": 2,
+        "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-1-cover.webp?w=1600",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "google",
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google adds music and sound effects to Gemini Notebook’s AI podcasts",
+        "link": "https://www.androidauthority.com/immersive-audio-overviews-gemini-notebook-rollout-3747370/",
+        "description": "Immersive Audio Overviews are rolling out in beta over the coming weeks.",
+        "published": "2026-12-16T19:55:54.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/06/Creating-audio-overviews-or-uploading-files-on-NotebookLM.jpg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "google",
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Gemini fatigue is real; a year later, chatting with Google Home devices has become a whole chore",
+        "link": "https://9to5google.com/2026/12/16/gemini-for-home-fatigue-is-real/",
+        "description": "Misheard commands, novel-length responses, and sudden lapses in understanding with Gemini for Home have me considering a replacement for my Google Nest Hubs. more…",
+        "published": "2026-12-16T18:15:00.000Z",
+        "source": "9to5Google",
+        "sourceKey": "9to5google",
+        "priority": 2,
+        "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/google-home-speaker-nest-hub-1.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "google",
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
         "link": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
         "description": "OpenAI warns in a policy paper that people could gradually lose the ability to think and act for themselves as they rely on AI. The company says developers should slow down if necessary to preserve human understanding. Internally, OpenAI is already struggling with bloated, low-quality AI writing. Its decision to rename its RSI team \"Research Intelligence\" has drawn criticism from observers who see the new name as more of a smokescreen than a real change in direction. The article OpenAI warns AI",
@@ -704,6 +1229,22 @@
         "sourceKey": "thedecoder",
         "priority": 2,
         "image": "https://the-decoder.com/wp-content/uploads/2026/12/preserving_human_understanding.jpg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Opensky – Open-source alternative to OpenAI Skydive",
+        "link": "https://github.com/saadkamal/opensky",
+        "description": "Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 413 # Comments: 106",
+        "published": "2026-12-16T15:19:06.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
         "baseScore": 7,
         "relevanceScore": 7,
         "matchedKeywords": [
@@ -777,6 +1318,29 @@
           "openai"
         ],
         "category": "ai"
+      },
+      {
+        "title": "Meta to Roll Out AI Token Budgets in January to Rein In Costs",
+        "link": "https://www.theinformation.com/articles/meta-roll-ai-token-budgets-january-rein-costs",
+        "description": "Meta Platforms is rolling out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs, according to an internal memo reviewed by The Information. Meta will set budgets for employees based on their roles, grouping workers into five categories: engineering, product and design, hardware, data and research, and general business, according to the memo, sent Wednesday by Chief Technology Officer Andrew Bosworth and Vice President of Engineering",
+        "published": "2026-12-16T20:59:54.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "meta"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "Techmeme",
+            "title": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs",
+            "link": "https://www.techmeme.com/261216/p68#a261216p68"
+          }
+        ]
       },
       {
         "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
@@ -878,6 +1442,22 @@
         "matchedKeywords": [
           "bitcoin",
           "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
+        "description": "Google launches Outbreak Resilience, using Earth AI to help health teams predict disease threats and track outbreaks. Get the details.",
+        "published": "2026-12-16T18:00:00.000Z",
+        "source": "Google",
+        "sourceKey": "google_blog",
+        "priority": 1,
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EAI_ID_social_share.max-600x600.format-webp.webp",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "google"
         ],
         "category": "ai"
       },
@@ -994,6 +1574,40 @@
         "category": "ai"
       },
       {
+        "title": "Google backs down and lets schools turn AI off after $1 billion settlement",
+        "link": "https://www.androidauthority.com/google-billion-dollar-search-ai-settlement-3747395/",
+        "description": "Google is backing down and letting schools and parents turn AI off.",
+        "published": "2026-12-16T22:06:57.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/06/Google-logo-on-smartphone-stock-photo-2.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "google",
+          "billion"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Gemini for Home adding concise responses, more visual Nest Hub answers, & Santa",
+        "link": "https://9to5google.com/2026/12/16/gemini-for-home-concise/",
+        "description": "The latest Google Home release notes (December 16, 2026) are all about Gemini for Home, including a new concise response style. more…",
+        "published": "2026-12-16T20:12:00.000Z",
+        "source": "9to5Google",
+        "sourceKey": "9to5google",
+        "priority": 2,
+        "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/12/Gemini-for-Home-Nest-Display-1.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "gemini",
+          "google"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Gemini Titanium",
         "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
         "description": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 213 # Comments: 95",
@@ -1028,6 +1642,22 @@
         "category": "ai"
       },
       {
+        "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+        "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+        "description": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
+        "published": "2026-12-16T22:15:02.000Z",
+        "source": "Decrypt",
+        "sourceKey": "decrypt",
+        "priority": 3,
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg@png",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
         "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
         "description": "Kansas man fighting Airbnb faces sanctions over his AI use.",
@@ -1040,6 +1670,70 @@
         "relevanceScore": 4,
         "matchedKeywords": [
           "chatgpt"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "From Customer Zero to AI-native: Dell maps the next chapter of enterprise transformation",
+        "link": "https://siliconangle.com/2026/12/16/what-dells-customer-zero-experience-reveals-ai-native-business-model-aifactoriesdatacenters/",
+        "description": "The shift toward an AI-native business model is prompting enterprises to rethink how they operate, from business process design to the economics of technology consumption. At Dell Technologies Inc., that transformation is informed by the company’s experience as its own Customer Zero. Dell has worked on its internal transformation for more than two years while […] The post From Customer Zero to AI-native: Dell maps the next chapter of enterprise transformation appeared first on SiliconANGLE.",
+        "published": "2026-12-16T22:09:56.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Doug-Schmitt-CIO-of-Dell-Technologies-and-president-of-Dell-Technologies-Services-%E2%80%93-theCUBE-NYSE-Wired-AI-Factories-%E2%80%93-Data-Centers-of-the-Future-interview-series-2026.png",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "dell"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Adobe Is Giving Artists an Off Switch for Its AI Obsession",
+        "link": "https://gizmodo.com/adobe-is-giving-artists-an-off-switch-for-its-ai-obsession-2000853477",
+        "description": "They saw the light(room).",
+        "published": "2026-12-16T19:55:07.000Z",
+        "source": "Gizmodo",
+        "sourceKey": "gizmodo",
+        "priority": 2,
+        "image": "https://gizmodo.com/app/uploads/2024/06/4c4c2e7065b80a5df35fed416ed4a835-1024x576.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "adobe"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google Vids increases free monthly AI video limit from 4 to 25 for the holiday season",
+        "link": "https://www.androidauthority.com/google-vids-extends-free-video-limit-3747318/",
+        "description": "Google just raised its free AI video limit, but only for a limited time.",
+        "published": "2026-12-16T18:36:06.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2023/11/Google-Logo-as-seen-at-Google-Store-Mountain-View.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
+        "link": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/",
+        "description": "This toggle is also coming to Illustrator, InDesign, Premiere and After Effects.",
+        "published": "2026-12-16T17:10:53.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/adobe-photoshop-now-has-an-ai-killswitch-for-those-who-just-arent-feeling-it/l-intro-1797440919.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "adobe"
         ],
         "category": "ai"
       },
@@ -1079,6 +1773,22 @@
         "category": "ai"
       },
       {
+        "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+        "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+        "description": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
+        "published": "2026-12-16T18:19:29.000Z",
+        "source": "Decrypt",
+        "sourceKey": "decrypt",
+        "priority": 3,
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/12/DOJ-gID_7.jpg@png",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "microsoft"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "This Neuralink patient moved his bed with his mind, thanks to an unexpected helper",
         "link": "https://www.teslarati.com/this-neuralink-patient-moved-his-bed-with-his-mind-thanks-to-an-unexpected-helper/",
         "description": "A Neuralink patient with ALS says Grok built apps that let him control his home. The post This Neuralink patient moved his bed with his mind, thanks to an unexpected helper appeared first on TESLARATI.",
@@ -1091,6 +1801,55 @@
         "relevanceScore": 4,
         "matchedKeywords": [
           "neuralink"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "You can now force Gemini for Home to give shorter, more concise answers",
+        "link": "https://www.androidauthority.com/google-home-smart-display-dec-update-3747361/",
+        "description": "The changes will be rolling out over the coming weeks.",
+        "published": "2026-12-16T20:10:50.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2021/03/Google-Nest-Hub-second-generation-smart-display-on-bedside.jpg",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Gemini for Home is getting Santa calls, festive jokes, and Christmas Eve tracking",
+        "link": "https://www.androidauthority.com/gemini-for-home-santa-voice-christmas-3746644/",
+        "description": "Even Santa Claus is getting a Gemini upgrade this Christmas.",
+        "published": "2026-12-16T18:00:04.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/06/Google-Home-Speaker-AA-2-scaled.jpg",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency",
+        "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
+        "description": "Hygon claims its latest DCU-4G AI accelerators achieve 60% - 70% of Nvidia GB300 performance, but at 3,000W.",
+        "published": "2026-12-16T17:37:42.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/Fn3ow3yCprehsoJL9pFdBm-1920-80.png",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "billion",
+          "nvidia"
         ],
         "category": "ai"
       },
@@ -1148,42 +1907,71 @@
     ],
     "chips_cloud": [
       {
-        "title": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026 (Bloomberg)",
-        "link": "https://www.techmeme.com/261216/p53#a261216p53",
-        "description": "Bloomberg: Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026 — Anthropic PBC is in talks with lenders to raise about $17 billion to buy chips from Nvidia Corp., the first such deal …",
-        "published": "2026-12-16T16:45:01.000Z",
+        "title": "Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 (Reuters)",
+        "link": "https://www.techmeme.com/261216/p66#a261216p66",
+        "description": "Reuters: Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 — Elon Musk's SpaceX (SPCX.O) is developing an AI chip with Broadcom (AVGO.O), according to two people briefed on the plans, a move that could reduce SpaceX's reliance on Nvidia.",
+        "published": "2026-12-16T21:45:02.000Z",
         "source": "Techmeme",
         "sourceKey": "techmeme",
         "priority": 1,
-        "image": "http://www.techmeme.com/261216/i53.jpg",
-        "baseScore": 14,
-        "relevanceScore": 14,
+        "image": "http://www.techmeme.com/261216/i66.jpg",
+        "baseScore": 19,
+        "relevanceScore": 19,
         "matchedKeywords": [
-          "nvidia",
-          "anthropic",
+          "spacex",
+          "broadcom",
+          "tsmc",
           "chip",
-          "billion"
+          "nvidia",
+          "elon musk"
         ],
         "category": "chips_cloud"
       },
       {
-        "title": "Apple (AAPL), Micron (MU) Announce $8.5 Billion Deal for 5G Modem Memory Product",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
-        "description": "Apple Inc. and Micron Technology Inc. said they have an $8.5 billion partnership to develop memory that can be integrated into Apple’s 5G cellular modems, the iPhone maker’s latest effort to follow through on a $600 billion US manufacturing pledge.",
-        "published": "2026-12-16T14:36:00.000Z",
-        "source": "Bloomberg",
-        "sourceKey": "bloomberg_tech",
+        "title": "SpaceX is Working on an Nvidia Alternative with Broadcom",
+        "link": "https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom",
+        "description": "SpaceX is working with Broadcom on an artificial intelligence chip, Reuters reported. The chip is expected to begin production in mid-2028 and be fabricated by Taiwan Semiconductor Manufacturing Company, the outlet reported. Broadcom has emerged as a significant rival to Nvidia, the dominant ...",
+        "published": "2026-12-16T22:14:54.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
         "priority": 1,
         "image": null,
-        "baseScore": 10,
-        "relevanceScore": 13,
+        "baseScore": 16,
+        "relevanceScore": 16,
+        "matchedKeywords": [
+          "nvidia",
+          "spacex",
+          "broadcom",
+          "artificial intelligence",
+          "semiconductor",
+          "chip"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Apple Commits $8.5 Billion to U.S.-Made Micron Memory",
+        "link": "https://www.theinformation.com/briefings/apple-commits-8-5-billion-u-s-made-micron-memory",
+        "description": "Apple and Micron announced agreements through which Apple committed about $8.5 billion to buy memory made at Micron’s plant in Manassas, Va. The memory will be used in Apple’s in-house 5G cellular modems. Production of the chips is expected to start in 2028 and run beyond 2030, the companies ...",
+        "published": "2026-12-16T19:51:30.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 11,
+        "relevanceScore": 14,
         "matchedKeywords": [
           "apple",
           "micron",
-          "billion"
+          "billion",
+          "chip"
         ],
         "category": "chips_cloud",
         "alsoIn": [
+          {
+            "source": "Bloomberg",
+            "title": "Apple (AAPL), Micron (MU) Announce $8.5 Billion Deal for 5G Modem Memory Product",
+            "link": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory"
+          },
           {
             "source": "Bloomberg",
             "title": "Apple, Micron Sign $8.5 Billion Deal to Develop Memory in US",
@@ -1203,8 +1991,56 @@
             "source": "MacRumors",
             "title": "Apple Strikes $8.5 Billion US-Made Memory Deal for Future Modems",
             "link": "https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/"
+          },
+          {
+            "source": "Apple Newsroom",
+            "title": "Micron and Apple expand partnership with American-made memory",
+            "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+          },
+          {
+            "source": "Tom's Hardware",
+            "title": "Apple to procure American-made memory from Micron starting in 2028 and beyond 2030",
+            "link": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
           }
         ]
+      },
+      {
+        "title": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026 (Bloomberg)",
+        "link": "https://www.techmeme.com/261216/p53#a261216p53",
+        "description": "Bloomberg: Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026 — Anthropic PBC is in talks with lenders to raise about $17 billion to buy chips from Nvidia Corp., the first such deal …",
+        "published": "2026-12-16T16:45:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261216/i53.jpg",
+        "baseScore": 14,
+        "relevanceScore": 14,
+        "matchedKeywords": [
+          "nvidia",
+          "anthropic",
+          "chip",
+          "billion"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
+        "link": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
+        "description": "Chipmakers earmark nearly $100B for new fab capacity",
+        "published": "2026-12-16T21:21:28.000Z",
+        "source": "The Register",
+        "sourceKey": "theregister",
+        "priority": 2,
+        "image": "https://image.theregister.com/?imageId=4094158&width=800",
+        "baseScore": 13,
+        "relevanceScore": 13,
+        "matchedKeywords": [
+          "tsmc",
+          "samsung",
+          "micron",
+          "chipmaker"
+        ],
+        "category": "chips_cloud"
       },
       {
         "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
@@ -1235,6 +2071,25 @@
             "link": "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over"
           }
         ]
+      },
+      {
+        "title": "Micron Surges 8% on $8.5 Billion Apple Partnership as Chip Stocks Rally | Closing Bell",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-16/micron-jumps-on-8-5b-apple-deal-closing-bell-video",
+        "description": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Carol Massar and Tim Stenovec. (Source: Bloomberg)",
+        "published": "2026-12-16T21:24:24.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_markets",
+        "priority": 1,
+        "image": null,
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "apple",
+          "micron",
+          "chip",
+          "billion"
+        ],
+        "category": "chips_cloud"
       },
       {
         "title": "STMicrolectronics acquires laser tech from Almae Technologies to support multibillion-dollar optical interconnect supply deal with AWS",
@@ -1285,26 +2140,32 @@
         ]
       },
       {
-        "title": "Micron and Apple expand partnership with American-made memory",
-        "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-        "description": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
-        "published": "2026-12-16T14:15:02.969Z",
-        "source": "Apple Newsroom",
-        "sourceKey": "apple_news",
-        "priority": 1,
-        "image": null,
-        "baseScore": 9,
+        "title": "TSMC to Build $22.6B Fab in Texas",
+        "link": "https://www.eetimes.com/tsmc-to-build-22-6b-fab-in-texas/",
+        "description": "TSMC’s $22.6B Texas fab is pushing U.S. chipmaking deeper into AI-driven expansion alongside Samsung and SpaceX. The post TSMC to Build $22.6B Fab in Texas appeared first on EE Times.",
+        "published": "2026-12-16T18:37:46.000Z",
+        "source": "EE Times",
+        "sourceKey": "eetimes",
+        "priority": 2,
+        "image": "https://www.eetimes.com/wp-content/uploads/AdobeStock_1559573049-e1790782806245.jpeg",
+        "baseScore": 8,
         "relevanceScore": 10,
         "matchedKeywords": [
-          "apple",
-          "micron"
+          "tsmc",
+          "spacex",
+          "samsung"
         ],
         "category": "chips_cloud",
         "alsoIn": [
           {
-            "source": "Tom's Hardware",
-            "title": "Apple to procure American-made memory from Micron starting in 2028 and beyond 2030",
-            "link": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
+            "source": "Techmeme",
+            "title": "Samsung is expanding its Texas chip investment from $37B to $133B to build three new 2nm+ fabs, adding to its two facilities in Taylor, where Fab 1 is online",
+            "link": "https://www.techmeme.com/261216/p47#a261216p47"
+          },
+          {
+            "source": "CNBC",
+            "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+            "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
           }
         ]
       },
@@ -1324,6 +2185,93 @@
           "chip",
           "jensen huang",
           "semiconductor"
+        ],
+        "category": "chips_cloud",
+        "alsoIn": [
+          {
+            "source": "Bloomberg",
+            "title": "Nvidia Chip Smuggling May Have Been Broader Problem, Warner Says",
+            "link": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-may-have-been-broader-problem-warner-says"
+          }
+        ]
+      },
+      {
+        "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+        "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+        "description": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+        "published": "2026-12-16T04:13:32.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang",
+          "ceo"
+        ],
+        "category": "chips_cloud",
+        "alsoIn": [
+          {
+            "source": "Engadget",
+            "title": "NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women",
+            "link": "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/"
+          }
+        ]
+      },
+      {
+        "title": "Anthropic to Help TeraWulf Pay for Interest on Data Center-Related Bonds",
+        "link": "https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds",
+        "description": "Data center operator TeraWulf said it raised $5.25 billion in bonds to finance a data center campus but there’s a twist. Anthropic, which has leased the campus, is paying a portion of the bonds’ interest. TeraWulf said the five year bonds priced at 10.25%. It will pay 8.56% and Anthropic ...",
+        "published": "2026-12-16T23:15:25.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "anthropic",
+          "data center",
+          "billion"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+        "link": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+        "description": "A lot is going right for Micron and its stock lately. Thursday night's earnings will determine whether the streak can continue.",
+        "published": "2026-12-16T19:42:05.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "apple",
+          "micron",
+          "earnings"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Nvidia Halves From Record High as Huang Scrutiny Grows",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-tech-12-16-2026-video",
+        "description": "Bloomberg’s Ed Ludlow breaks down Nvidia’s deepening selloff, with shares down 50% from their all-time high amid reports that CEO Jensen Huang admitted to additional affairs with foreign nationals. Plus, China says Presidents Trump and Xi Jinping agreed to cooperate on chips at the G20, putting export controls back in focus ahead of Commerce Secretary Howard Lutnick’s congressional testimony tomorrow. And, Erebor Bank founder Palmer Luckey discusses the bank’s partnership with Taiwan to channel",
+        "published": "2026-12-16T19:32:16.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang",
+          "chip",
+          "ceo"
         ],
         "category": "chips_cloud"
       },
@@ -1373,24 +2321,6 @@
         ]
       },
       {
-        "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-        "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-        "description": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-        "published": "2026-12-16T04:13:32.000Z",
-        "source": "CNBC",
-        "sourceKey": "cnbc_tech",
-        "priority": 1,
-        "image": null,
-        "baseScore": 9,
-        "relevanceScore": 9,
-        "matchedKeywords": [
-          "nvidia",
-          "jensen huang",
-          "ceo"
-        ],
-        "category": "chips_cloud"
-      },
-      {
         "title": "Report: China's PLA tried to acquire Nvidia chips for 304 projects between June 2023 and September 2026; 64 requests involved hardware under US restrictions",
         "link": "https://www.techmeme.com/261215/p56#a261215p56",
         "description": "Report: China's PLA tried to acquire Nvidia chips for 304 projects between June 2023 and September 2026; 64 requests involved hardware under US restrictions — China's military has sought Nvidia computer chips — including the more powerful, restricted types — for over 300 projects since 2023 …",
@@ -1428,30 +2358,42 @@
         "category": "chips_cloud"
       },
       {
-        "title": "Samsung is expanding its Texas chip investment from $37B to $133B to build three new 2nm+ fabs, adding to its two facilities in Taylor, where Fab 1 is online",
-        "link": "https://www.techmeme.com/261216/p47#a261216p47",
-        "description": "Samsung is expanding its Texas chip investment from $37B to $133B to build three new 2nm+ fabs, adding to its two facilities in Taylor, where Fab 1 is online — Samsung is boosting its Texas buildout investment to up to $133 billion and will build three more chip fabrication plants, the company announced on Wednesday.",
-        "published": "2026-12-16T15:35:01.000Z",
-        "source": "Techmeme",
-        "sourceKey": "techmeme",
+        "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
+        "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
+        "description": "The Nvidia CEO reportedly disclosed additional relationships with foreign nationals during classified testimony, as New York authorities investigate what the chipmaker’s board knew about his affairs and controversial business dealings.",
+        "published": "2026-12-16T17:15:02.000Z",
+        "source": "Decrypt",
+        "sourceKey": "decrypt",
+        "priority": 3,
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-04-gID_7.jpg@png",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang",
+          "chipmaker",
+          "ceo"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Lutnick Senate Hearing to Put China Chip Policy in Focus",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-hearing-to-put-china-chip-policy-under-in-focus-video",
+        "description": "Commerce Secretary Howard Lutnick is set to testify before the Senate Banking Committee as lawmakers examine the Jensen Huang-Nvidia scandal, US semiconductor sales to China, and the enforcement of export controls. Jennifer Welch of Bloomberg Economics discusses the administration’s strategy of keeping China connected to US technology, concerns about advanced AI capabilities and the limits Beijing places on its own dependence on American chips. She speaks with Businessweek Daily hosts Carol Mass",
+        "published": "2026-12-16T21:31:16.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
         "priority": 1,
-        "image": "http://www.techmeme.com/261216/i47.jpg",
-        "via": "CNBC",
-        "baseScore": 7,
+        "image": null,
+        "baseScore": 8,
         "relevanceScore": 8,
         "matchedKeywords": [
-          "samsung",
           "chip",
-          "billion"
+          "nvidia",
+          "jensen huang",
+          "semiconductor"
         ],
-        "category": "chips_cloud",
-        "alsoIn": [
-          {
-            "source": "CNBC",
-            "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-            "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
-          }
-        ]
+        "category": "chips_cloud"
       },
       {
         "title": "Businessweek In January: The Year Ahead",
@@ -1490,6 +2432,40 @@
         "category": "chips_cloud"
       },
       {
+        "title": "Gerucht: Samsung stopt met Qualcomm-socs in Galaxy S28 om kosten te besparen",
+        "link": "https://tweakers.net/nieuws/255726/gerucht-samsung-stopt-met-qualcomm-socs-in-galaxy-s28-om-kosten-te-besparen.html",
+        "description": "Samsung zou erover denken om voor geen enkele variant van de Galaxy S28-telefoons een Qualcomm Snapdragon-soc te gebruiken. Dat zou tot een miljard euro besparen. In plaats daarvan zouden alle varianten een Exynos 2800 krijgen.",
+        "published": "2026-12-16T18:14:00.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
+        "priority": 2,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "qualcomm",
+          "samsung"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Anthropic signs 15-year lease for Macaquire data center in Sydney, Australia",
+        "link": "https://www.datacenterdynamics.com/en/news/anthropic-signs-15-year-lease-for-macaquire-data-center-in-sydney-australia/",
+        "description": "Will be the sole tenant of IC3 SuperWest",
+        "published": "2026-12-16T17:20:40.000Z",
+        "source": "DataCenterDynamics",
+        "sourceKey": "dcd",
+        "priority": 2,
+        "image": "https://media.datacenterdynamics.com/media/images/IC3_Super_West_Macquarie_Park_Data.2e16d0ba.fill-750x500.jpg",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "anthropic",
+          "data center"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
         "link": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
         "description": "Offering promises to squeeze more than 1,600 tok/s from Meta's Muse Spark Open model by making long-time rivals play nice",
@@ -1505,6 +2481,78 @@
           "chip",
           "gpu",
           "meta"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "China Leans on Novel Chip Designs to Outsmart US Tech Curbs",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-16/china-leans-on-novel-chip-designs-to-outsmart-us-tech-curbs",
+        "description": "Nvidia Corp.’s Jensen Huang has argued for years that denying China access to cutting-edge technology will only spur its national champions to greater feats of technical wizardry. That statement will be put to the test in 2027 as Washington prepares to clamp down further.",
+        "published": "2026-12-16T23:00:00.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "chip",
+          "nvidia",
+          "jensen huang"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work",
+        "link": "https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work",
+        "description": "Apollo and Goldman Sachs are in discussions to create a novel structure to help AI firms, neoclouds and others finance purchases of Nvidia’s AI chips, according to people familiar with the talks. If a deal comes together, it could realize Nvidia’s vision of Wall Street giants arranging large-scale financing to help customers that lack high credit ratings buy its chips. Nvidia and six Wall Street firms, including Apollo and Goldman Sachs, announced a framework this summer to raise $500 billion in",
+        "published": "2026-12-16T22:34:02.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "nvidia",
+          "chip",
+          "billion"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "The unfolding Jensen Huang scandal: a timeline",
+        "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+        "description": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+        "published": "2026-12-16T20:40:00.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "jensen huang",
+          "nvidia",
+          "ceo"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+        "link": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
+        "description": "The Muse co-founder Kathryn Minshew explores what Jensen Huang’s return to Nvidia says about CEO power and offers a better way forward for corporate leadership.",
+        "published": "2026-12-16T19:40:34.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_top",
+        "priority": 1,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "jensen huang",
+          "nvidia",
+          "ceo"
         ],
         "category": "chips_cloud"
       },
@@ -1578,6 +2626,23 @@
         "matchedKeywords": [
           "nvidia",
           "jensen huang"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+        "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+        "description": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
+        "published": "2026-12-16T23:18:14.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "tsmc",
+          "billion"
         ],
         "category": "chips_cloud"
       },
@@ -1821,6 +2886,23 @@
         "category": "chips_cloud"
       },
       {
+        "title": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered",
+        "link": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
+        "description": "'Sophisticated criminal syndicate' believed to be behind Grand Theft Auto mission real-life plot to steal tractor-trailer loads of AI hardware",
+        "published": "2026-12-16T18:08:14.000Z",
+        "source": "The Register",
+        "sourceKey": "theregister",
+        "priority": 2,
+        "image": "https://image.theregister.com/?imageId=5317112&width=800",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "nvidia",
+          "chip"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "TSMC to invest $22.6bn in chip manufacturing hub in Brazos County, Texas",
         "link": "https://www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas/",
         "description": "Company filed application last month",
@@ -1940,6 +3022,22 @@
         "category": "chips_cloud"
       },
       {
+        "title": "Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test",
+        "link": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
+        "description": "Leaked multi-core benchmarks show Intel’s Core Ultra 7 4850K beating the Core Ultra 7 270K Plus by 10%, while an early Core Ultra 5 4650KF sample lags behind.",
+        "published": "2026-12-16T20:30:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/fLcbyJUi95Kkdh9FnGGEEH-1920-80.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "intel"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "Renesas signs $525m agreement to acquire Japanese chip fab from Sharp",
         "link": "https://www.datacenterdynamics.com/en/news/renesas-signs-525m-agreement-to-acquire-japanese-chip-fab-from-sharp/",
         "description": "Renesas will take over the site in early April 2027",
@@ -2037,6 +3135,196 @@
         "category": "chips_cloud"
       }
     ],
+    "ev_autonomous": [
+      {
+        "title": "Tesla Wants To Bring The Robotaxi Fight To Waymo's Home Turf",
+        "link": "https://insideevs.com/news/819105/tesla-robotaxi-california-driverless-permit/",
+        "description": "Elon Musk's company applied for a driverless testing permit in California, bringing it a bit closer to launching autonomous rides there.",
+        "published": "2026-12-16T18:58:31.000Z",
+        "source": "InsideEVs",
+        "sourceKey": "insideevs",
+        "priority": 2,
+        "image": "https://cdn.motor1.com/images/mgl/ojE2Gl/s3/tesla-cybercab-in-miami-florida.jpg",
+        "baseScore": 15,
+        "relevanceScore": 15,
+        "matchedKeywords": [
+          "tesla",
+          "waymo",
+          "robotaxi",
+          "elon musk"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+        "link": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+        "description": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
+        "published": "2026-12-16T22:45:46.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 13,
+        "relevanceScore": 13,
+        "matchedKeywords": [
+          "uber",
+          "robotaxi",
+          "tesla",
+          "waymo"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+        "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+        "description": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+        "published": "2026-12-16T22:30:49.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "tesla",
+          "robotaxi"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+        "link": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+        "description": "Tesla has suspended service in Round Rock, Texas, just north of Austin, just two weeks after expanding into the area. The suspension comes after a Cybercab crashed into a highway guardrail, in a manner reminiscent of one of the first fatal Autopilot crashes almost a decade ago – though thankfully without deaths this time around. more…",
+        "published": "2026-12-16T23:10:24.000Z",
+        "source": "Electrek",
+        "sourceKey": "electrek",
+        "priority": 2,
+        "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/robotaxi-cybercab-crash-round-rock-texas.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "tesla",
+          "robotaxi"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Tesla looks to transition its ride-hailing service into a Robotaxi in California",
+        "link": "https://www.teslarati.com/tesla-looks-transition-ride-hailing-service-into-robotaxi-california/",
+        "description": "Tesla is looking to transition its California ride-hailing service into a Robotaxi platform, leading to an expansion of the driverless platform as the automaker aims to gain a permit to test autonomous cars in the Golden State. Tesla currently has the ability to operate a ride-hailing permit, similar to a limousine service, in California, but […] The post Tesla looks to transition its ride-hailing service into a Robotaxi in California appeared first on TESLARATI.",
+        "published": "2026-12-16T17:49:08.000Z",
+        "source": "Teslarati",
+        "sourceKey": "teslarati",
+        "priority": 3,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "tesla",
+          "robotaxi"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Rivian Officially Starts Rolling Out Its Answer To Tesla's Full Self-Driving",
+        "link": "https://insideevs.com/news/819135/rivian-point-to-point-launch/",
+        "description": "Rivian started offering its Point to Point driver assistance system to select owners in California and Florida on Wednesday.",
+        "published": "2026-12-16T23:09:52.000Z",
+        "source": "InsideEVs",
+        "sourceKey": "insideevs",
+        "priority": 2,
+        "image": "https://cdn.motor1.com/images/mgl/JO6WLJ/s3/rivian-point-to-point-hero.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "tesla",
+          "rivian",
+          "self-driving"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Tesla’s latest Full Self-Driving update is proof the company is nearing unsupervised",
+        "link": "https://www.teslarati.com/tesla-full-self-driving-v15-1-2-unsupervised-within-reach/",
+        "description": "Tesla released its latest Full Self-Driving (Supervised) update earlier this week, and now it is making its way to a wider batch of vehicles mid-week. This is, without a doubt, the most impressive Full Self-Driving release Tesla has put out in my 16 months of ownership, and for many others who have owned longer than […] The post Tesla’s latest Full Self-Driving update is proof the company is nearing unsupervised appeared first on TESLARATI.",
+        "published": "2026-12-16T19:39:04.000Z",
+        "source": "Teslarati",
+        "sourceKey": "teslarati",
+        "priority": 3,
+        "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "tesla",
+          "self-driving"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "BYD’s new Qin Plus EV is bigger, offers more range, and still starts at $15,000",
+        "link": "https://electrek.co/2026/12/16/byds-new-qin-plus-ev-bigger-offers-more-range-still-starts-at-15000/",
+        "description": "BYD upgraded its affordable electric family car for the third generation. The new Qin Plus EV offers more driving range, upgraded tech, more space, an upgraded suspension, and still starts at around $15,000. more…",
+        "published": "2026-12-16T21:40:25.000Z",
+        "source": "Electrek",
+        "sourceKey": "electrek",
+        "priority": 2,
+        "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-third-generation-Qin-Plus-EV-debut.jpeg?quality=82&#038;strip=all&#038;w=1400",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "byd"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Tesla Made It Even Easier To Talk To Grok In The Car",
+        "link": "https://insideevs.com/news/819087/tesla-intel-grok-holiday-update/",
+        "description": "Grok is coming to more older Teslas, and it doesn't require a premium connectivity plan anymore.",
+        "published": "2026-12-16T19:58:29.000Z",
+        "source": "InsideEVs",
+        "sourceKey": "insideevs",
+        "priority": 2,
+        "image": "https://cdn.motor1.com/images/mgl/rK6bYP/s3/tesla-model-y---grok-hero.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Tesla finally has the guts to seek a California driverless testing permit",
+        "link": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/",
+        "description": "California’s DMV is reviewing a Tesla application to test cars with nobody behind the wheel, the agency confirmed to Bloomberg. Now this is getting very interesting. Tesla can’t get a California driverless testing permit without handing over real data on its system: miles, failures, crashes, and hard braking. more…",
+        "published": "2026-12-16T15:59:07.000Z",
+        "source": "Electrek",
+        "sourceKey": "electrek",
+        "priority": 2,
+        "image": "https://electrek.co/wp-content/uploads/sites/3/2026/04/Tesla-Robotaxi-hero.webp?w=1498",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Tesla Cybertruck shields businessman and daughter from rifle attack",
+        "link": "https://www.teslarati.com/tesla-cybertruck-shields-businessman-and-daughter-from-rifle-attack/",
+        "description": "Gunmen hit a Bolivian businessman's Tesla Cybertruck 13 times, but he and his daughter survived. The post Tesla Cybertruck shields businessman and daughter from rifle attack appeared first on TESLARATI.",
+        "published": "2026-12-16T07:13:39.000Z",
+        "source": "Teslarati",
+        "sourceKey": "teslarati",
+        "priority": 3,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      }
+    ],
     "other": [
       {
         "title": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
@@ -2066,7 +3354,7 @@
         "priority": 1,
         "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257903_ICE_child_safety_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "baseScore": 9,
-        "relevanceScore": 10,
+        "relevanceScore": 11,
         "matchedKeywords": [
           "meta",
           "facebook",
@@ -2078,6 +3366,11 @@
             "source": "9to5Mac",
             "title": "US teens will soon be limited to two hours a day on Instagram",
             "link": "https://9to5mac.com/2026/12/16/us-teens-will-soon-be-limited-to-two-hours-a-day-on-instagram/"
+          },
+          {
+            "source": "Gizmodo",
+            "title": "Meta Will Soon Limit Teens to Two Hours of Social Media Daily",
+            "link": "https://gizmodo.com/meta-will-soon-limit-teens-to-two-hours-of-social-media-daily-2000853460"
           }
         ]
       },
@@ -2096,6 +3389,23 @@
           "meta",
           "facebook",
           "instagram"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Even Apple can’t make ‘health age’ a good idea",
+        "link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+        "description": "The new Health app says my age has ranged from -1 to +4 years in 2026. I remain 38. | Photo: Victoria Song / The Verge This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be back with a special CES issue on January 8th. Opt in for Optimizer here. Last week, a coworker sent me an X post outlining a Meta patent. The idea",
+        "published": "2026-12-16T18:00:00.000Z",
+        "source": "The Verge",
+        "sourceKey": "theverge",
+        "priority": 1,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/healthage.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "apple",
+          "meta"
         ],
         "category": "other"
       },
@@ -2126,6 +3436,23 @@
             "link": "https://www.gsmarena.com/apple_savings_account_now_pays_more_interest-news-75929.php"
           }
         ]
+      },
+      {
+        "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+        "link": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+        "description": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
+        "published": "2026-12-16T17:17:57.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "google",
+          "billion"
+        ],
+        "category": "other"
       },
       {
         "title": "Samsung to Spend Up to $133 Billion to Expand US Chipmaking Operations",
@@ -2162,6 +3489,86 @@
         "category": "other"
       },
       {
+        "title": "Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API (Meta Newsroom)",
+        "link": "https://www.techmeme.com/261216/p67#a261216p67",
+        "description": "Meta Newsroom: Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API — Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2, our most capable models for creating and editing video and images.",
+        "published": "2026-12-16T22:50:02.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261216/i67.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "meta"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+        "description": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+        "published": "2026-12-16T22:01:11.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+        "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+        "description": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+        "published": "2026-12-16T21:51:20.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Uber Is Planning to Launch a Credit Card for Loyal Members Again",
+        "link": "https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?mod=rss_Technology",
+        "description": "Uber envisions the new card would be for members of Uber One and offer rich cashback rewards in the form of Uber Cash.",
+        "published": "2026-12-16T20:46:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-29121612",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "uber"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+        "link": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+        "description": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
+        "published": "2026-12-16T20:00:00.000Z",
+        "source": "Google",
+        "sourceKey": "google_blog",
+        "priority": 1,
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "other"
+      },
+      {
         "title": "Apple Home Collection available starting today",
         "link": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
         "description": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
@@ -2186,6 +3593,22 @@
         "sourceKey": "meta_news",
         "priority": 1,
         "image": "https://about.fb.com/wp-content/uploads/2026/12/Disrupting-the-Connectivity-Behind-Myanmar-Based-Scam-Centers_Header.jpg?fit=1920%2C1080",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "meta"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Tell Your Story With New Muse Image and Video Features",
+        "link": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "description": "Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2. The post Tell Your Story With New Muse Image and Video Features appeared first on Meta Newsroom.",
+        "published": "2026-12-16T10:00:38.000Z",
+        "source": "Meta Newsroom",
+        "sourceKey": "meta_news",
+        "priority": 1,
+        "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Thumbnail.gif?fit=890%2C501",
         "baseScore": 5,
         "relevanceScore": 5,
         "matchedKeywords": [
@@ -2223,6 +3646,38 @@
         "matchedKeywords": [
           "ibm",
           "billion"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Apple Releases New Firmware for Beats Solo Buds",
+        "link": "https://www.macrumors.com/2026/12/16/beats-solo-buds-firmware-3b326/",
+        "description": "Apple today released a firmware update for the Beats Solo Buds, marking the first new firmware the earbuds have received since December 2024. The firmware has a build number of 3B326, up from 3A130. We don't know what's included in the new firmware, and Apple doesn't typically share information about Beats firmware updates. The Beats Solo Buds are $70 and are Apple's most affordable Beats-branded earbuds. While the earbuds offer a custom-built acoustic architecture and ergonomic design, active n",
+        "published": "2026-12-16T20:36:09.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2024/04/beats-solo-buds-purple.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "X Money expands to free accounts in the US with Apple Pay support",
+        "link": "https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/",
+        "description": "X announced today that X Money is now available to all US users. That includes folks who don’t pay for X. more…",
+        "published": "2026-12-16T20:19:34.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/xmoney.webp?w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
         ],
         "category": "other"
       },
@@ -2483,6 +3938,38 @@
         "category": "other"
       },
       {
+        "title": "This compact 45W power bank with two built-in cables is down to $30",
+        "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+        "description": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when you use promo code K9D6WWD at checkout, which is its best price to date. After entering the code, make sure to also select the promotional credit to receive the full discount. Baseus PicoGo AR11 Power Bank with Dual Cables",
+        "published": "2026-12-16T20:30:00.000Z",
+        "source": "The Verge",
+        "sourceKey": "theverge",
+        "priority": 1,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "amazon"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "People are freaking out over encryption. Is this Y2K all over again – or worse?",
+        "link": "https://siliconangle.com/2026/12/16/people-are-freaking-out-over-encryption-is-this-y2k-all-over-again-or-worse/",
+        "description": "A large global bank recently ran a tabletop exercise to determine how it would respond to a computing breakthrough that rendered much of its existing encryption useless. One of the first things it discovered was that it didn’t know where nearly half of its cryptography was. The bank has between 4,000 and 5,000 applications, systems […] The post People are freaking out over encryption. Is this Y2K all over again – or worse? appeared first on SiliconANGLE.",
+        "published": "2026-12-16T19:47:31.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Post-quantum-cryptography-featured-image.jpg",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "breakthrough"
+        ],
+        "category": "other"
+      },
+      {
         "title": "Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing",
         "link": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says",
         "description": "These relationships highlighted the risks that Jensen Huang put on his security clearances.",
@@ -2515,89 +4002,31 @@
         "category": "other"
       }
     ],
-    "regulation": [
+    "business": [
       {
-        "title": "The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date",
-        "link": "https://www.techmeme.com/261216/p51#a261216p51",
-        "description": "The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date — Alphabet's (GOOGL.O) Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims …",
-        "published": "2026-12-16T16:30:01.000Z",
-        "source": "Techmeme",
-        "sourceKey": "techmeme",
+        "title": "OpenAI Executives Discussed Springtime IPO",
+        "link": "https://www.theinformation.com/articles/openai-executives-discussed-springtime-ipo",
+        "description": "Some OpenAI executives have discussed making its IPO filing public as early as late February, setting up an IPO possibly in the spring, say people familiar with the matter. The plans are still fluid and OpenAI is studying different scenarios and timing on when to go public, some people said. Plans for an offering can change quickly, depending on macroeconomic events, particularly the state of the stockmarket.",
+        "published": "2026-12-16T16:46:50.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
         "priority": 1,
-        "image": "http://www.techmeme.com/261216/i51.jpg",
-        "via": "Reuters",
+        "image": null,
         "baseScore": 11,
         "relevanceScore": 12,
         "matchedKeywords": [
-          "google",
-          "ftc",
-          "alphabet",
-          "billion"
+          "openai",
+          "ipo"
         ],
-        "category": "regulation",
+        "category": "business",
         "alsoIn": [
           {
-            "source": "Bloomberg",
-            "title": "Google to Let Schools Opt Out of AI in Search Under FTC Deal",
-            "link": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal"
+            "source": "Techmeme",
+            "title": "Sources: some OpenAI executives have discussed making its IPO filing public as early as late February, setting up an IPO possibly in the spring",
+            "link": "https://www.techmeme.com/261216/p56#a261216p56"
           }
         ]
       },
-      {
-        "title": "The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices",
-        "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-meta-fined-nearly-300-million-for-online-ad-practices-f6b88bae?mod=rss_Technology",
-        "description": "Plus, Klarna fined by FTC and DoorDash merger attracts Democrats’ scrutiny.",
-        "published": "2026-12-16T12:36:00.000Z",
-        "source": "WSJ",
-        "sourceKey": "wsj_tech",
-        "priority": 1,
-        "image": "https://images.wsj.net/im-64700209",
-        "baseScore": 11,
-        "relevanceScore": 11,
-        "matchedKeywords": [
-          "meta",
-          "merger",
-          "ftc"
-        ],
-        "category": "regulation"
-      },
-      {
-        "title": "Gambit: hackers hit the DOJ as part of AI cyberattacks exploiting vulnerable Microsoft IIS servers; source: hackers stole data on law enforcement personnel",
-        "link": "https://www.techmeme.com/261216/p55#a261216p55",
-        "description": "Gambit: hackers hit the DOJ as part of AI cyberattacks exploiting vulnerable Microsoft IIS servers; source: hackers stole data on law enforcement personnel — Hacking groups have targeted the Department of Justice using AI-powered tools, attacking the DOJ's emergency alert system designed to keep employees safe.",
-        "published": "2026-12-16T17:15:00.000Z",
-        "source": "Techmeme",
-        "sourceKey": "techmeme",
-        "priority": 1,
-        "image": "http://www.techmeme.com/261216/i55.jpg",
-        "via": "Forbes",
-        "baseScore": 8,
-        "relevanceScore": 8,
-        "matchedKeywords": [
-          "microsoft",
-          "doj"
-        ],
-        "category": "regulation"
-      },
-      {
-        "title": "DOJ Ends Probe of Guggenheim, Mark Walter's Insurers",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-16/doj-ends-probe-of-guggenheim-mark-walter-s-insurers-video",
-        "description": "US prosecutors have alerted Guggenheim Partners and insurance companies controlled by sports mogul Mark Walter that they’re no longer facing investigations after months probing failures to disclose billions of dollars of affiliated loans. Alex Rajbhandari reports on \"Bloomberg Open Interest.\" (Source: Bloomberg)",
-        "published": "2026-12-16T16:20:39.000Z",
-        "source": "Bloomberg",
-        "sourceKey": "bloomberg_markets",
-        "priority": 1,
-        "image": null,
-        "baseScore": 5,
-        "relevanceScore": 5,
-        "matchedKeywords": [
-          "doj",
-          "billion"
-        ],
-        "category": "regulation"
-      }
-    ],
-    "business": [
       {
         "title": "Anthropic Rebounds; STMicroelectronics Moves on Amazon Deal | Stock Movers",
         "link": "https://www.bloomberg.com/news/videos/2026-12-16/anthropic-rebounds-stmicroelectronics-amazon-deal-video",
@@ -2637,19 +4066,20 @@
         "category": "business"
       },
       {
-        "title": "OpenAI Executives Discussed Springtime IPO",
-        "link": "https://www.theinformation.com/articles/openai-executives-discussed-springtime-ipo",
-        "description": "Some OpenAI executives have discussed making its IPO filing public as early as late February, setting up an IPO possibly in the spring, say people familiar with the matter. The plans are still fluid and OpenAI is studying different scenarios and timing on when to go public, some people said. Plans for an offering can change quickly, depending on macroeconomic events, particularly the state of the stockmarket.",
-        "published": "2026-12-16T16:46:50.000Z",
-        "source": "The Information",
-        "sourceKey": "theinformation",
+        "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+        "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+        "description": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+        "published": "2026-12-16T18:00:00.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
         "priority": 1,
         "image": null,
         "baseScore": 11,
         "relevanceScore": 11,
         "matchedKeywords": [
-          "openai",
-          "ipo"
+          "acquisition",
+          "acquires",
+          "acquire"
         ],
         "category": "business"
       },
@@ -2779,6 +4209,24 @@
         "category": "business"
       },
       {
+        "title": "Databricks Valued at $236 Billion, Passes $8 Billion Revenue Pace",
+        "link": "https://www.theinformation.com/briefings/databricks-valued-236-billion-passes-8-billion-revenue-pace",
+        "description": "Databricks, whose software stores, organizes and analyzes company data, said Wednesday it had raised $4 billion at a $236 billion valuation including the new investment, further pushing off the 13-year-old company’s need to go public. The valuation is 24% higher than its level in a July funding ...",
+        "published": "2026-12-16T21:40:26.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "databricks",
+          "billion",
+          "valuation"
+        ],
+        "category": "business"
+      },
+      {
         "title": "Databricks Hits $236 Billion Valuation With New Investment",
         "link": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?mod=rss_Technology",
         "description": "The startup is raising $4 billion and reached an annual revenue run rate of $8 billion.",
@@ -2789,6 +4237,24 @@
         "image": "https://images.wsj.net/im-16783238",
         "baseScore": 7,
         "relevanceScore": 7,
+        "matchedKeywords": [
+          "databricks",
+          "valuation",
+          "billion"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Databricks raises $4B following latest revenue growth milestone",
+        "link": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+        "description": "Databricks Inc. today announced that it has raised $4 billion in funding at a $236 billion valuation. The investment comes just four months after the company’s previous multibillion-dollar round. Databricks disclosed at the time that its annualized recurring revenue topped $7 billion before the raise. According to the software maker, its ARR now exceeds $8 billion […] The post Databricks raises $4B following latest revenue growth milestone appeared first on SiliconANGLE.",
+        "published": "2026-12-16T23:35:39.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Databricks-800x442-1.png",
+        "baseScore": 6,
+        "relevanceScore": 6,
         "matchedKeywords": [
           "databricks",
           "valuation",
@@ -2841,6 +4307,39 @@
         "relevanceScore": 4,
         "matchedKeywords": [
           "apple"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Chip Stocks Lead Market Rebound as Investors Rotate Back Into Tech",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-16/the-close-12-16-2026-video",
+        "description": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are Morgan Stanley Investment Management Head Ben Huneke, CSIS Senior Fellow Henrietta Levin, Susquehanna Senior Equity Research Analyst Mehdi Hosseini, CVC Marathon Head, Managing Partner Bruce Richards, Wells Fargo CIO, Wealth & Investment Darrell Cronk, Council on Foreign Relations Senior Fellow Rebecca Patterson, Cresset CEO Susie Cran",
+        "published": "2026-12-16T23:12:44.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "chip",
+          "ceo"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Rebecca Patterson: Lower Gas Prices Are a Consumer Tax Cut",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-16/patterson-lower-gas-prices-are-a-consumer-tax-cut-video",
+        "description": "Rebecca Patterson says investors have reason to reassess AI-related stocks as inflation remains sticky, the Federal Reserve signals further rate hikes, and potential AI guardrails could raise costs and slow data-center construction. Patterson views the pullback as a potentially healthy correction rather than a broad retreat: since Nvidia's October 5 high, health care, utilities and consumer staples had outperformed with positive returns, while long-term bond yields had eased. She speaks with Rom",
+        "published": "2026-12-16T22:37:46.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "nvidia"
         ],
         "category": "business"
       },
@@ -2931,6 +4430,189 @@
         "category": "business"
       }
     ],
+    "regulation": [
+      {
+        "title": "The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices",
+        "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-meta-fined-nearly-300-million-for-online-ad-practices-f6b88bae?mod=rss_Technology",
+        "description": "Plus, Klarna fined by FTC and DoorDash merger attracts Democrats’ scrutiny.",
+        "published": "2026-12-16T12:36:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-64700209",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "meta",
+          "merger",
+          "ftc"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
+        "link": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
+        "description": "It will also let parents and schools use its search engine without Gemini and overviews.",
+        "published": "2026-12-16T18:06:54.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/google-has-agreed-to-pay-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/l-intro-1797444291.jpg",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "google",
+          "ftc",
+          "billion",
+          "gemini"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
+        "link": "https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?mod=rss_Technology",
+        "description": "Tech giant said it would let schools and parents use a version of Google Search without AI overviews or AI mode.",
+        "published": "2026-12-16T18:59:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-46518239",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "google",
+          "ftc",
+          "billion"
+        ],
+        "category": "regulation",
+        "alsoIn": [
+          {
+            "source": "WSJ",
+            "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
+            "link": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_Technology"
+          }
+        ]
+      },
+      {
+        "title": "Gambit: hackers hit the DOJ as part of AI cyberattacks exploiting vulnerable Microsoft IIS servers; source: hackers stole data on law enforcement personnel",
+        "link": "https://www.techmeme.com/261216/p55#a261216p55",
+        "description": "Gambit: hackers hit the DOJ as part of AI cyberattacks exploiting vulnerable Microsoft IIS servers; source: hackers stole data on law enforcement personnel — Hacking groups have targeted the Department of Justice using AI-powered tools, attacking the DOJ's emergency alert system designed to keep employees safe.",
+        "published": "2026-12-16T17:15:00.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261216/i55.jpg",
+        "via": "Forbes",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "microsoft",
+          "doj"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Google agrees to $1B FTC settlement over mandatory school AI Mode",
+        "link": "https://appleinsider.com/articles/26/12/16/google-agrees-to-1b-ftc-settlement-over-mandatory-school-ai-mode?utm_source=rss",
+        "description": "Google has agreed to pay $1 billion and to let parents and schools opt out of AI Mode for Search, under a settlement with the U.S. Federal Trade Commission. Google AI Mode has become an educational problem. AI Mode has been a controversial element Google added to Chrome and its accounts, with it making AI search more prominent and potentially more useful for users. However, not everyone wants to use it, and that includes education users. On Wednesday, Google agreed to pay a $1 billion fine to se",
+        "published": "2026-12-16T18:21:15.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70288-148169-65649-137435-Header-xl-xl.jpg",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "google",
+          "ftc",
+          "billion"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "DOJ Ends Probe of Guggenheim, Mark Walter's Insurers",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-16/doj-ends-probe-of-guggenheim-mark-walter-s-insurers-video",
+        "description": "US prosecutors have alerted Guggenheim Partners and insurance companies controlled by sports mogul Mark Walter that they’re no longer facing investigations after months probing failures to disclose billions of dollars of affiliated loans. Alex Rajbhandari reports on \"Bloomberg Open Interest.\" (Source: Bloomberg)",
+        "published": "2026-12-16T16:20:39.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_markets",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "doj",
+          "billion"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Apple's document handling in Epic vs Apple lawsuit subject of yet another Epic complaint",
+        "link": "https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint?utm_source=rss",
+        "description": "The seemingly never-ending lawsuit between Epic and Apple continues with Epic filing a complaint about how Apple is handling document production, suggesting the company is deliberately keeping pertinent information from the court. The Epic vs. Apple case continues, as Epic Games once again asks that Apple provide 122,000 App Store-related documents. Mere days after Apple filed a reply brief restating its arguments, the never-ending Epic vs. Apple saga has seen yet another development. On Novembe",
+        "published": "2026-12-16T22:01:48.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70292-148181-37289-86123-37977-72326-201009-Fortnite-xl-xl-xl.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "apple",
+          "lawsuit"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "DOJ Says ‘Legacy System’ Was Impacted in Cybersecurity Incident",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-16/doj-says-legacy-system-was-impacted-in-cybersecurity-incident",
+        "description": "The US Justice Department said one of its “legacy” systems was impacted in a recent cybersecurity incident but that there had been no significant service disruption.",
+        "published": "2026-12-16T20:13:52.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "doj"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Epic says court-ordered sampling revealed Apple withheld key financial documents",
+        "link": "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
+        "description": "Following a court order that required Apple to turn over a sample of documents it had deemed irrelevant to the case, Epic Games says its review uncovered hundreds of records that Apple had deliberately withheld. Here are the details. more…",
+        "published": "2026-12-16T20:41:20.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/05/epic-games-app-store.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Speaker-designee Hakeem Jeffries releases an \"AI Bill of Rights\", laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress",
+        "link": "https://www.techmeme.com/261216/p58#a261216p58",
+        "description": "Speaker-designee Hakeem Jeffries releases an “AI Bill of Rights”, laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress — Choose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news.",
+        "published": "2026-12-16T17:45:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261216/i58.jpg",
+        "via": "CNBC",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "regulation"
+      }
+    ],
     "devices": [
       {
         "title": "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be available on WhatsApp, which has more than 500M users in India (TechCrunch)",
@@ -2986,6 +4668,35 @@
         "category": "devices"
       },
       {
+        "title": "Apple is scaling back Vision Pro sales, with online pickup unavailable at 99% of US stores; retail staff: Apple seems set to sell it only until supplies run out",
+        "link": "https://www.techmeme.com/261216/p59#a261216p59",
+        "description": "Apple is scaling back Vision Pro sales, with online pickup unavailable at 99% of US stores; retail staff: Apple seems set to sell it only until supplies run out — Apple Inc. is scaling back sales of its $3,699 Vision Pro headset less than three years after its debut, marking a retreat …",
+        "published": "2026-12-16T18:35:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261216/i59.jpg",
+        "via": "Bloomberg",
+        "baseScore": 5,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices",
+        "alsoIn": [
+          {
+            "source": "The Verge",
+            "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+            "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+          },
+          {
+            "source": "AppleInsider",
+            "title": "Apple Vision Pro in very short supply at retail and online",
+            "link": "https://appleinsider.com/articles/26/12/16/apple-vision-pro-in-very-short-supply-at-retail-and-online?utm_source=rss"
+          }
+        ]
+      },
+      {
         "title": "Gemini is getting an ‘Agent Understander’ app, and the Pixel 9 isn’t on Google’s list",
         "link": "https://www.androidauthority.com/gemini-agent-understander-app-apk-teardown-3747236/",
         "description": "Google app code lists the Pixel 11, Pixel 10, and Galaxy S27 series for the new app, but nothing is switched on yet.",
@@ -3020,6 +4731,23 @@
         "category": "devices"
       },
       {
+        "title": "Top 10: Das beste Tablet im Test – Samsung Galaxy Tab S12 Ultra vor iPad Pro M5",
+        "link": "https://www.heise.de/bestenlisten/testsieger/top-10-das-beste-tablet-im-test-samsung-galaxy-tab-s12-ultra-vor-ipad-pro-m5/xdbnr3b?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "description": "Auf der Couch surfen, spielen, arbeiten oder Netflix schauen: Das gelingt perfekt mit einem Tablet. Wir zeigen die zehn besten Modelle mit Android und iPadOS.",
+        "published": "2026-12-16T19:00:00.000Z",
+        "source": "heise online",
+        "sourceKey": "heise",
+        "priority": 2,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "samsung",
+          "netflix"
+        ],
+        "category": "devices"
+      },
+      {
         "title": "Save $400 on Apple's 1TB M5 MacBook Air",
         "link": "https://appleinsider.com/articles/26/12/16/save-400-on-apples-1tb-m5-macbook-air?utm_source=rss",
         "description": "The season's largest discount on Apple's M5 MacBook Air is still available, with Amazon knocking nearly $400 off the 1TB configuration. Save $399.01 on Apple's 1TB M5 MacBook Air - Image credit: Apple Retailing for $1,599, Amazon's $399.01 discount brings the price of the M5 13-inch MacBook Air down to $1,199.99 when you order the Midnight finish. Buy 1TB 13\" MacBook Air for $1,199.99 Continue Reading on AppleInsider | Discuss on our Forums",
@@ -3032,6 +4760,22 @@
         "relevanceScore": 6,
         "matchedKeywords": [
           "apple",
+          "amazon"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Alexa is coming to the Amazon Photos app",
+        "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+        "description": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that can then be turned into organized albums. Alexa for Amazon Photos is rolling out \"over the coming weeks\" on iOS and Android for users in the US with an Amazon Prime membership or a $",
+        "published": "2026-12-16T20:06:29.000Z",
+        "source": "The Verge",
+        "sourceKey": "theverge",
+        "priority": 1,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
           "amazon"
         ],
         "category": "devices"
@@ -3118,6 +4862,200 @@
         "matchedKeywords": [
           "gemini",
           "google"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more",
+        "link": "https://9to5mac.com/2026/12/16/daily-december-16-2026/",
+        "description": "Listen to a recap of the top stories of the day from 9to5Mac. 9to5Mac Daily is available on iTunes and Apple’s Podcasts app, Stitcher, TuneIn, Google Play, or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Lexar: Meet Lexar Muse, the world’s thinnest portable SSD, featuring a sleek, MagSafe-compatible design, blazing-fast transfer speeds, and support for Apple ProRes 4K at 120fps, making it the perfect storage companion for iPhone creators on the go. more…",
+        "published": "2026-12-16T23:33:23.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google",
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Microsoft Cross-Device Resume is working on support for finishing PC tasks on your phone",
+        "link": "https://www.androidauthority.com/cross-device-resume-phone-pc-3747415/",
+        "description": "Expanding support from the existing option to finish work in Android apps on your computer.",
+        "published": "2026-12-16T22:56:36.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2023/11/Windows-Phone-Link-icon.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "microsoft"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Google releases Android 17 QPR3 Beta 6 with fixes for replying in notifications and more",
+        "link": "https://www.androidauthority.com/android-17-qpr3-beta-6-3747422/",
+        "description": "Plus issues with Health Connect errors and Bluetooth LE Audio.",
+        "published": "2026-12-16T22:03:02.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/02/Android-17-stock-image.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Apple’s Vision Pro Could Not Survive This Awful Year for VR",
+        "link": "https://gizmodo.com/apple-vision-pro-no-stock-apple-stores-2000853614",
+        "description": "Nobody is buying Apple's $3,700 mixed reality headset. So what’s next?",
+        "published": "2026-12-16T21:35:42.000Z",
+        "source": "Gizmodo",
+        "sourceKey": "gizmodo",
+        "priority": 2,
+        "image": "https://gizmodo.com/app/uploads/2025/10/Apple-Vision-Pro-M5-08-1280x853.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Plexamp brings a great Apple Music feature to CarPlay in its biggest update in years",
+        "link": "https://9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update/",
+        "description": "Plexamp is out with what it calls its biggest update in years, and there’s a lot that’s new for iPhone and iPad users. That includes a feature Apple Music introduced with iOS 26 that’s especially useful with CarPlay. more…",
+        "published": "2026-12-16T20:40:00.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/plexamp-carplay-gradient.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Mid-week Android app deals and freebies: Buster Carrot Town, Seabeard, Frame Agent, more",
+        "link": "https://9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62/",
+        "description": "The Google holiday deals continue with Pixel 11 Pro up to $520 off and Pixel Watch 5 $170 off, but we also have a fresh batch of Google Play deals to scope out today as well. Highlights include Buster: Carrot Town Chronicles, Seabeard, Frame Agent: Art History Game, Dungeon of the Endless: Apogee, Chloe Puzzle Game Pro, Rogue Gambit: Chess Roguelike, and more. You’ll also want to check out Google Pixel Buds Pro 2 back at Black Friday pricing and the just-released Apple HomeView-style Echo Show 1",
+        "published": "2026-12-16T19:52:50.000Z",
+        "source": "9to5Google",
+        "sourceKey": "9to5google",
+        "priority": 2,
+        "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-263580.webp?w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google",
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Apple TV is now airing two hit comedies with perfect Rotten Tomatoes scores",
+        "link": "https://9to5mac.com/2026/12/16/apple-tv-is-now-airing-two-hit-comedies-with-perfect-rotten-tomatoes-scores/",
+        "description": "Apple TV is currently airing new seasons of two hit comedies—Bad Monkey and Stick—that have garnered 100% Rotten Tomatoes scores in their returns. more…",
+        "published": "2026-12-16T19:16:22.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-florida-sunset.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Google is reworking how it displays movie reviews, cast, and streaming options on Android",
+        "link": "https://www.androidauthority.com/google-movie-tv-show-knowledge-panel-redesign-3747330/",
+        "description": "Bottom sheets replace inline expansions.",
+        "published": "2026-12-16T19:08:12.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2025/05/google-ai-mode-vs-google-search-hero-photo-4-scaled.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Apple Store Employees Say Vision Pro 'Feels Like a Dead Product'",
+        "link": "https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/",
+        "description": "Most Apple Stores in the U.S. no longer let customers purchase a Vision Pro for in-store pickup, according to a report from Bloomberg that suggests the future of the $3,699 headset is in jeopardy. Only a few retail locations offer the Vision Pro for in-store pickup, and not until February. Supplies for walk-in purchases are also dwindling, and employees told Bloomberg that in-store interest is low, speculating that Apple could stop sales when supplies run out. Apple retail employees say diminish",
+        "published": "2026-12-16T18:49:55.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2023/11/Apple-WWCD23-Vision-Pro-EyeSight-230605.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Apple Vision Pro now nearly impossible to buy without long wait",
+        "link": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/",
+        "description": "A new report from Bloomberg says that Apple is scaling back Vision Pro sales amid little consumer demand. Bloomberg’s checks found that only three of Apple’s 269 US stores, in California, Illinois and New Jersey, offered the headset for in-store pickup. Even at those locations, pickup wasn’t available until February. If you order from Apple’s website for home delivery, the company is quoting delivery dates of late January and early February. more…",
+        "published": "2026-12-16T18:37:47.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/john-ternus-apple-vision-pro.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Samsung’s working on a ‘Deep erase’ tool to securely overwrite Galaxy Watch data",
+        "link": "https://www.androidauthority.com/galaxy-watch-deep-erase-3747334/",
+        "description": "Your Galaxy Watch may get a new tool to keep your data private when resetting.",
+        "published": "2026-12-16T18:37:34.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2024/07/Samsung-Galaxy-Watch-7-on-table.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Some Apple TV 4K models have an eARC-breaking hardware defect",
+        "link": "https://appleinsider.com/articles/26/12/16/some-apple-tv-4k-models-have-an-earc-breaking-hardware-defect?utm_source=rss",
+        "description": "After weeks of us tracking the issue, experiencing it ourselves, troubleshooting, and updates without a fix, it is clear there's some sort of hardware issue plaguing a small number of Apple TV 4K models. The issue is so specific, you may never encounter it. The new Apple TV 4K may have an eARC issue in some models I've been a big fan of the ability to use an Apple TV 4K connected over eARC to play audio over connected HomePods. The effect was good enough that I replaced my 5.1 channel Sonos syst",
+        "published": "2026-12-16T17:33:37.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70277-148139-Apple-TV-4K-gen-4-xl.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
         ],
         "category": "devices"
       },
@@ -3331,6 +5269,22 @@
         "category": "devices"
       },
       {
+        "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
+        "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+        "description": "The AirPods Pro 3 are $100 off once again. | Photo: Amelia Holowaty Krales / The Verge With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest AirPods Pro, Octobuddy’s suction mount, and Amazon’s new Alexa Photo Frame. To help you narr",
+        "published": "2026-12-16T17:26:06.000Z",
+        "source": "The Verge",
+        "sourceKey": "theverge",
+        "priority": 1,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0103.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "amazon"
+        ],
+        "category": "devices"
+      },
+      {
         "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
         "link": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
         "description": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on a deal, well, there’s a small one available at Amazon that matches Costco’s members-only pricing for the physical version. Originally $69.99, it’s down to $62.99 exclusively for Prime members for a limited time. The digital edition remains available for $54.99, a $5 discount that",
@@ -3456,6 +5410,23 @@
     ],
     "crypto": [
       {
+        "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+        "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+        "description": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.",
+        "published": "2026-12-16T19:17:12.000Z",
+        "source": "Decrypt",
+        "sourceKey": "decrypt",
+        "priority": 3,
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/12/cathie-wood-ark-invest-decrypt-style-02-gID_7.jpg@png",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "coinbase",
+          "nvidia"
+        ],
+        "category": "crypto"
+      },
+      {
         "title": "AmericanFortress raises $10.35M in funding to prevent quantum attacks on bitcoin",
         "link": "https://siliconangle.com/2026/12/16/americanfortress-raises-10-35m-in-funding-to-prevent-quantum-attacks-on-bitcoin/",
         "description": "It has been a rough few weeks for the cryptocurrency industry, which has been rocked by fears that future quantum computers may soon be able to crack the complex encryption protocols it’s built on, but a startup called AmericanFortress is coming to the rescue after raising fresh funding at a $150 million valuation. All told, […] The post AmericanFortress raises $10.35M in funding to prevent quantum attacks on bitcoin appeared first on SiliconANGLE.",
@@ -3522,41 +5493,7 @@
         ],
         "category": "crypto"
       }
-    ],
-    "ev_autonomous": [
-      {
-        "title": "Tesla finally has the guts to seek a California driverless testing permit",
-        "link": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/",
-        "description": "California’s DMV is reviewing a Tesla application to test cars with nobody behind the wheel, the agency confirmed to Bloomberg. Now this is getting very interesting. Tesla can’t get a California driverless testing permit without handing over real data on its system: miles, failures, crashes, and hard braking. more…",
-        "published": "2026-12-16T15:59:07.000Z",
-        "source": "Electrek",
-        "sourceKey": "electrek",
-        "priority": 2,
-        "image": "https://electrek.co/wp-content/uploads/sites/3/2026/04/Tesla-Robotaxi-hero.webp?w=1498",
-        "baseScore": 4,
-        "relevanceScore": 4,
-        "matchedKeywords": [
-          "tesla"
-        ],
-        "category": "ev_autonomous"
-      },
-      {
-        "title": "Tesla Cybertruck shields businessman and daughter from rifle attack",
-        "link": "https://www.teslarati.com/tesla-cybertruck-shields-businessman-and-daughter-from-rifle-attack/",
-        "description": "Gunmen hit a Bolivian businessman's Tesla Cybertruck 13 times, but he and his daughter survived. The post Tesla Cybertruck shields businessman and daughter from rifle attack appeared first on TESLARATI.",
-        "published": "2026-12-16T07:13:39.000Z",
-        "source": "Teslarati",
-        "sourceKey": "teslarati",
-        "priority": 3,
-        "image": null,
-        "baseScore": 4,
-        "relevanceScore": 4,
-        "matchedKeywords": [
-          "tesla"
-        ],
-        "category": "ev_autonomous"
-      }
     ]
   },
-  "totalArticles": 185
+  "totalArticles": 291
 }
