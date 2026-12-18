@@ -4,8 +4,48 @@
   "title": "Friday, Dec 18",
   "dateRange": "December 18, 2026",
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T18:57:45.379Z",
+  "generatedAt": "2026-12-18T23:44:05.736Z",
   "highlights": [
+    {
+      "title": "DOJ and FTC Issue New Guidance on ‘Reverse Acquihire’ Deals",
+      "link": "https://www.theinformation.com/briefings/doj-ftc-issue-new-guidance-reverse-acquihire-deals",
+      "description": "The Federal Trade Commission and Department of Justice said that companies which hire staff and license technology from another firm without an outright acquisition could still face antitrust reviews and the parties involved would have to complete filings under merger law. The agencies made the ...",
+      "published": "2026-12-18T19:51:06.000Z",
+      "source": "The Information",
+      "sourceKey": "theinformation",
+      "priority": 1,
+      "image": null,
+      "baseScore": 18,
+      "relevanceScore": 18,
+      "matchedKeywords": [
+        "ftc",
+        "doj",
+        "acquisition",
+        "merger",
+        "antitrust"
+      ],
+      "category": "regulation"
+    },
+    {
+      "title": "Anthropic is pulling further ahead in LLM revenue",
+      "link": "https://www.gsmarena.com/anthropic_is_pulling_further_ahead_in_llm_revenue-news-75983.php",
+      "description": "The AI race is often measured by how many people use a chatbot, but revenue tells a different story. New Q3 2026 (July to September) figures from Counterpoint Research put Anthropic well ahead of OpenAI when it comes to the latter, even though it has a much smaller user base. Anthropic took 45.6% of global LLM revenue in Q3, up from 44.4% in Q2 and 29.3% in Q1. OpenAI was second with 26.8%, up from 25.6% in Q2 but down from 35.5% in Q1, when it was still in the lead. Google (with Gemini) followe",
+      "published": "2026-12-18T21:21:02.000Z",
+      "source": "GSMArena",
+      "sourceKey": "gsmarena",
+      "priority": 3,
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/llm-share-q3/-184x111/gsmarena_000.jpg",
+      "baseScore": 18,
+      "relevanceScore": 18,
+      "matchedKeywords": [
+        "anthropic",
+        "llm",
+        "google",
+        "openai",
+        "gemini"
+      ],
+      "category": "ai"
+    },
     {
       "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
       "link": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
@@ -76,6 +116,23 @@
           "link": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/"
         }
       ]
+    },
+    {
+      "title": "OpenAI, Anthropic Aim to Set Limits on Self-Improving AI",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-18/openai-anthropic-aim-to-set-limits-on-self-improving-ai",
+      "description": "The two firms are cautioning against fully automating future AI development",
+      "published": "2026-12-18T20:00:01.000Z",
+      "source": "Bloomberg",
+      "sourceKey": "bloomberg_tech",
+      "priority": 1,
+      "image": null,
+      "baseScore": 15,
+      "relevanceScore": 15,
+      "matchedKeywords": [
+        "openai",
+        "anthropic"
+      ],
+      "category": "ai"
     },
     {
       "title": "OpenAI adds live video chat to ChatGPT",
@@ -178,81 +235,320 @@
         "billion"
       ],
       "category": "ai"
-    },
-    {
-      "title": "Meta schränkt Instagram und Facebook für Teenager in den USA ein",
-      "link": "https://www.heise.de/news/Meta-schraenkt-Instagram-und-Facebook-fuer-Teenager-in-den-USA-ein-11565370.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "description": "Nur zwei Stunden am Tag, nachts gesperrt und keine Benachrichtigungen im Unterricht: Meta beschränkt seine Apps für US-Teenager und appelliert an TikTok & Co.",
-      "published": "2026-12-18T04:34:00.000Z",
-      "source": "heise online",
-      "sourceKey": "heise",
-      "priority": 2,
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/9/7/1/shutterstock_1127563139-690e94ff886f5793.jpeg",
-      "baseScore": 14,
-      "relevanceScore": 14,
-      "matchedKeywords": [
-        "meta",
-        "facebook",
-        "instagram",
-        "tiktok"
-      ],
-      "category": "other"
-    },
-    {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "description": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually on",
-      "published": "2026-12-18T13:00:03.000Z",
-      "source": "The Verge",
-      "sourceKey": "theverge",
-      "priority": 1,
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "baseScore": 12,
-      "relevanceScore": 13,
-      "matchedKeywords": [
-        "anthropic",
-        "claude",
-        "ai agent"
-      ],
-      "category": "ai",
-      "alsoIn": [
-        {
-          "source": "Engadget",
-          "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
-          "link": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/"
-        }
-      ]
-    },
-    {
-      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-      "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-      "description": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches Gemini Helium, a fast new AI model for everyday work and AI agents appeared first on The Decoder.",
-      "published": "2026-12-18T18:34:29.000Z",
-      "source": "The Decoder",
-      "sourceKey": "thedecoder",
-      "priority": 2,
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
-      "baseScore": 12,
-      "relevanceScore": 13,
-      "matchedKeywords": [
-        "google",
-        "gemini",
-        "ai model",
-        "ai agent",
-        "claude"
-      ],
-      "category": "ai",
-      "alsoIn": [
-        {
-          "source": "CNBC",
-          "title": "Google launches Gemini Helium AI model that can cut coding costs",
-          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
-        }
-      ]
     }
   ],
   "byCategory": {
+    "regulation": [
+      {
+        "title": "DOJ and FTC Issue New Guidance on ‘Reverse Acquihire’ Deals",
+        "link": "https://www.theinformation.com/briefings/doj-ftc-issue-new-guidance-reverse-acquihire-deals",
+        "description": "The Federal Trade Commission and Department of Justice said that companies which hire staff and license technology from another firm without an outright acquisition could still face antitrust reviews and the parties involved would have to complete filings under merger law. The agencies made the ...",
+        "published": "2026-12-18T19:51:06.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 18,
+        "relevanceScore": 18,
+        "matchedKeywords": [
+          "ftc",
+          "doj",
+          "acquisition",
+          "merger",
+          "antitrust"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "The FTC and DOJ say \"reverse acquihire transactions\" are subject to mandatory antitrust review and companies must notify the federal government about them",
+        "link": "https://www.techmeme.com/261217/p66#a261217p66",
+        "description": "The FTC and DOJ say “reverse acquihire transactions” are subject to mandatory antitrust review and companies must notify the federal government about them — US regulators said companies that acquire only the employees and technology of another firm must still notify …",
+        "published": "2026-12-18T02:15:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261217/i66.jpg",
+        "via": "Bloomberg",
+        "baseScore": 14,
+        "relevanceScore": 14,
+        "matchedKeywords": [
+          "antitrust",
+          "ftc",
+          "doj",
+          "acquire"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Amazon Ponders Escape From New York; Senate’s Nvidia Board Gambit",
+        "link": "https://www.theinformation.com/articles/amazon-ponders-escape-new-york-senates-nvidia-board-gambit",
+        "description": "If you’re wondering what 2027 holds, pay attention to this story: The New York City Council on Thursday passed a new law, the Delivery Protection Act, which will impose tough restrictions on how Amazon and other companies handle deliveries (details here). Amazon CEO Andy Jassy has warned that passage of the law would “almost surely” force the company to move its delivery operations outside New York, leading to higher costs for New York City consumers ordering stuff from the e-commerce giant. Tha",
+        "published": "2026-12-18T01:01:23.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 13,
+        "relevanceScore": 13,
+        "matchedKeywords": [
+          "amazon",
+          "nvidia",
+          "andy jassy",
+          "ceo"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned",
+        "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
+        "description": "Nvidia board members started talking to the Trump administration the day after Jensen Huang resigned as CEO and had no obvious replacement in mind.",
+        "published": "2026-12-18T20:02:02.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/vdXJTrKjdyB8ZSWQCwqEaV-1920-80.jpg",
+        "baseScore": 8,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang",
+          "ceo"
+        ],
+        "category": "regulation",
+        "alsoIn": [
+          {
+            "source": "Techmeme",
+            "title": "Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement (New York Times)",
+            "link": "https://www.techmeme.com/261218/p23#a261218p23"
+          }
+        ]
+      },
+      {
+        "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+        "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+        "description": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+        "published": "2026-12-18T21:59:31.000Z",
+        "source": "Ars Technica",
+        "sourceKey": "arstechnica",
+        "priority": 1,
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "google",
+          "gemini",
+          "lawsuit"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream (CNBC)",
+        "link": "https://www.techmeme.com/261218/p12#a261218p12",
+        "description": "CNBC: Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream — In a Senate Banking Committee hearing on Dec. 3, Nvidia CEO Jensen Huang said that it was “nearly impossible” …",
+        "published": "2026-12-18T13:40:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261218/i12.jpg",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang",
+          "ceo"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+        "link": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+        "description": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
+        "published": "2026-12-18T12:00:01.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "EU hits TikTok with a massive fine over its addictive design",
+        "link": "https://www.gsmarena.com/eu_hits_tiktok_with_a_massive_fine_over_its_addictive_design-news-75966.php",
+        "description": "The European Commission opened formal proceedings against TikTok in February 2024, and it issued preliminary findings on the platform's addictive design in February 2026. Today, the Commission has fined the platform €1.91 billion for breaching the Digital Services Act (DSA) by neglecting the harmful impact of its addictive design on the physical and mental well-being of users, in particular minors and vulnerable adults. According to the Commission, features such as infinite scroll, autoplay, sho",
+        "published": "2026-12-18T08:09:02.000Z",
+        "source": "GSMArena",
+        "sourceKey": "gsmarena",
+        "priority": 3,
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/tiktok-eu-fine/-184x111/gsmarena_000.jpg",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "tiktok",
+          "european commission",
+          "billion"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+        "description": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prev",
+        "published": "2026-12-18T02:01:55.000Z",
+        "source": "The Verge",
+        "sourceKey": "theverge",
+        "priority": 1,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "meta",
+          "data center"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain's TOT Power Control was based on \"speculation\"",
+        "link": "https://www.techmeme.com/261218/p30#a261218p30",
+        "description": "A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain's TOT Power Control was based on “speculation” — Apple (AAPL.O) has convinced a Delaware federal judge to reduce a $110.7 million verdict against it for infringing a wireless communications patent to $2.",
+        "published": "2026-12-18T19:51:03.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261218/i30.jpg",
+        "via": "Reuters",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Apple talks patent infringement fine down from $110 million to just $2",
+        "link": "https://appleinsider.com/articles/26/12/18/apple-talks-patent-infringement-fine-down-from-110-million-to-just-2?utm_source=rss",
+        "description": "A judge has ruled that while Apple did infringe on 3G wireless patents in the iPhone, a $110.7 million fine is unwarranted and has let the company off with paying the most nominal of damages. The iPhone's 3G capability has cost Apple in a patent lawsuit Six years ago, TOT Power Control sued Apple, claiming that its patented 3G technology was being used in the iPhone, iPad, and Apple Watch. TOT is a licensing part of Top Optimized Technologies, and is a non-practicing entity, meaning it solely pr",
+        "published": "2026-12-18T17:21:10.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://photos5.appleinsider.com/gallery/64217-133743-62476-129528-53248185426_f8bbac6c66_k-xl-xl.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "apple",
+          "lawsuit"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+        "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+        "description": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
+        "published": "2026-12-18T18:38:32.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "nvidia",
+          "chip"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "The Morning Risk Report: Lutnick Faces Bipartisan Grilling",
+        "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-lutnick-faces-bipartisan-grilling-287d0eea?mod=rss_Technology",
+        "description": "Plus, TikTok hit by record $2 billion EU fine and cyber risk gets trickier to manage.",
+        "published": "2026-12-18T12:31:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://riskjournal-images.dowjones.com/im-03594617",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tiktok",
+          "billion"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Apple now owes just $2 rather than $110.7 million in patent dispute",
+        "link": "https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute/",
+        "description": "More than a year after a jury found that Apple owed a Spanish company $110.7 million in patent infringement damages, a federal judge has effectively wiped out the damages award, while upholding the infringement finding. Here are the details. more…",
+        "published": "2026-12-18T20:30:50.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/Apple-generates-2.4-million-per-employee-but-is-only-third-in-the-ranking.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Nvidia’s Board Chair and Directors Summoned for Public Senate Hearing, and Its Stock Price Is… Soaring?",
+        "link": "https://gizmodo.com/nvidias-board-chair-and-directors-summoned-for-public-senate-hearing-and-its-stock-price-is-soaring-2000853962",
+        "description": "You can thank Secretary of Commerce Howard Lutnick for that.",
+        "published": "2026-12-18T00:48:46.000Z",
+        "source": "Gizmodo",
+        "sourceKey": "gizmodo",
+        "priority": 2,
+        "image": "https://gizmodo.com/app/uploads/2026/12/jensen-testifies-1280x853.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "nvidia"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
+        "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+        "description": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement.",
+        "published": "2026-12-18T06:12:39.000Z",
+        "source": "The Block",
+        "sourceKey": "theblock",
+        "priority": 3,
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1321753374-scaled.jpg",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "doj"
+        ],
+        "category": "regulation"
+      }
+    ],
     "ai": [
+      {
+        "title": "Anthropic is pulling further ahead in LLM revenue",
+        "link": "https://www.gsmarena.com/anthropic_is_pulling_further_ahead_in_llm_revenue-news-75983.php",
+        "description": "The AI race is often measured by how many people use a chatbot, but revenue tells a different story. New Q3 2026 (July to September) figures from Counterpoint Research put Anthropic well ahead of OpenAI when it comes to the latter, even though it has a much smaller user base. Anthropic took 45.6% of global LLM revenue in Q3, up from 44.4% in Q2 and 29.3% in Q1. OpenAI was second with 26.8%, up from 25.6% in Q2 but down from 35.5% in Q1, when it was still in the lead. Google (with Gemini) followe",
+        "published": "2026-12-18T21:21:02.000Z",
+        "source": "GSMArena",
+        "sourceKey": "gsmarena",
+        "priority": 3,
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/llm-share-q3/-184x111/gsmarena_000.jpg",
+        "baseScore": 18,
+        "relevanceScore": 18,
+        "matchedKeywords": [
+          "anthropic",
+          "llm",
+          "google",
+          "openai",
+          "gemini"
+        ],
+        "category": "ai"
+      },
       {
         "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
         "link": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
@@ -323,6 +619,23 @@
             "link": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/"
           }
         ]
+      },
+      {
+        "title": "OpenAI, Anthropic Aim to Set Limits on Self-Improving AI",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-18/openai-anthropic-aim-to-set-limits-on-self-improving-ai",
+        "description": "The two firms are cautioning against fully automating future AI development",
+        "published": "2026-12-18T20:00:01.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 15,
+        "relevanceScore": 15,
+        "matchedKeywords": [
+          "openai",
+          "anthropic"
+        ],
+        "category": "ai"
       },
       {
         "title": "OpenAI adds live video chat to ChatGPT",
@@ -457,6 +770,30 @@
           "artificial intelligence"
         ],
         "category": "ai"
+      },
+      {
+        "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+        "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+        "description": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+        "published": "2026-12-18T22:13:40.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 11,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "anthropic",
+          "ipo"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "Techmeme",
+            "title": "Anthropic stock closes up 12.78%, lifting the company's market cap above $2T for the first time, as investors' confidence in the AI trade appears to rebound",
+            "link": "https://www.techmeme.com/261218/p37#a261218p37"
+          }
+        ]
       },
       {
         "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
@@ -604,6 +941,82 @@
         "category": "ai"
       },
       {
+        "title": "ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch",
+        "link": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/",
+        "description": "OpenAI is bringing live video and screen sharing to GPT-Live on iPhone. With today’s ChatGPT Voice update, ChatGPT can follow along with what’s on your screen or in front of your camera even as it’s talking to you. more…",
+        "published": "2026-12-18T16:15:00.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-voice-iphone-screen-sharing-gpt-live-1-2.webp?w=1600",
+        "baseScore": 8,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "chatgpt",
+          "openai"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "MacRumors",
+            "title": "ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model",
+            "link": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/"
+          }
+        ]
+      },
+      {
+        "title": "ChatGPT’s Skydive voice control is now on Windows",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydi",
+        "published": "2026-12-18T23:04:08.000Z",
+        "source": "The Verge",
+        "sourceKey": "theverge",
+        "priority": 1,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "chatgpt",
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+        "description": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+        "published": "2026-12-18T20:48:26.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "anthropic",
+          "ai model"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+        "link": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+        "description": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. The post Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future appeared first on Meta Newsroom.",
+        "published": "2026-12-18T20:00:47.000Z",
+        "source": "Meta Newsroom",
+        "sourceKey": "meta_news",
+        "priority": 1,
+        "image": "https://about.fb.com/wp-content/uploads/2026/12/2027-EOY-Recap_Thumbnail.jpg?fit=890%2C501",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "meta",
+          "superintelligence",
+          "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens",
         "link": "https://www.techmeme.com/261218/p18#a261218p18",
         "description": "Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens — Google on Friday released Gemini Helium, an artificial intelligence model it says can cut the cost of some coding tasks by 20% to 30% …",
@@ -682,6 +1095,54 @@
         ]
       },
       {
+        "title": "OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer (Wall Street Journal)",
+        "link": "https://www.techmeme.com/261218/p36#a261218p36",
+        "description": "Wall Street Journal: OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer — The company's previous executive overseeing safety teams clashed with some researchers over model safeguards and third-party assessments",
+        "published": "2026-12-18T21:45:02.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261218/i36.jpg",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic Surges 13% to Record High as Wall Street Extends Three-Day Rally | Closing Bell",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/anthropic-surges-13-to-record-high-closing-bell-video",
+        "description": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Alexis Christoforous, and Tim Stenovec. (Source: Bloomberg)",
+        "published": "2026-12-18T21:42:43.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_markets",
+        "priority": 1,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes",
+        "link": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?mod=rss_Technology",
+        "description": "The previous OpenAI executive overseeing safety teams clashed with some researchers over model safeguards and third-party assessments.",
+        "published": "2026-12-18T21:31:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-92625742",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Stripe Tests a Way for Shopping Agents to Earn Commissions",
         "link": "https://www.theinformation.com/articles/stripe-tests-way-shopping-agents-earn-commissions",
         "description": "As people start to use AI agents to buy things, new ways for AI firms to make money off those purchases are quickly emerging. Stripe, the dominant payment provider for agents, is testing a way for agents to collect a referral fee on their purchases, setting up a way for AI companies to charge retailers fees for any business the agents generate. Stripe’s new offering comes as giants like Meta Platforms and small AI developers alike are under pressure to show they can make money from consumer agen",
@@ -696,6 +1157,22 @@
           "stripe",
           "meta",
           "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "link": "https://openai.com/index/human-oversight-of-ai-research",
+        "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "published": "2026-12-18T11:30:00.000Z",
+        "source": "OpenAI",
+        "sourceKey": "openai_news",
+        "priority": 1,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "openai"
         ],
         "category": "ai"
       },
@@ -717,14 +1194,14 @@
         "category": "ai"
       },
       {
-        "title": "ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch",
-        "link": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/",
-        "description": "OpenAI is bringing live video and screen sharing to GPT-Live on iPhone. With today’s ChatGPT Voice update, ChatGPT can follow along with what’s on your screen or in front of your camera even as it’s talking to you. more…",
-        "published": "2026-12-18T16:15:00.000Z",
-        "source": "9to5Mac",
-        "sourceKey": "9to5mac",
+        "title": "ChatGPT's spraakmodus kan sneller en uit zichzelf reageren op camerabeelden",
+        "link": "https://tweakers.net/nieuws/255822/chatgpts-spraakmodus-kan-sneller-en-uit-zichzelf-reageren-op-camerabeelden.html",
+        "description": "OpenAI maakt het mogelijk om het camerabeeld en het telefoonscherm te delen met zijn nieuwe GPT-Live-spraakmodus. Daardoor kunnen gebruikers iets laten zien aan het model en daar vragen over stellen. Dit kon ook al met de voorganger, Advanced Voice, maar die functie was beperkter.",
+        "published": "2026-12-18T19:23:36.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
         "priority": 2,
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-voice-iphone-screen-sharing-gpt-live-1-2.webp?w=1600",
+        "image": null,
         "baseScore": 8,
         "relevanceScore": 8,
         "matchedKeywords": [
@@ -802,6 +1279,39 @@
           "alibaba",
           "billion",
           "ai model"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "OpenAI’s Latest Model Sees the World Around You, Screams",
+        "link": "https://gizmodo.com/openais-latest-model-sees-the-world-around-you-screams-2000854420",
+        "description": "The company is still trying to figure out the reason behind the “statistically significant” uptick in “violative gore responses.”",
+        "published": "2026-12-18T22:10:54.000Z",
+        "source": "Gizmodo",
+        "sourceKey": "gizmodo",
+        "priority": 2,
+        "image": "https://gizmodo.com/app/uploads/2026/12/DigitalScream2-1280x855.jpg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google introduces Gemini Helium, the faster and more efficient model replacing Hydrogen",
+        "link": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/",
+        "description": "Gemini Helium offers lower costs and better performance compared to Hydrogen.",
+        "published": "2026-12-18T19:38:56.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Gemini-Helium.jpg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "google",
+          "gemini"
         ],
         "category": "ai"
       },
@@ -968,6 +1478,58 @@
         "category": "ai"
       },
       {
+        "title": "The Latest Privacy Nightmare: AI Can Read Shredded Documents and Decode Passwords",
+        "link": "https://www.wsj.com/tech/ai/the-latest-privacy-nightmare-ai-can-read-shredded-documents-and-decode-passwords-ee95cd91?mod=rss_Technology",
+        "description": "OpenAI’s GPT-6.3 Astra model has impressive visual capabilities, but it isn’t turning everyone into a spy quite yet.",
+        "published": "2026-12-18T23:24:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-09214659",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an \"AI Chernobyl\"",
+        "link": "https://www.techmeme.com/261218/p39#a261218p39",
+        "description": "Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an “AI Chernobyl” — Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate",
+        "published": "2026-12-18T22:51:21.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261218/i39.jpg",
+        "via": "The Guardian",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "google",
+          "ai model"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Musk, Ashley St. Clair Finalizing Settlement in Grok Nudity Lawsuit",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-18/musk-ashley-st-clair-finalizing-settlement-in-grok-nudity-suit",
+        "description": "Elon Musk’s artificial intelligence unit and Ashley St. Clair, the mother of one of his children, are finalizing an agreement to resolve her allegations that the Grok chatbot generated sexually explicit images of her without consent, according to court filings.",
+        "published": "2026-12-18T19:04:40.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "lawsuit",
+          "elon musk",
+          "artificial intelligence"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
         "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan",
         "description": "",
@@ -1003,6 +1565,40 @@
         "category": "ai"
       },
       {
+        "title": "US Stock Futures Dip as Micron Outlook Weighs on AI-Driven Rally",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+        "description": "US equities rose for a third straight day, extending their dramatic rebound as fears over the sustainability of the artificial intelligence trade eased.",
+        "published": "2026-12-18T13:04:10.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_markets",
+        "priority": 1,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "micron",
+          "artificial intelligence"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Raycast’s new Mac app works with the Claude or ChatGPT subscription you already have",
+        "link": "https://9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex/",
+        "description": "Raycast Agents is a new Mac app that lets you switch between Claude Code and Codex without starting a new conversation. The makers of the popular Spotlight alternative have released a separate Mac app for longer tasks. Meanwhile, Raycast for iOS added Clipboard History in the latest update. more…",
+        "published": "2026-12-18T19:24:24.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/raycast-agents.jpg?quality=82&#038;strip=all&#038;w=1200",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "chatgpt",
+          "claude"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
         "link": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
         "description": "Alibaba Group Holding’s annualised recurring revenue (ARR) from artificial intelligence models and application services has surpassed 30 billion yuan (US$4.47 billion), hitting its financial year target three months ahead of schedule on the back of its latest video generation model. The momentum was driven by the launch earlier this month of HappyWan, which was billed as the world’s first AI video model capable of generating 45-second clips in one continuous run. Daily revenue from Alibaba’s...",
@@ -1017,6 +1613,72 @@
           "alibaba",
           "artificial intelligence",
           "billion"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "description": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "published": "2026-12-18T22:19:44.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027",
+        "link": "https://www.techmeme.com/261218/p33#a261218p33",
+        "description": "Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 — Citing an AI-accelerated threat landscape, Microsoft moves up its migration deadline to the end of 2027 and joins a Linux Foundation alliance to standardize the switch.",
+        "published": "2026-12-18T20:40:03.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261218/i33.jpg",
+        "via": "CyberScoop",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "microsoft"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+        "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+        "description": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+        "published": "2026-12-18T19:58:58.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "microsoft"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins; Grok Bot users can opt out of human approval of trades (Financial Times)",
+        "link": "https://www.techmeme.com/261218/p27#a261218p27",
+        "description": "Financial Times: Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins; Grok Bot users can opt out of human approval of trades — Retail-focused brokerages are competing to make artificial intelligence available to traders — Robinhood's traders will be free …",
+        "published": "2026-12-18T19:15:00.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261218/i27.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "chatgpt",
+          "artificial intelligence"
         ],
         "category": "ai"
       },
@@ -1050,6 +1712,40 @@
         "matchedKeywords": [
           "breakthrough",
           "bitcoin"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Pixelated 129: Gemini, now for your face",
+        "link": "https://9to5google.com/2026/12/18/pixelated-129-gemini-now-for-your-face/",
+        "description": "Welcome to Pixelated episode 128. This week, Abner discusses his time with Google’s new Intelligent Eyewear platform after two weeks with a pair of audio-only glasses. Enjoy the show? You can listen to our weekly members-only Pixelated Pro bonus episode by signing up for 9to5Google Pro for just $5 per month, or about $1 per episode. Sponsored by Proton Unlimited: Pixelated listeners can save 30% on an annual subscription to the company’s suite of privacy-friendly services by signing up using our",
+        "published": "2026-12-18T21:45:31.000Z",
+        "source": "9to5Google",
+        "sourceKey": "9to5google",
+        "priority": 2,
+        "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/03/Pixelated-cover.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "gemini",
+          "google"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Apple CarPlay users can now put Grok Bot to work",
+        "link": "https://appleinsider.com/articles/26/12/18/apple-carplay-users-can-now-put-grok-bot-to-work?utm_source=rss",
+        "description": "Drivers can now hand off work to AI agents directly from their dashboards with the arrival of Grok Bot on Apple CarPlay. Apple CarPlay Grok Bot announced CarPlay support on December 18 in an X post accompanied by a short demonstration video. Drivers need iOS 26.4 or later and version 1.32.0 of the Grok Bot app, available through the App Store. Introduced in August, Grok Bot is separate from the standard Grok chatbot, which has supported CarPlay since May. Its AI agents can sort through emails, c",
+        "published": "2026-12-18T19:01:47.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70325-148233-Apple-TV-CarPlay-xl.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "apple",
+          "ai agent"
         ],
         "category": "ai"
       },
@@ -1174,6 +1870,54 @@
         "category": "ai"
       },
       {
+        "title": "Perplexity's new agent collaborates with a medley of models",
+        "link": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+        "description": "Perplexity for Engineering adds to its namesake company's confusing product lineup",
+        "published": "2026-12-18T21:24:17.000Z",
+        "source": "The Register",
+        "sourceKey": "theregister",
+        "priority": 2,
+        "image": "https://image.theregister.com/?imageId=5317829&width=800",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "perplexity"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Microsoft vervroegt overstap op postquantumcryptografie naar 2027",
+        "link": "https://tweakers.net/nieuws/255824/microsoft-vervroegt-overstap-op-postquantumcryptografie-naar-2027.html",
+        "description": "Microsoft wil zijn overstap naar postquantumcryptografie vervroegen. Eerst wilde het bedrijf zijn kritieke diensten in 2029 overzetten op de robuustere encryptiestandaarden, maar nu wil het dat al in 2027 doen. De techgigant waarschuwde onlangs samen met andere partijen dat de huidige encryptiemethodes door AI niet meer veilig genoeg zijn.",
+        "published": "2026-12-18T20:04:46.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
+        "priority": 2,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "microsoft"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+        "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+        "description": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The company is also joining the Post-Quantum Cryptography Alliance. The article Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks appeared first on The Decoder.",
+        "published": "2026-12-18T19:14:55.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_crypto_hacking.png",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "microsoft"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
         "link": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
         "description": "The EFF wants to know",
@@ -1206,6 +1950,54 @@
         "category": "ai"
       },
       {
+        "title": "The Secret to Making AI Stick on Legal Teams",
+        "link": "https://www.theinformation.com/articles/secret-making-ai-stick-legal-teams",
+        "description": "This year, 2026, may be remembered as the moment the AI industry turned its attention to the legal profession, with frontier models and startups vying for a place in legal teams’ tech stacks. But despite AI’s promise, asking lawyers to trade billable hours for time learning new tools is a big ask. To understand how teams can scale AI in ways that free up lawyers rather than add to their workload, The Information’s managing editor Laura Mandaro spoke with two legal executives at the forefront of",
+        "published": "2026-12-18T22:44:30.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "scale ai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Gemini is sometimes telling kids the truth about Santa",
+        "link": "https://www.androidauthority.com/gemini-for-home-santa-3748456/",
+        "description": "No, Virginia, there is no Santa Claus.",
+        "published": "2026-12-18T21:16:09.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/06/Google-Home-Speaker-AA-1-scaled.jpg",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "ChatGPT’s new voice model can see, listen, and talk to you at the same time",
+        "link": "https://www.androidauthority.com/chatgpt-gpt-live-1-2-full-duplex-video-3748446/",
+        "description": "ChatGPT is also getting 15 new voices across several languages.",
+        "published": "2026-12-18T20:16:35.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/05/Open-AI-ChatGPT-logo-on-phone-stock-photo-8.jpg",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "chatgpt"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Das passiert mit allen Informationen, die man Muse, dots und ChatGPT gibt",
         "link": "https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
         "description": "Die Datenschutzrichtlinien von Muse, dots und ChatGPT haben es in sich. Was jeder über sie wissen sollte – wir haben es zusammengetragen.",
@@ -1220,200 +2012,6 @@
           "chatgpt"
         ],
         "category": "ai"
-      }
-    ],
-    "regulation": [
-      {
-        "title": "The FTC and DOJ say \"reverse acquihire transactions\" are subject to mandatory antitrust review and companies must notify the federal government about them",
-        "link": "https://www.techmeme.com/261217/p66#a261217p66",
-        "description": "The FTC and DOJ say “reverse acquihire transactions” are subject to mandatory antitrust review and companies must notify the federal government about them — US regulators said companies that acquire only the employees and technology of another firm must still notify …",
-        "published": "2026-12-18T02:15:01.000Z",
-        "source": "Techmeme",
-        "sourceKey": "techmeme",
-        "priority": 1,
-        "image": "http://www.techmeme.com/261217/i66.jpg",
-        "via": "Bloomberg",
-        "baseScore": 14,
-        "relevanceScore": 14,
-        "matchedKeywords": [
-          "antitrust",
-          "ftc",
-          "doj",
-          "acquire"
-        ],
-        "category": "regulation"
-      },
-      {
-        "title": "Amazon Ponders Escape From New York; Senate’s Nvidia Board Gambit",
-        "link": "https://www.theinformation.com/articles/amazon-ponders-escape-new-york-senates-nvidia-board-gambit",
-        "description": "If you’re wondering what 2027 holds, pay attention to this story: The New York City Council on Thursday passed a new law, the Delivery Protection Act, which will impose tough restrictions on how Amazon and other companies handle deliveries (details here). Amazon CEO Andy Jassy has warned that passage of the law would “almost surely” force the company to move its delivery operations outside New York, leading to higher costs for New York City consumers ordering stuff from the e-commerce giant. Tha",
-        "published": "2026-12-18T01:01:23.000Z",
-        "source": "The Information",
-        "sourceKey": "theinformation",
-        "priority": 1,
-        "image": null,
-        "baseScore": 13,
-        "relevanceScore": 13,
-        "matchedKeywords": [
-          "amazon",
-          "nvidia",
-          "andy jassy",
-          "ceo"
-        ],
-        "category": "regulation"
-      },
-      {
-        "title": "Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream (CNBC)",
-        "link": "https://www.techmeme.com/261218/p12#a261218p12",
-        "description": "CNBC: Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream — In a Senate Banking Committee hearing on Dec. 3, Nvidia CEO Jensen Huang said that it was “nearly impossible” …",
-        "published": "2026-12-18T13:40:01.000Z",
-        "source": "Techmeme",
-        "sourceKey": "techmeme",
-        "priority": 1,
-        "image": "http://www.techmeme.com/261218/i12.jpg",
-        "baseScore": 9,
-        "relevanceScore": 9,
-        "matchedKeywords": [
-          "nvidia",
-          "jensen huang",
-          "ceo"
-        ],
-        "category": "regulation"
-      },
-      {
-        "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-        "link": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-        "description": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
-        "published": "2026-12-18T12:00:01.000Z",
-        "source": "CNBC",
-        "sourceKey": "cnbc_tech",
-        "priority": 1,
-        "image": null,
-        "baseScore": 8,
-        "relevanceScore": 8,
-        "matchedKeywords": [
-          "nvidia",
-          "jensen huang"
-        ],
-        "category": "regulation"
-      },
-      {
-        "title": "EU hits TikTok with a massive fine over its addictive design",
-        "link": "https://www.gsmarena.com/eu_hits_tiktok_with_a_massive_fine_over_its_addictive_design-news-75966.php",
-        "description": "The European Commission opened formal proceedings against TikTok in February 2024, and it issued preliminary findings on the platform's addictive design in February 2026. Today, the Commission has fined the platform €1.91 billion for breaching the Digital Services Act (DSA) by neglecting the harmful impact of its addictive design on the physical and mental well-being of users, in particular minors and vulnerable adults. According to the Commission, features such as infinite scroll, autoplay, sho",
-        "published": "2026-12-18T08:09:02.000Z",
-        "source": "GSMArena",
-        "sourceKey": "gsmarena",
-        "priority": 3,
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/tiktok-eu-fine/-184x111/gsmarena_000.jpg",
-        "baseScore": 8,
-        "relevanceScore": 8,
-        "matchedKeywords": [
-          "tiktok",
-          "european commission",
-          "billion"
-        ],
-        "category": "regulation"
-      },
-      {
-        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-        "description": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prev",
-        "published": "2026-12-18T02:01:55.000Z",
-        "source": "The Verge",
-        "sourceKey": "theverge",
-        "priority": 1,
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "baseScore": 6,
-        "relevanceScore": 6,
-        "matchedKeywords": [
-          "meta",
-          "data center"
-        ],
-        "category": "regulation"
-      },
-      {
-        "title": "Apple talks patent infringement fine down from $110 million to just $2",
-        "link": "https://appleinsider.com/articles/26/12/18/apple-talks-patent-infringement-fine-down-from-110-million-to-just-2?utm_source=rss",
-        "description": "A judge has ruled that while Apple did infringe on 3G wireless patents in the iPhone, a $110.7 million fine is unwarranted and has let the company off with paying the most nominal of damages. The iPhone's 3G capability has cost Apple in a patent lawsuit Six years ago, TOT Power Control sued Apple, claiming that its patented 3G technology was being used in the iPhone, iPad, and Apple Watch. TOT is a licensing part of Top Optimized Technologies, and is a non-practicing entity, meaning it solely pr",
-        "published": "2026-12-18T17:21:10.000Z",
-        "source": "AppleInsider",
-        "sourceKey": "appleinsider",
-        "priority": 2,
-        "image": "https://photos5.appleinsider.com/gallery/64217-133743-62476-129528-53248185426_f8bbac6c66_k-xl-xl.jpg",
-        "baseScore": 5,
-        "relevanceScore": 5,
-        "matchedKeywords": [
-          "apple",
-          "lawsuit"
-        ],
-        "category": "regulation"
-      },
-      {
-        "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-        "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-        "description": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
-        "published": "2026-12-18T18:38:32.000Z",
-        "source": "CNBC",
-        "sourceKey": "cnbc_tech",
-        "priority": 1,
-        "image": null,
-        "baseScore": 4,
-        "relevanceScore": 4,
-        "matchedKeywords": [
-          "nvidia",
-          "chip"
-        ],
-        "category": "regulation"
-      },
-      {
-        "title": "The Morning Risk Report: Lutnick Faces Bipartisan Grilling",
-        "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-lutnick-faces-bipartisan-grilling-287d0eea?mod=rss_Technology",
-        "description": "Plus, TikTok hit by record $2 billion EU fine and cyber risk gets trickier to manage.",
-        "published": "2026-12-18T12:31:00.000Z",
-        "source": "WSJ",
-        "sourceKey": "wsj_tech",
-        "priority": 1,
-        "image": "https://riskjournal-images.dowjones.com/im-03594617",
-        "baseScore": 4,
-        "relevanceScore": 4,
-        "matchedKeywords": [
-          "tiktok",
-          "billion"
-        ],
-        "category": "regulation"
-      },
-      {
-        "title": "Nvidia’s Board Chair and Directors Summoned for Public Senate Hearing, and Its Stock Price Is… Soaring?",
-        "link": "https://gizmodo.com/nvidias-board-chair-and-directors-summoned-for-public-senate-hearing-and-its-stock-price-is-soaring-2000853962",
-        "description": "You can thank Secretary of Commerce Howard Lutnick for that.",
-        "published": "2026-12-18T00:48:46.000Z",
-        "source": "Gizmodo",
-        "sourceKey": "gizmodo",
-        "priority": 2,
-        "image": "https://gizmodo.com/app/uploads/2026/12/jensen-testifies-1280x853.jpg",
-        "baseScore": 4,
-        "relevanceScore": 4,
-        "matchedKeywords": [
-          "nvidia"
-        ],
-        "category": "regulation"
-      },
-      {
-        "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
-        "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
-        "description": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement.",
-        "published": "2026-12-18T06:12:39.000Z",
-        "source": "The Block",
-        "sourceKey": "theblock",
-        "priority": 3,
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1321753374-scaled.jpg",
-        "baseScore": 3,
-        "relevanceScore": 3,
-        "matchedKeywords": [
-          "doj"
-        ],
-        "category": "regulation"
       }
     ],
     "devices": [
@@ -1493,6 +2091,24 @@
         ]
       },
       {
+        "title": "Apple Ordered to Pay $2 in Legal Dispute",
+        "link": "https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute/",
+        "description": "In 2025, Apple was ordered to pay $110 million in damages to Spanish company TOT Power Control after a jury found wireless chips in iPhones, iPads, and Apple Watches violated one of TOT's 3G patents. However, Reuters today reported that a U.S. judge reduced the damages Apple owes to just $2, saying the original verdict was based on \"speculation\" about the value of TOT's patented technology. Tag: Apple Lawsuits This article, \"Apple Ordered to Pay $2 in Legal Dispute\" first appeared on MacRumors.c",
+        "published": "2026-12-18T20:40:17.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2021/04/Apple-Logo-Cash-Yellow.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "apple",
+          "chip",
+          "lawsuit"
+        ],
+        "category": "devices"
+      },
+      {
         "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
         "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
         "description": "Woot says the Fire TV Stick 4K Plus should arrive in time for Christmas. | Image: The Verge If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday low by $2. The same code drops it to $24.49 (about $46 off) for new customers, putting it roughly on par wi",
@@ -1522,6 +2138,86 @@
         "matchedKeywords": [
           "google",
           "chip"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Samsung prepares fresh Galaxy Store warnings for apps from unverified developers",
+        "link": "https://www.androidauthority.com/samsung-galaxy-store-unverified-developer-messages-3748487/",
+        "description": "The new messages distinguish between blocked downloads and updates.",
+        "published": "2026-12-18T22:07:17.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/Galaxy-Store-home-page-on-Samsung-phone-scaled.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "WhatsApp is testing a welcome redesign of its chat bar on iOS",
+        "link": "https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios/",
+        "description": "Following WhatsApp’s gradual adoption of Liquid Glass across several elements of its interface, the app is now working on a revamped message composer. Here are the details. more…",
+        "published": "2026-12-18T21:34:12.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-01.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "whatsapp"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Possible Samsung Galaxy S27 FE evidence surfaces, but details are still a mystery",
+        "link": "https://www.androidauthority.com/galaxy-s27-fe-trade-records-3748470/",
+        "description": "Could this be the Galaxy S27 FE?",
+        "published": "2026-12-18T21:28:54.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/Samsung-Galaxy-S26-FE-face-down-outdoors-scaled.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "iOS 27.3’s redesigned Apple Health app requires newer iPhone model",
+        "link": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/",
+        "description": "iOS 27.3 launched this week with an all-new Apple Health experience, but it’s only available on AI-compatible iPhone models. Here’s why. more…",
+        "published": "2026-12-18T20:42:33.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/apple-health-app-ios-27-3-heart.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Apple TV has five hit shows named TV’s best of the year",
+        "link": "https://9to5mac.com/2026/12/18/apple-tv-has-five-hit-shows-named-tvs-best-of-the-year/",
+        "description": "This week the Television Critics Association named its 20 best TV shows of the year, and Apple TV topped all other streamers and studios with five series making the list. more…",
+        "published": "2026-12-18T19:58:53.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/10/apple-tv-tvos26-screensaver-01.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
         ],
         "category": "devices"
       },
@@ -1904,6 +2600,34 @@
         "category": "other"
       },
       {
+        "title": "Amazon Taps Rival Zipline for Drone Deliveries in 2027",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-18/amazon-taps-rival-zipline-for-drone-deliveries-starting-in-2027",
+        "description": "Amazon.com Inc. is turning to Zipline to handle some deliveries, the first time the company has tapped a rival drone builder to help ship packages by air.",
+        "published": "2026-12-18T18:59:01.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "amazon"
+        ],
+        "category": "other",
+        "alsoIn": [
+          {
+            "source": "CNBC",
+            "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+            "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html"
+          },
+          {
+            "source": "Techmeme",
+            "title": "Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its own Prime Air program",
+            "link": "https://www.techmeme.com/261218/p32#a261218p32"
+          }
+        ]
+      },
+      {
         "title": "Google Wins Chile Nod to Complete Humboldt Cable to Australia",
         "link": "https://www.bloomberg.com/news/articles/2026-12-18/google-wins-chile-nod-to-complete-humboldt-cable-to-australia",
         "description": "Alphabet Inc.’s Google secured final approvals in Chile to complete installation of its Humboldt cable project running from the Valparaiso region to Australia, the first direct connection between South America and the Asia-Pacific region.",
@@ -1934,6 +2658,23 @@
         "matchedKeywords": [
           "ibm",
           "quantum computing"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine",
+        "link": "https://www.techmeme.com/261218/p35#a261218p35",
+        "description": "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine — On Friday, Meta launched Muse Glimmer 1.5, a new dense 30B open-weight model that easily outperforms recent Chinese models in its class …",
+        "published": "2026-12-18T21:36:07.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261218/i35.jpg",
+        "via": "The New Stack",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "meta"
         ],
         "category": "other"
       },
@@ -1983,6 +2724,22 @@
         "relevanceScore": 5,
         "matchedKeywords": [
           "google"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Everybody’s Business: Is Elon Musk’s Next Frontier Mobile?",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/everybody-s-business-is-musk-s-next-frontier-mobile-video",
+        "description": "Does Elon Musk’s next big business venture involve taking on the telecom industry? On this episode of the Everybody’s Business podcast, Bloomberg’s Kelcee Griffis joins Max Chafkin to unpack Elon Musk’s vague plan to launch a wireless service and what might happen in the coming year for Musk to break into the mobile business. (Source: Bloomberg)",
+        "published": "2026-12-18T19:28:53.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "elon musk"
         ],
         "category": "other"
       },
@@ -2134,6 +2891,24 @@
     ],
     "chips_cloud": [
       {
+        "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
+        "description": "The natural gas pipeline needed to power a massive data center that Oracle Corp. is building for OpenAI in New Mexico has been delayed by another three months.",
+        "published": "2026-12-18T23:05:53.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 13,
+        "relevanceScore": 13,
+        "matchedKeywords": [
+          "openai",
+          "oracle",
+          "data center"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "Micron Outlook Derails Wall Street Rally",
         "link": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-open-interest-12-18-2026-video",
         "description": "Wall Street’s rally hits a Micron roadblock as Nvidia deepens divisions in Trump’s cabinet. Nike’s sales slump worsens, while Darden jumps on an Uber deal. Plus, private credit’s looming risks in 2027 and Salesforce’s big defense bet. Missionforce & Government Cloud CEO Kendall Collins and Rune Technologies CEO David Tuttle join us on the deal. Get a jump start on the US trading day with Dani Burger on \"Bloomberg Open Interest.\" (Source: Bloomberg)",
@@ -2210,6 +2985,26 @@
         "category": "chips_cloud"
       },
       {
+        "title": "Synopsys Marks 40 Years as AI Reshapes Chip Design",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/synopsys-marks-40-years-as-ai-reshapes-chip-design-video",
+        "description": "As Synopsys celebrates its 40th anniversary, CEO Sassine Ghazi reflects on the company's evolution from chip design software to powering increasingly complex intelligent systems. He discusses why AI is an opportunity rather than a threat to its business, how companies including Tesla and SpaceX use its technology, and why Nvidia’s recent leadership turmoil has not affected their strategic partnership. He joins Ed Ludlow on \"Bloomberg Tech.\" (Source: Bloomberg)",
+        "published": "2026-12-18T19:35:54.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "chip",
+          "nvidia",
+          "tesla",
+          "spacex",
+          "ceo"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "Nvidia Chip Scandal Reveals Deepening Rifts in Trump’s Cabinet",
         "link": "https://www.bloomberg.com/news/videos/2026-12-18/the-pulse-12-18-2026-video",
         "description": "US Commerce Secretary Howard Lutnick’s implication of fellow administration officials in congressional testimony over how advanced Nvidia chips ended up in China deepened the rift in President Donald Trump’s cabinet over one of its most consequential policy matters. US equities are poised to give back some of the gains from an extraordinary rally after a lackluster outlook from Micron cooled enthusiasm for artificial intelligence stocks. Today’s guests: Mark Haefele, UBS Global Wealth Management",
@@ -2225,6 +3020,58 @@
           "chip",
           "micron",
           "artificial intelligence"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "From better models to faster inference with Etched",
+        "link": "https://openai.com/index/faster-inference-with-etched",
+        "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "published": "2026-12-18T00:00:00.000Z",
+        "source": "OpenAI",
+        "sourceKey": "openai_news",
+        "priority": 1,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "openai",
+          "chip"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang's return",
+        "link": "https://www.techmeme.com/261218/p40#a261218p40",
+        "description": "Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang's return — Treasury Secretary Scott Bessent spoke to Nvidia Corp.'s board while the firm weighed reinstating Jensen Huang as its chief executive officer …",
+        "published": "2026-12-18T23:10:00.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261218/i40.jpg",
+        "via": "Bloomberg",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+        "link": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+        "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "published": "2026-12-18T19:31:31.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_top",
+        "priority": 1,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "micron",
+          "ipo"
         ],
         "category": "chips_cloud"
       },
@@ -2268,6 +3115,23 @@
             "link": "https://siliconangle.com/2026/12/17/lawmakers-press-howard-lutnick-over-failures-to-prevent-nvidia-chip-smuggling-calling-for-his-resignation/"
           }
         ]
+      },
+      {
+        "title": "Nvidia Eyes New Cloud Business Model as Scrutiny Mounts",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-tech-12-18-2026-video",
+        "description": "Bloomberg’s Ed Ludlow breaks down Nvidia's proposal for a new business model overseas: to own the servers — and take a cut of cloud revenue. Plus, Commerce Secretary Lutnick says Nvidia faces big fines if the US government finds it failed to properly vet customers; and Micron slips after its sales forecast fails to impress investors hoping for a bigger payoff from AI spending. (Source: Bloomberg)",
+        "published": "2026-12-18T19:11:25.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "nvidia",
+          "micron"
+        ],
+        "category": "chips_cloud"
       },
       {
         "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
@@ -2414,18 +3278,20 @@
         "category": "chips_cloud"
       },
       {
-        "title": "Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement (New York Times)",
-        "link": "https://www.techmeme.com/261218/p23#a261218p23",
-        "description": "New York Times: Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement — In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
-        "published": "2026-12-18T17:36:03.000Z",
-        "source": "Techmeme",
-        "sourceKey": "techmeme",
+        "title": "China’s AI Advances Put US Chip Controls to the Test",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/china-s-ai-advances-put-us-chip-controls-to-the-test-video",
+        "description": "Decoding Discontinuity founder and CEO Raphaelle D’Ornano discusses the effectiveness of US chip export controls following Commerce Secretary Howard Lutnick’s congressional testimony. She explains how Chinese AI developers are using architectural innovations to overcome compute constraints, why China still faces significant gaps in chip performance and production capacity, and how access to Nvidia’s technology remains a bargaining tool in US-China trade relations. She joins Ed Ludlow on \"Bloombe",
+        "published": "2026-12-18T19:14:23.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
         "priority": 1,
-        "image": "http://www.techmeme.com/261218/i23.jpg",
+        "image": null,
         "baseScore": 5,
         "relevanceScore": 5,
         "matchedKeywords": [
-          "nvidia"
+          "chip",
+          "nvidia",
+          "ceo"
         ],
         "category": "chips_cloud"
       },
@@ -2491,6 +3357,40 @@
         "relevanceScore": 5,
         "matchedKeywords": [
           "intel"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Nvidia: We Had No Choice But to Bring Back Our Philandering CEO",
+        "link": "https://gizmodo.com/nvidia-we-had-no-choice-but-to-bring-back-its-philandering-ceo-2000854425",
+        "description": "In a letter to Congress, Nvidia's board also disclosed that at least three separate Trump officials including Treasury Secretary Scott Bessent were involved in the decision.",
+        "published": "2026-12-18T22:23:33.000Z",
+        "source": "Gizmodo",
+        "sourceKey": "gizmodo",
+        "priority": 2,
+        "image": "https://gizmodo.com/app/uploads/2026/04/Nvidia-Jensen-Huang-Project-Digits-and-Laptop-1280x853.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "nvidia",
+          "ceo"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
+        "link": "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix",
+        "description": "A Valve developer working on AMD drivers has released an update allowing old, low-VRAM GPUs to make better use of their limited resources.",
+        "published": "2026-12-18T21:30:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/JAxh3M34PTunu2qFFY8jP7-1920-80.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "amd",
+          "gpu"
         ],
         "category": "chips_cloud"
       },
@@ -2681,6 +3581,22 @@
           "billion",
           "chip",
           "data center"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
+        "link": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
+        "description": "Micron has announced its financial results, seeing revenue jump by 366 percent, but it doesn't sound like it's good news for AI buyers.",
+        "published": "2026-12-18T21:00:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/DHmiBDE6X7D5zmazQqdPfG-1920-80.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "micron"
         ],
         "category": "chips_cloud"
       },
@@ -3108,6 +4024,39 @@
         "category": "ev_autonomous"
       },
       {
+        "title": "Podcast: Tesla’s strange week, Rivian expands R2, EV tax credit making comeback, and more",
+        "link": "https://electrek.co/2026/12/18/podcast-teslas-strange-week-rivian-expands-r2-ev-tax-credit-making-comeback-and-more/",
+        "description": "On the Electrek Podcast, we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss Tesla’s strange week, Rivian expanding R2, EV tax credit making a comeback, and more. more…",
+        "published": "2026-12-18T20:45:07.000Z",
+        "source": "Electrek",
+        "sourceKey": "electrek",
+        "priority": 2,
+        "image": "https://electrek.co/wp-content/uploads/sites/3/2017/12/business_card-1.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla",
+          "rivian"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Rivian says R2 is coming to Canada in mid-2027, still without a price",
+        "link": "https://electrek.co/2026/12/18/rivian-r2-canada-mid-2027-price-tariff/",
+        "description": "Rivian has put a rough date on the R2’s Canadian launch: mid-2027. Chief Software Officer Wassym Bensaid shared the timing on X today. What he didn’t share is a price. And with Canada charging a 25% tariff on US-built cars, that’s the number that matters most. more…",
+        "published": "2026-12-18T19:28:59.000Z",
+        "source": "Electrek",
+        "sourceKey": "electrek",
+        "priority": 2,
+        "image": "https://electrek.co/wp-content/uploads/sites/3/2026/10/rivian-r2-exterior.jpg?quality=82&#038;strip=all&#038;w=1500",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "rivian"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
         "title": "The Rivian R2 Is Getting A Native YouTube App",
         "link": "https://insideevs.com/news/819376/rivian-r2-youtube-climate-hold-future-software-update/",
         "description": "A function that keeps the climate system active while you’re out and about is also in the works for the mainstream electric SUV.",
@@ -3274,9 +4223,60 @@
           "coinbase"
         ],
         "category": "crypto"
+      },
+      {
+        "title": "Bitcoin Paper Losses Top $400 Billion After Painful Rout",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout-video",
+        "description": "Bitcoin investors are sitting on more than $400 billion in paper losses after AI security concerns and fresh industry woes pushed the cryptocurrency to a nearly three-year low earlier this month. Bitcoin’s market value has grown substantially since the last downturn, meaning the sheer dollar scale of unrealized losses doesn’t necessarily reflect a comparable increase in financial distress — even with aggregate value down around $1.6 trillion from its October 2025 peak. Bloomberg News crypto repo",
+        "published": "2026-12-18T21:42:09.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "billion",
+          "bitcoin"
+        ],
+        "category": "crypto"
       }
     ],
     "space": [
+      {
+        "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
+        "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+        "description": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
+        "published": "2026-12-18T20:51:42.000Z",
+        "source": "Space.com",
+        "sourceKey": "spacecom",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/rQqq3NpyFi8zFkh5qhxykn-1920-80.png",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "spacex",
+          "starship"
+        ],
+        "category": "space"
+      },
+      {
+        "title": "SpaceX will attempt a Starship double catch again this weekend",
+        "link": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/",
+        "description": "The company is hoping to finally snag Starship and its Super Heavy booster in one go.",
+        "published": "2026-12-18T20:16:46.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/spacex-will-attempt-a-starship-double-catch-again-this-weekend/l-intro-1797624849.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "spacex",
+          "starship"
+        ],
+        "category": "space"
+      },
       {
         "title": "SpaceX will 1000 Starlink-Satelliten verglühen lassen: Warum das nötig ist",
         "link": "https://www.heise.de/news/SpaceX-will-1000-Starlink-Satelliten-vergluehen-lassen-Warum-das-noetig-ist-11565946.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -3313,5 +4313,5 @@
       }
     ]
   },
-  "totalArticles": 174
+  "totalArticles": 232
 }

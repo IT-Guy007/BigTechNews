@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-18T18:57:44.158Z",
+  "checkedAt": "2026-12-18T23:44:04.699Z",
   "feeds": {
     "techcrunch": {
       "name": "TechCrunch",
       "group": "tech",
       "ok": true,
       "items": 20,
-      "ms": 208,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 189,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "theverge": {
@@ -15,8 +15,8 @@
       "group": "tech",
       "ok": true,
       "items": 10,
-      "ms": 114,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 106,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "engadget": {
@@ -24,8 +24,8 @@
       "group": "tech",
       "ok": true,
       "items": 20,
-      "ms": 193,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 172,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "arstechnica": {
@@ -33,8 +33,8 @@
       "group": "tech",
       "ok": true,
       "items": 20,
-      "ms": 215,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 137,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "wired": {
@@ -42,8 +42,8 @@
       "group": "tech",
       "ok": true,
       "items": 50,
-      "ms": 1884,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 188,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "gizmodo": {
@@ -51,8 +51,8 @@
       "group": "tech",
       "ok": true,
       "items": 20,
-      "ms": 812,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 582,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "404media": {
@@ -60,8 +60,8 @@
       "group": "tech",
       "ok": true,
       "items": 15,
-      "ms": 338,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 208,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "euronews_next": {
@@ -69,17 +69,17 @@
       "group": "tech",
       "ok": false,
       "error": "HTTP 406",
-      "ms": 368,
+      "ms": 209,
       "lastSuccess": "2026-12-17T19:03:01.836Z",
-      "consecutiveFailures": 4
+      "consecutiveFailures": 5
     },
     "cnbc_tech": {
       "name": "CNBC",
       "group": "business",
       "ok": true,
       "items": 30,
-      "ms": 542,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 421,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "cnbc_top": {
@@ -87,8 +87,8 @@
       "group": "business",
       "ok": true,
       "items": 30,
-      "ms": 271,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 201,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "bloomberg_tech": {
@@ -96,8 +96,8 @@
       "group": "business",
       "ok": true,
       "items": 20,
-      "ms": 723,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 590,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "bloomberg_markets": {
@@ -105,8 +105,8 @@
       "group": "business",
       "ok": true,
       "items": 20,
-      "ms": 755,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 568,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "wsj_tech": {
@@ -114,8 +114,8 @@
       "group": "business",
       "ok": true,
       "items": 40,
-      "ms": 276,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 246,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "theinformation": {
@@ -123,8 +123,8 @@
       "group": "business",
       "ok": true,
       "items": 20,
-      "ms": 255,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 230,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "siliconangle": {
@@ -132,8 +132,8 @@
       "group": "business",
       "ok": true,
       "items": 30,
-      "ms": 477,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 514,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "techmeme": {
@@ -141,17 +141,17 @@
       "group": "aggregator",
       "ok": true,
       "items": 15,
-      "ms": 324,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 309,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "hackernews": {
       "name": "Hacker News",
       "group": "aggregator",
       "ok": true,
-      "items": 18,
-      "ms": 516,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "items": 10,
+      "ms": 1290,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "techreview": {
@@ -159,8 +159,8 @@
       "group": "ai",
       "ok": true,
       "items": 10,
-      "ms": 336,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 65,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "thedecoder": {
@@ -168,8 +168,8 @@
       "group": "ai",
       "ok": true,
       "items": 10,
-      "ms": 825,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 842,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "9to5mac": {
@@ -177,8 +177,8 @@
       "group": "mobile",
       "ok": true,
       "items": 100,
-      "ms": 462,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 1307,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "macrumors": {
@@ -186,8 +186,8 @@
       "group": "mobile",
       "ok": true,
       "items": 20,
-      "ms": 389,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 180,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "appleinsider": {
@@ -195,8 +195,8 @@
       "group": "mobile",
       "ok": true,
       "items": 50,
-      "ms": 792,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 482,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "9to5google": {
@@ -204,8 +204,8 @@
       "group": "mobile",
       "ok": true,
       "items": 100,
-      "ms": 479,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 115,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "androidauthority": {
@@ -213,8 +213,8 @@
       "group": "mobile",
       "ok": true,
       "items": 80,
-      "ms": 646,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 262,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "gsmarena": {
@@ -222,8 +222,8 @@
       "group": "mobile",
       "ok": true,
       "items": 20,
-      "ms": 1372,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 1168,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "tomshardware": {
@@ -231,8 +231,8 @@
       "group": "chips",
       "ok": true,
       "items": 50,
-      "ms": 753,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 403,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "theregister": {
@@ -240,8 +240,8 @@
       "group": "chips",
       "ok": true,
       "items": 50,
-      "ms": 1185,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 909,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "dcd": {
@@ -249,8 +249,8 @@
       "group": "chips",
       "ok": true,
       "items": 20,
-      "ms": 488,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 191,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "eetimes": {
@@ -258,8 +258,8 @@
       "group": "chips",
       "ok": true,
       "items": 10,
-      "ms": 513,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 226,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "servethehome": {
@@ -267,8 +267,8 @@
       "group": "chips",
       "ok": true,
       "items": 6,
-      "ms": 566,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 257,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "electrek": {
@@ -276,8 +276,8 @@
       "group": "ev",
       "ok": true,
       "items": 150,
-      "ms": 455,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 148,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "insideevs": {
@@ -285,8 +285,8 @@
       "group": "ev",
       "ok": true,
       "items": 20,
-      "ms": 211,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 96,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "teslarati": {
@@ -294,17 +294,17 @@
       "group": "ev",
       "ok": true,
       "items": 10,
-      "ms": 326,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 424,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "spacenews": {
       "name": "SpaceNews",
       "group": "space",
       "ok": true,
-      "items": 12,
-      "ms": 178,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "items": 11,
+      "ms": 121,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "spacecom": {
@@ -312,8 +312,8 @@
       "group": "space",
       "ok": true,
       "items": 50,
-      "ms": 231,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 170,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "nikkei_asia": {
@@ -321,8 +321,8 @@
       "group": "asia",
       "ok": true,
       "items": 50,
-      "ms": 98,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 93,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "scmp_tech": {
@@ -330,8 +330,8 @@
       "group": "asia",
       "ok": true,
       "items": 50,
-      "ms": 616,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 721,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "trendforce": {
@@ -339,8 +339,8 @@
       "group": "asia",
       "ok": true,
       "items": 20,
-      "ms": 1036,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 1189,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "heise": {
@@ -348,8 +348,8 @@
       "group": "europe",
       "ok": true,
       "items": 150,
-      "ms": 795,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 1235,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "tweakers": {
@@ -357,8 +357,8 @@
       "group": "europe",
       "ok": true,
       "items": 40,
-      "ms": 310,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 186,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "coindesk": {
@@ -366,35 +366,35 @@
       "group": "crypto",
       "ok": false,
       "error": "HTTP 429",
-      "ms": 6262,
+      "ms": 6205,
       "lastSuccess": "2026-12-07T03:32:29.345Z",
-      "consecutiveFailures": 23
+      "consecutiveFailures": 24
     },
     "theblock": {
       "name": "The Block",
       "group": "crypto",
       "ok": true,
       "items": 20,
-      "ms": 162,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 152,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "decrypt": {
       "name": "Decrypt",
       "group": "crypto",
       "ok": true,
-      "items": 36,
-      "ms": 99,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "items": 37,
+      "ms": 144,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "openai_news": {
       "name": "OpenAI",
       "group": "official",
       "ok": true,
-      "items": 1477,
-      "ms": 147,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "items": 1479,
+      "ms": 158,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "google_blog": {
@@ -402,8 +402,8 @@
       "group": "official",
       "ok": true,
       "items": 20,
-      "ms": 203,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 252,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "nvidia_news": {
@@ -411,8 +411,8 @@
       "group": "official",
       "ok": true,
       "items": 20,
-      "ms": 252,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 296,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "apple_news": {
@@ -420,8 +420,8 @@
       "group": "official",
       "ok": true,
       "items": 20,
-      "ms": 233,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 271,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "microsoft_blog": {
@@ -429,8 +429,8 @@
       "group": "official",
       "ok": true,
       "items": 10,
-      "ms": 81,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 218,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     },
     "meta_news": {
@@ -438,8 +438,8 @@
       "group": "official",
       "ok": true,
       "items": 10,
-      "ms": 175,
-      "lastSuccess": "2026-12-18T18:57:44.158Z",
+      "ms": 248,
+      "lastSuccess": "2026-12-18T23:44:04.699Z",
       "consecutiveFailures": 0
     }
   }
