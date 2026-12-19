@@ -4,7 +4,7 @@
   "title": "Saturday, Dec 19",
   "dateRange": "December 19, 2026",
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T12:15:42.139Z",
+  "generatedAt": "2026-12-19T17:11:22.178Z",
   "highlights": [
     {
       "title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
@@ -44,6 +44,24 @@
         "xai",
         "chatgpt",
         "lawsuit"
+      ],
+      "category": "ai"
+    },
+    {
+      "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+      "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+      "description": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehavior in models like GPT-5.6 Sol. Four US state attorneys general are now pushing for independent safety reviews. The article Former researchers accuse OpenAI and Anthropic of bending safety standards t",
+      "published": "2026-12-19T12:31:48.000Z",
+      "source": "The Decoder",
+      "sourceKey": "thedecoder",
+      "priority": 2,
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_safety_allegations.jpg",
+      "baseScore": 17,
+      "relevanceScore": 17,
+      "matchedKeywords": [
+        "openai",
+        "anthropic",
+        "claude"
       ],
       "category": "ai"
     },
@@ -90,6 +108,45 @@
         "facebook",
         "instagram",
         "ai agent"
+      ],
+      "category": "ai"
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face",
+      "published": "2026-12-19T15:00:00.000Z",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "priority": 1,
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "baseScore": 13,
+      "relevanceScore": 13,
+      "matchedKeywords": [
+        "nvidia",
+        "anthropic",
+        "jensen huang",
+        "data center",
+        "ceo"
+      ],
+      "category": "ai"
+    },
+    {
+      "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is",
+      "link": "https://www.techmeme.com/261219/p12#a261219p12",
+      "description": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is — Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research.",
+      "published": "2026-12-19T16:20:01.000Z",
+      "source": "Techmeme",
+      "sourceKey": "techmeme",
+      "priority": 1,
+      "image": "http://www.techmeme.com/261219/i12.jpg",
+      "via": "Interconnects AI",
+      "baseScore": 12,
+      "relevanceScore": 12,
+      "matchedKeywords": [
+        "anthropic",
+        "claude",
+        "llm"
       ],
       "category": "ai"
     },
@@ -147,58 +204,6 @@
         "nvidia"
       ],
       "category": "chips_cloud"
-    },
-    {
-      "title": "OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)",
-      "link": "https://www.techmeme.com/261218/p47#a261218p47",
-      "description": "OpenAI: OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time — the key decisions shaping AI to AI itself. Making evidence-based decisions, especially regarding safety and alignment, is important for reducing loss of control risks.",
-      "published": "2026-12-19T03:05:01.000Z",
-      "source": "Techmeme",
-      "sourceKey": "techmeme",
-      "priority": 1,
-      "image": "http://www.techmeme.com/261218/i47.jpg",
-      "baseScore": 9,
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "openai",
-        "alignment"
-      ],
-      "category": "ai"
-    },
-    {
-      "title": "OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling (OpenAI)",
-      "link": "https://www.techmeme.com/261218/p44#a261218p44",
-      "description": "OpenAI: OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling — Developing and optimizing kernels for new silicon has traditionally required a deep understanding of the target hardware and painstaking kernel engineering.",
-      "published": "2026-12-19T01:35:01.000Z",
-      "source": "Techmeme",
-      "sourceKey": "techmeme",
-      "priority": 1,
-      "image": "http://www.techmeme.com/261218/i44.jpg",
-      "baseScore": 9,
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "openai",
-        "chip"
-      ],
-      "category": "chips_cloud"
-    },
-    {
-      "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
-      "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
-      "description": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time without exploiting any glitches, according to Andon Labs. The benchmark also exposed power struggles between AI agents and questionable business practices. The article GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation app",
-      "published": "2026-12-19T08:50:32.000Z",
-      "source": "The Decoder",
-      "sourceKey": "thedecoder",
-      "priority": 2,
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/vending-bench-reward-hacking.jpg",
-      "baseScore": 9,
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "openai",
-        "claude",
-        "ai agent"
-      ],
-      "category": "ai"
     }
   ],
   "byCategory": {
@@ -245,6 +250,24 @@
         "category": "ai"
       },
       {
+        "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+        "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+        "description": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehavior in models like GPT-5.6 Sol. Four US state attorneys general are now pushing for independent safety reviews. The article Former researchers accuse OpenAI and Anthropic of bending safety standards t",
+        "published": "2026-12-19T12:31:48.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_safety_allegations.jpg",
+        "baseScore": 17,
+        "relevanceScore": 17,
+        "matchedKeywords": [
+          "openai",
+          "anthropic",
+          "claude"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Meta to Use Muse AI Chats for Facebook and Instagram Ads",
         "link": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/",
         "description": "Meta is adding a new \"Interests\" connector to its Muse AI agent that will let Muse share a summary of user interests and shopping preferences with Facebook and Instagram for ad targeting, reports Axios. Existing Muse users will be able to opt in to Interests when it rolls out, but for new Muse users who have other profiles in their Meta account, the setting will be on by default. Axios shared some details about the new setting after speaking to Meta AI products head Vishal Shah. For users who tu",
@@ -287,6 +310,45 @@
           "facebook",
           "instagram",
           "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "The year AI got better, and the backlash got worse",
+        "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+        "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face",
+        "published": "2026-12-19T15:00:00.000Z",
+        "source": "The Verge",
+        "sourceKey": "theverge",
+        "priority": 1,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "baseScore": 13,
+        "relevanceScore": 13,
+        "matchedKeywords": [
+          "nvidia",
+          "anthropic",
+          "jensen huang",
+          "data center",
+          "ceo"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is",
+        "link": "https://www.techmeme.com/261219/p12#a261219p12",
+        "description": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is — Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research.",
+        "published": "2026-12-19T16:20:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261219/i12.jpg",
+        "via": "Interconnects AI",
+        "baseScore": 12,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "anthropic",
+          "claude",
+          "llm"
         ],
         "category": "ai"
       },
@@ -345,6 +407,24 @@
         "category": "ai"
       },
       {
+        "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+        "link": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+        "description": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day. Clear rules helped, but fees and penalties made little difference, possibly because agents have no financial stake of their own. The article Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+        "published": "2026-12-19T12:48:12.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/multi-agent_governance-scaled.jpg",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "anthropic",
+          "claude",
+          "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
         "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
         "description": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time without exploiting any glitches, according to Andon Labs. The benchmark also exposed power struggles between AI agents and questionable business practices. The article GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation app",
@@ -398,6 +478,23 @@
         "category": "ai"
       },
       {
+        "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+        "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+        "description": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for production use. The article Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level appeared first on The Decoder.",
+        "published": "2026-12-19T14:17:14.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "anthropic",
+          "ai model"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Google introduces Gemini Helium, a faster and cheaper model for heavy workloads",
         "link": "https://www.gsmarena.com/google_introduces_gemini_helium_a_faster_and_cheaper_model_for_heavy_workloads-news-75990.php",
         "description": "Google has introduced Gemini Helium, a new AI model built for speed, efficiency, and high-volume tasks. It improves on Gemini Hydrogen with lower latency and cost while matching or beating it across coding, reasoning, and agent benchmarks. At its default thinking setting, Helium matches Hydrogen's top intelligence score while using over 40% fewer output tokens. In Google's internal live coding tests, it lowers estimated costs by 20% to 30% at medium thinking and completes coding turns up to two",
@@ -412,6 +509,55 @@
           "google",
           "gemini",
           "ai model"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google released Gemini Decision 2 — here's what's new and better than before",
+        "link": "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/",
+        "description": "The new decision model is both faster and more accurate than Gemini Decision 1.",
+        "published": "2026-12-19T16:30:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/google-released-gemini-decision-2-heres-whats-new-and-better-than-before/l-intro-1797695726.jpg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "google",
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Mitnc – MIT for everyone except Anthropic license",
+        "link": "https://github.com/the-shop/mitnc",
+        "description": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 247 # Comments: 72",
+        "published": "2026-12-19T16:14:51.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+        "link": "https://twitter.com/mark_k/status/2134189805395120497",
+        "description": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 643 # Comments: 233",
+        "published": "2026-12-19T14:06:24.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "anthropic"
         ],
         "category": "ai"
       },
@@ -611,6 +757,25 @@
         "category": "chips_cloud"
       },
       {
+        "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months",
+        "link": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
+        "description": "Tesla's semiconductor R&D facility will be larger than the Albany NanoTech R&D complex and is set to cost $8 billion, according to a report.",
+        "published": "2026-12-19T15:20:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/XSmGCAUBerwsBhZgUEkxS-1920-80.jpg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "tesla",
+          "chip",
+          "billion",
+          "semiconductor"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "Chipmaker Renesas to acquire industrial software provider Aras for $2.25B",
         "link": "https://siliconangle.com/2026/12/18/chipmaker-renesas-to-acquire-industrial-software-provider-aras-for-2-25b/",
         "description": "Renesas Electronics Corp. has agreed to acquire Aras Corp., a major provider of industrial software, for $2.25 billion in cash. The companies announced the transaction on Thursday. They expect to close the deal in the first half of 2027. Tokyo-based Renesas is one of the world’s largest automotive chip suppliers. Its car processors include reliability […] The post Chipmaker Renesas to acquire industrial software provider Aras for $2.25B appeared first on SiliconANGLE.",
@@ -642,6 +807,40 @@
         "relevanceScore": 5,
         "matchedKeywords": [
           "micron"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
+        "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+        "description": "Nvidia passes responsibility for unauthorized access to its hardware to cloud service providers.",
+        "published": "2026-12-19T15:50:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/rMEtrL4LyKa5zyZtuiwKpP-1920-80.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "nvidia",
+          "gpu"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership",
+        "link": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+        "description": "The largest self-storage operator in the U.S. partnered with Microsoft to convert 347 of its sites into tiny data centers.",
+        "published": "2026-12-19T12:20:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/NCKtQyLs79qmMgEAzANqp3-1920-80.png",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "microsoft",
+          "data center"
         ],
         "category": "chips_cloud"
       },
@@ -697,6 +896,39 @@
         "category": "chips_cloud"
       },
       {
+        "title": "Trump’s Asia Policy Raises Risks for US Allies",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video",
+        "description": "Bloomberg’s Jeff Mason and Adam Farrar join Bloomberg This Weekend to discuss President Donald Trump’s suggestion that he could withdraw US troops from South Korea and how his remarks on Taiwan’s semiconductor industry raise questions about US foreign policy and American AI ambitions. Speaking with hosts David Gura and Christina Ruffini, they also examine tensions between Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick amid the ongoing controversy surrounding Nvidia. (Sour",
+        "published": "2026-12-19T13:12:02.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "nvidia",
+          "semiconductor"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look",
+        "link": "https://www.servethehome.com/dynatron-a49-4u-heatpipe-cooler-for-amd-am5-quick-look/",
+        "description": "The Dynatron A49 is a 4U cooler for AMD’s AM5 platform. This is one of those interesting ones because it means you can use it both for an AMD Ryzen system and an AMD EPYC 4004/4005 series platform. We bought one recently, and thought we would at least show it off since Ryzen/ EPYC 4000 […] The post Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look appeared first on ServeTheHome.",
+        "published": "2026-12-19T13:07:48.000Z",
+        "source": "ServeTheHome",
+        "sourceKey": "servethehome",
+        "priority": 3,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "amd"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion",
         "link": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
         "description": "Taiwan’s Ministry of Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations.",
@@ -712,28 +944,297 @@
           "regulation"
         ],
         "category": "chips_cloud"
+      },
+      {
+        "title": "Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU",
+        "link": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c",
+        "description": "TrashBench carved out the internals of an old AC outdoor unit and put an Intel Core i9-14900K and RTX 3080 inside.",
+        "published": "2026-12-19T14:50:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/pvzufZSS2FjVzMwqvVR3x8-1920-80.png",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "gpu",
+          "intel"
+        ],
+        "category": "chips_cloud"
       }
     ],
-    "business": [
+    "space": [
       {
-        "title": "A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue",
-        "link": "https://www.techmeme.com/261219/p8#a261219p8",
-        "description": "A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue — A few hours after he officially became a billionaire, Brian Venturo, visibly perspiring, rose to address a packed crowd in the penthouse lounge atop Manhattan's Standard Hotel.",
-        "published": "2026-12-19T07:35:02.000Z",
-        "source": "Techmeme",
-        "sourceKey": "techmeme",
-        "priority": 1,
-        "image": "http://www.techmeme.com/261219/i8.jpg",
-        "via": "New York Times",
+        "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+        "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
+        "description": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
+        "published": "2026-12-19T15:07:51.000Z",
+        "source": "Space.com",
+        "sourceKey": "spacecom",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1920-80.jpg",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "amazon",
+          "spacex",
+          "satellite"
+        ],
+        "category": "space"
+      },
+      {
+        "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
+        "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
+        "description": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
+        "published": "2026-12-19T15:41:30.000Z",
+        "source": "Space.com",
+        "sourceKey": "spacecom",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/svZxPycMciqLYYCsW68eae-1920-80.jpg",
         "baseScore": 5,
         "relevanceScore": 5,
         "matchedKeywords": [
-          "coreweave"
+          "spacex",
+          "starship"
         ],
-        "category": "business"
+        "category": "space"
+      },
+      {
+        "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+        "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+        "description": "SpaceX plans to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), and you can watch the action live.",
+        "published": "2026-12-19T13:00:00.000Z",
+        "source": "Space.com",
+        "sourceKey": "spacecom",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/YttcVYXYfcRTqnR6tXAC2B-1920-80.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "spacex",
+          "starship"
+        ],
+        "category": "space"
+      }
+    ],
+    "ev_autonomous": [
+      {
+        "title": "Why Rivian's R2-Based Robotaxi Keeps The Steering Wheel",
+        "link": "https://insideevs.com/news/819453/why-rivian-r2-d2-robotaxi-keeps-steering-wheel/",
+        "description": "I talked with Rivian's head of autonomy about the D2 and what makes it different from the R2 with lidar.",
+        "published": "2026-12-19T14:00:00.000Z",
+        "source": "InsideEVs",
+        "sourceKey": "insideevs",
+        "priority": 2,
+        "image": "https://cdn.motor1.com/images/mgl/3WBeVR/s3/rivian-d2.jpg",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "rivian",
+          "robotaxi"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Tesla Falters in California DMV Fight Over Autopilot Marketing",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-19/tesla-falters-in-california-dmv-fight-over-autopilot-marketing",
+        "description": "Tesla Inc. suffered a setback in its bid to to overturn a finding by the California Department of Motor Vehicles that the company violated state law by misleading consumers about the automated-driving capabilities of its vehicles.",
+        "published": "2026-12-19T01:13:03.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Tesla may restrict Supercharger access for drivers who skip the virtual queue",
+        "link": "https://www.engadget.com/2351392/tesla-restricts-supercharger-access-drivers-who-skip-virual-queue/",
+        "description": "Tesla is warning drivers that their access to busy Supercharger sites could be cut off if they repeatedly jump queues.",
+        "published": "2026-12-19T15:15:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/tesla-may-restrict-supercharger-access-for-drivers-who-skip-the-virtual-queue/l-intro-1797692766.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Text messaging in your Tesla with Grok just got so much better",
+        "link": "https://www.teslarati.com/text-messaging-tesla-grok-just-got-so-much-better/",
+        "description": "Text messaging in your Tesla with Grok just got a huge upgrade thanks to the team, who made some improvements based on our recommendations last night. Tesla rolled out a new texting with Grok feature with the Holiday Update, which improved the messaging feature within Teslas. However, a common complaint with Grok is that its […] The post Text messaging in your Tesla with Grok just got so much better appeared first on TESLARATI.",
+        "published": "2026-12-19T17:06:15.000Z",
+        "source": "Teslarati",
+        "sourceKey": "teslarati",
+        "priority": 3,
+        "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Corporate America Scrambles as Cyberattacks Disrupt Businesses Worldwide",
+        "link": "https://www.wsj.com/business/corporate-america-scrambles-as-cyberattacks-disrupt-businesses-worldwide-7311e099?mod=rss_Technology",
+        "description": "Plus, the U.S. will send Marines to Guantanamo Bay for a military exercise, and meet Tesla’s first Cybercab buyers.",
+        "published": "2026-12-19T11:49:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-56996991",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      }
+    ],
+    "devices": [
+      {
+        "title": "AirPods Max 2 return to record-low $399 during Amazon's last-minute sale",
+        "link": "https://appleinsider.com/articles/26/12/19/airpods-max-2-return-to-record-low-399-during-amazons-last-minute-sale?utm_source=rss",
+        "description": "AirPods Max 2 are back down to the lowest price on record at $399 in Amazon's bid for your last-minute holiday business. Plus grab AirPods earbud deals from just $89. Save $150 on AirPods Max 2 for last-minute holiday gift-giving - Image credit: Apple AirPods Max 2 are currently $150 off at Amazon, which matches the lowest price on record (and marks a return of Cyber Monday pricing). Buy AirPods Max 2 for $399 Continue Reading on AppleInsider | Discuss on our Forums",
+        "published": "2026-12-19T16:19:56.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70327-148243-airpods-max-2-399-early-prime-day-2026-deal-xl.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "amazon",
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Christmas Apple deals: AirPods, MacBook Air, PROLED MacBook Pro, Apple Watch, more",
+        "link": "https://9to5mac.com/2026/12/19/christmas-apple-deals-airpods-macbook/",
+        "description": "While shipping times are starting to slip beyond the big day now, that’s not the case for everything and there are, either way, still some seriously notable Apple deals at the ready this weekend with Amazon’s Super Saturday Sale in full swing. It’s almost hard to believe you can still score AirPods Pro 3 at $100 off and the new AirPods 5 at the $89 all-time low, but we are getting an even deeper deal on AirPods Max 2 this weekend at $150 off. On the Mac side of things, the Apple Watch at the $17",
+        "published": "2026-12-19T12:59:57.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Christmas-Apple-deals.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "apple",
+          "amazon"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Apple @ Work: Exhibitly turns iPhone text messages into court-ready PDFs on your Mac",
+        "link": "https://9to5mac.com/2026/12/19/exhibitly-turns-iphone-text-messages-into-court-ready-pdfs-on-your-mac/",
+        "description": "Apple @ Work is exclusively brought to you by Mosyle, the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at work. Over 45,000 organizations trust Mosyle to make millions of Apple devices work ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work w",
+        "published": "2026-12-19T14:25:00.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More",
+        "link": "https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released/",
+        "description": "Barring any last-minute surprises, Apple's final releases of 2026 arrived this week in the form of iOS 27.3 and related updates. The updates delivered a number of new features, although a couple of Apple Watch features from the betas didn't make it into the public release. This week also saw the first betas from the OS 27.4 cycle, while we also discussed rumors about next year's Apple Watch models and speculation about future AirPods Max, so read on below for all of the details! Top Stories iOS",
+        "published": "2026-12-19T14:00:12.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2026/12/top-stories-2026-12-19a.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Google maakt Linux-apps op Googlebook installeerbaar met één muisklik",
+        "link": "https://tweakers.net/nieuws/255828/google-maakt-linux-apps-op-googlebook-installeerbaar-met-een-muisklik.html",
+        "description": "Google heeft een preview van een nieuwe Apps Lab-functie uitgebracht voor Googlebook OS. Gebruikers kunnen daarmee gemakkelijker Linux-apps draaien op hun Googlebook. Voorheen moest dat via een omslachtig installatieproces in de terminal.",
+        "published": "2026-12-19T10:42:28.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
+        "priority": 2,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Software-update - Immich 4.0.0",
+        "link": "https://tweakers.net/downloads/79470/immich-400.html",
+        "description": "Versie 4.0.0 van Immich is uitgekomen. Immich is een open source oplossing voor het opslaan en beheren van foto's en video's. Het draait in Docker, waardoor je alles in eigen hand hebt en niet afhankelijk bent van een derde partij. Het wordt door velen als een serieuze concurrent van Google Photos en Apple Photos beschouwd. De media kan via een webbrowser worden benaderd en er zijn ook apps voor Android en iOS. Een demo van Immich is hier te vinden. In versie 4.0 is een nieuwe back-upmogelijkhei",
+        "published": "2026-12-19T07:00:00.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
+        "priority": 2,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google",
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Redmi Turbo 6 Max may not be called that after all",
+        "link": "https://www.gsmarena.com/redmi_turbo_6_max_may_not_be_called_that_after_all-news-75989.php",
+        "description": "The upcoming successor to the Redmi Turbo 5 Max, which launched in January, has had a bunch of details leaked so far, but now there's a possible twist. According to a new post from Digital Chat Station on Weibo, the phone may actually end up being called Redmi Turbo 6 Pro Max. That wouldn't be surprising at all given how obsessed Xiaomi and its sub-brands have become with using Apple’s naming scheme for their devices. The Redmi Turbo 5 Max became the Poco X8 Pro Max internationally, by the way,",
+        "published": "2026-12-19T16:09:02.000Z",
+        "source": "GSMArena",
+        "sourceKey": "gsmarena",
+        "priority": 3,
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/redmi-turbo-6-max-name/-184x111/gsmarena_000.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple",
+          "xiaomi"
+        ],
+        "category": "devices"
       }
     ],
     "other": [
+      {
+        "title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
+        "link": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
+        "description": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
+        "published": "2026-12-19T13:00:01.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_top",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "tiktok"
+        ],
+        "category": "other"
+      },
       {
         "title": "Will These Glasses Help Amazon Deliver Your Packages Faster?",
         "link": "https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?mod=rss_Technology",
@@ -768,6 +1269,22 @@
         "category": "other"
       },
       {
+        "title": "Apple Store in Philadelphia Area Temporarily Closing Next Month",
+        "link": "https://www.macrumors.com/2026/12/19/apple-store-king-of-prussia-renovations/",
+        "description": "Apple has announced that its retail store at the King of Prussia shopping mall in the Philadelphia, Pennsylvania area will temporarily close for renovations on Saturday, January 9 at 9 p.m. local time. Opened in 2002, Apple King of Prussia still has a classic design. Apple has yet to announce a reopening date. Tag: Apple Store This article, \"Apple Store in Philadelphia Area Temporarily Closing Next Month\" first appeared on MacRumors.com Discuss this article in our forums",
+        "published": "2026-12-19T15:34:46.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2026/12/Apple-King-of-Prussia-scaled.jpeg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other"
+      },
+      {
         "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
         "link": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
         "description": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
@@ -782,77 +1299,62 @@
           "adobe"
         ],
         "category": "other"
-      }
-    ],
-    "ev_autonomous": [
-      {
-        "title": "Tesla Falters in California DMV Fight Over Autopilot Marketing",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-19/tesla-falters-in-california-dmv-fight-over-autopilot-marketing",
-        "description": "Tesla Inc. suffered a setback in its bid to to overturn a finding by the California Department of Motor Vehicles that the company violated state law by misleading consumers about the automated-driving capabilities of its vehicles.",
-        "published": "2026-12-19T01:13:03.000Z",
-        "source": "Bloomberg",
-        "sourceKey": "bloomberg_tech",
-        "priority": 1,
-        "image": null,
-        "baseScore": 5,
-        "relevanceScore": 5,
-        "matchedKeywords": [
-          "tesla"
-        ],
-        "category": "ev_autonomous"
       },
       {
-        "title": "Corporate America Scrambles as Cyberattacks Disrupt Businesses Worldwide",
-        "link": "https://www.wsj.com/business/corporate-america-scrambles-as-cyberattacks-disrupt-businesses-worldwide-7311e099?mod=rss_Technology",
-        "description": "Plus, the U.S. will send Marines to Guantanamo Bay for a military exercise, and meet Tesla’s first Cybercab buyers.",
-        "published": "2026-12-19T11:49:00.000Z",
-        "source": "WSJ",
-        "sourceKey": "wsj_tech",
+        "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+        "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+        "description": "Finding your name in a TV’s firmware is a surprising occurrence. | Image: Rtings A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they \"were curious why a TV's software would specifically mention an",
+        "published": "2026-12-19T14:00:00.000Z",
+        "source": "The Verge",
+        "sourceKey": "theverge",
         "priority": 1,
-        "image": "https://images.wsj.net/im-56996991",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "baseScore": 3,
         "relevanceScore": 3,
         "matchedKeywords": [
-          "tesla"
+          "samsung"
         ],
-        "category": "ev_autonomous"
+        "category": "other"
       }
     ],
-    "devices": [
+    "business": [
       {
-        "title": "Google maakt Linux-apps op Googlebook installeerbaar met één muisklik",
-        "link": "https://tweakers.net/nieuws/255828/google-maakt-linux-apps-op-googlebook-installeerbaar-met-een-muisklik.html",
-        "description": "Google heeft een preview van een nieuwe Apps Lab-functie uitgebracht voor Googlebook OS. Gebruikers kunnen daarmee gemakkelijker Linux-apps draaien op hun Googlebook. Voorheen moest dat via een omslachtig installatieproces in de terminal.",
-        "published": "2026-12-19T10:42:28.000Z",
-        "source": "Tweakers",
-        "sourceKey": "tweakers",
-        "priority": 2,
-        "image": null,
-        "baseScore": 4,
-        "relevanceScore": 4,
+        "title": "A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue",
+        "link": "https://www.techmeme.com/261219/p8#a261219p8",
+        "description": "A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue — A few hours after he officially became a billionaire, Brian Venturo, visibly perspiring, rose to address a packed crowd in the penthouse lounge atop Manhattan's Standard Hotel.",
+        "published": "2026-12-19T07:35:02.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261219/i8.jpg",
+        "via": "New York Times",
+        "baseScore": 5,
+        "relevanceScore": 5,
         "matchedKeywords": [
-          "google"
+          "coreweave"
         ],
-        "category": "devices"
-      },
+        "category": "business"
+      }
+    ],
+    "regulation": [
       {
-        "title": "Software-update - Immich 4.0.0",
-        "link": "https://tweakers.net/downloads/79470/immich-400.html",
-        "description": "Versie 4.0.0 van Immich is uitgekomen. Immich is een open source oplossing voor het opslaan en beheren van foto's en video's. Het draait in Docker, waardoor je alles in eigen hand hebt en niet afhankelijk bent van een derde partij. Het wordt door velen als een serieuze concurrent van Google Photos en Apple Photos beschouwd. De media kan via een webbrowser worden benaderd en er zijn ook apps voor Android en iOS. Een demo van Immich is hier te vinden. In versie 4.0 is een nieuwe back-upmogelijkhei",
-        "published": "2026-12-19T07:00:00.000Z",
-        "source": "Tweakers",
-        "sourceKey": "tweakers",
-        "priority": 2,
-        "image": null,
-        "baseScore": 4,
-        "relevanceScore": 4,
+        "title": "We’re Finally Seeing a Desire for National AI Regulation",
+        "link": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?mod=rss_Technology",
+        "description": "The week gave us a preview of what’s to come under a Democratic-controlled Congress.",
+        "published": "2026-12-19T15:00:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-79976335",
+        "baseScore": 3,
+        "relevanceScore": 3,
         "matchedKeywords": [
-          "google",
-          "apple"
+          "ai regulation",
+          "regulation"
         ],
-        "category": "devices"
+        "category": "regulation"
       }
     ]
   },
-  "totalArticles": 36
+  "totalArticles": 65
 }
