@@ -4,7 +4,7 @@
   "title": "Sunday, Dec 20",
   "dateRange": "December 20, 2026",
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T20:07:22.498Z",
+  "generatedAt": "2026-12-20T23:36:50.430Z",
   "highlights": [
     {
       "title": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)",
@@ -62,6 +62,26 @@
         "ai model",
         "chip",
         "billion"
+      ],
+      "category": "ai"
+    },
+    {
+      "title": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more",
+      "link": "https://www.techmeme.com/261220/p18#a261220p18",
+      "description": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more — On 18 December 2026, Anthropic announced that its next Claude Opus model will block work on how large language models (LLMs) …",
+      "published": "2026-12-20T21:05:01.000Z",
+      "source": "Techmeme",
+      "sourceKey": "techmeme",
+      "priority": 1,
+      "image": "http://www.techmeme.com/261220/i18.jpg",
+      "via": "Tejas's Blog",
+      "baseScore": 13,
+      "relevanceScore": 13,
+      "matchedKeywords": [
+        "anthropic",
+        "llm",
+        "claude",
+        "large language model"
       ],
       "category": "ai"
     },
@@ -177,25 +197,6 @@
         "ceo"
       ],
       "category": "ai"
-    },
-    {
-      "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
-      "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-      "description": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the Linux kernel, the Rust compiler, and the Caliptra chip security module. The article Simple AI agents outperform complex analysis tools at detecting software logic bugs appeared first on The Decoder.",
-      "published": "2026-12-20T10:00:20.000Z",
-      "source": "The Decoder",
-      "sourceKey": "thedecoder",
-      "priority": 2,
-      "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_cybersecurity.png",
-      "baseScore": 10,
-      "relevanceScore": 10,
-      "matchedKeywords": [
-        "ai agent",
-        "anthropic",
-        "claude",
-        "chip"
-      ],
-      "category": "ai"
     }
   ],
   "byCategory": {
@@ -243,6 +244,24 @@
             "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal"
           }
         ]
+      },
+      {
+        "title": "Senate passes AI chip export control package after hearings on Nvidia chip smuggling",
+        "link": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/",
+        "description": "The U.S. Senate passed a package of artificial intelligence chip export control bills by unanimous consent early today, sending the legislation to the House after weeks of hearings on the smuggling of Nvidia Corp. chips to China. Introduced by Senator Tom Cotton as S. 6088, the Export Controls Modernization Act combines three measures that had […] The post Senate passes AI chip export control package after hearings on Nvidia chip smuggling appeared first on SiliconANGLE.",
+        "published": "2026-12-20T22:31:08.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/congress.png",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "nvidia",
+          "chip",
+          "artificial intelligence"
+        ],
+        "category": "chips_cloud"
       },
       {
         "title": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia",
@@ -366,6 +385,26 @@
           "ai model",
           "chip",
           "billion"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more",
+        "link": "https://www.techmeme.com/261220/p18#a261220p18",
+        "description": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more — On 18 December 2026, Anthropic announced that its next Claude Opus model will block work on how large language models (LLMs) …",
+        "published": "2026-12-20T21:05:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261220/i18.jpg",
+        "via": "Tejas's Blog",
+        "baseScore": 13,
+        "relevanceScore": 13,
+        "matchedKeywords": [
+          "anthropic",
+          "llm",
+          "claude",
+          "large language model"
         ],
         "category": "ai"
       },
@@ -498,6 +537,23 @@
           "anthropic",
           "claude",
           "chip"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+        "description": "OpenAI said it shut down an experimental artificial intelligence model after agents began pursuing their own goals.",
+        "published": "2026-12-20T23:12:56.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "openai",
+          "artificial intelligence"
         ],
         "category": "ai"
       },
@@ -730,6 +786,23 @@
         "category": "ai"
       },
       {
+        "title": "Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding",
+        "link": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/",
+        "description": "OpenAI Group PBC is reportedly having a much tougher time with lenders as it seeks further capital to fuel its ambitious artificial intelligence infrastructure bailout, with credit providers asking for stronger protections to front up any more cash. Among other things, lenders want shorter repayment periods and more stringent rules regarding the settlement of any […] The post Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding appeared first on SiliconA",
+        "published": "2026-12-20T23:25:11.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/OpenAI-2.png",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "openai",
+          "artificial intelligence"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
         "link": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
         "description": "In the age of artificial intelligence, the hardest part of applied mathematics is no longer solving equations – it is figuring out what the problems actually are, according to a leading Hong Kong-based scholar. The remark comes after OpenAI released 12 mathematics manuscripts earlier this month, including a claimed proof of an extended version of the Riemann hypothesis – a 167-year-old unsolved problem about the distribution of prime numbers, widely considered one of the greatest mysteries in...",
@@ -760,6 +833,22 @@
         "matchedKeywords": [
           "apple",
           "amazon"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "3FS: High Performance Distributed Filesystem",
+        "link": "https://github.com/deepseek-ai/3fs",
+        "description": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 227 # Comments: 47",
+        "published": "2026-12-20T18:22:56.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "deepseek"
         ],
         "category": "ai"
       },
@@ -797,6 +886,22 @@
         "category": "ai"
       },
       {
+        "title": "I got a live feed of everyone's Gemini chat titles",
+        "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "description": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 263 # Comments: 76",
+        "published": "2026-12-20T19:52:05.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints",
         "link": "https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry",
         "description": "SeedSigner lead developer asked Claude to make him a 3D print watcher that matches a simulated print with the real camera footage on his P1S.",
@@ -828,6 +933,87 @@
         "matchedKeywords": [
           "openai",
           "tiktok"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Japan FTC confirms third-party support for iOS features in 2027",
+        "link": "https://appleinsider.com/articles/26/12/20/japan-ftc-confirms-third-party-support-for-ios-features-in-2027?utm_source=rss",
+        "description": "Apple is expanding some of its features in iOS to support third-party wearable devices in Japan in 2027, including proximity pairing and responding to iOS notifications. Proximity pairing with an iPhone Duo While Apple is best known for arguing with the European Union over its technologies and occasionally making such changes, it's not the only regulator that challenges it. The Japan Fair Trade Commission has also managed to coerce Apple into making adjustments to its software. In July 2025, the",
+        "published": "2026-12-20T21:08:54.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70333-148251-70242-148155-Indoor-Camera-Setup-xl-xl.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "ftc",
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
+        "link": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/",
+        "description": "Monday, December 21, is the deadline to submit a claim in Apple’s $250 million settlement over delayed Siri and Apple Intelligence features. If you purchased one of seven eligible iPhone models, you could be entitled to a payment. more…",
+        "published": "2026-12-20T21:40:12.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/09/siri-glow-activation-iphone-16-pro.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "5 Apple CarPlay workarounds to try when your iPhone loses service",
+        "link": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
+        "description": "There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.",
+        "published": "2026-12-20T21:00:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/5-apple-carplay-workarounds-to-try-when-your-iphone-loses-service/l-intro-1796851394.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
+        "link": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+        "description": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.",
+        "published": "2026-12-20T20:30:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/apples-ios-wont-autocorrect-certain-words-and-phrases-for-you-heres-why/l-intro-1797017120.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Save up to $1,000 during B&H's last-call Apple holiday sale",
+        "link": "https://appleinsider.com/articles/26/12/20/save-up-to-1000-during-bhs-last-call-apple-holiday-sale?utm_source=rss",
+        "description": "Last-minute savings on current and closeout Apple hardware deliver up to $1,000 off. Pick up a Mac Studio, MacBook Air, and even new M6 MacBook Pro at a substantial discount. Save up to $1,000 on Apple gear with last-minute deals - Image credit: Apple B&H's last-minute holiday sale includes hundreds of products, but we've rounded up the best Apple deals across current and closeout product lines. With discounts of up to $1,000 off, the deals can cut hundreds off premium hardware. Shop B&H Apple s",
+        "published": "2026-12-20T20:12:15.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70332-148250-bh-photo-last-minute-apple-deals-xl.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
         ],
         "category": "devices"
       },
@@ -976,6 +1162,66 @@
         "category": "devices"
       }
     ],
+    "space": [
+      {
+        "title": "SpaceX aborts Starship test flight due to fuel leak",
+        "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+        "description": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+        "published": "2026-12-20T22:39:30.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "spacex",
+          "starship"
+        ],
+        "category": "space",
+        "alsoIn": [
+          {
+            "source": "Space.com",
+            "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+            "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video"
+          }
+        ]
+      },
+      {
+        "title": "SpaceX Delays Starship Flight Due to Weather, Launchpad Glitches",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-20/spacex-delays-starship-flight-due-to-weather-launchpad-glitches",
+        "description": "SpaceX delayed Sunday’s launch attempt of its huge Starship rocket, pushing back the vehicle’s 16th flight until at least Monday.",
+        "published": "2026-12-20T21:23:07.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "spacex",
+          "starship"
+        ],
+        "category": "space"
+      },
+      {
+        "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+        "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+        "description": "SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.",
+        "published": "2026-12-20T05:00:00.000Z",
+        "source": "Space.com",
+        "sourceKey": "spacecom",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/yr5KUWqabunti4AkZ9LVB8-1920-80.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "spacex",
+          "starship"
+        ],
+        "category": "space"
+      }
+    ],
     "business": [
       {
         "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
@@ -1013,26 +1259,89 @@
         "category": "business"
       }
     ],
-    "space": [
+    "ev_autonomous": [
       {
-        "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
-        "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
-        "description": "SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.",
-        "published": "2026-12-20T05:00:00.000Z",
-        "source": "Space.com",
-        "sourceKey": "spacecom",
+        "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+        "link": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
+        "description": "The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.",
+        "published": "2026-12-20T22:30:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
         "priority": 2,
-        "image": "https://cdn.mos.cms.futurecdn.net/yr5KUWqabunti4AkZ9LVB8-1920-80.jpg",
-        "baseScore": 5,
-        "relevanceScore": 5,
+        "image": "https://www.engadget.com/img/gallery/teslas-cybertruck-is-winding-down-in-production-but-gearing-up-in-the-used-market/l-intro-1796919906.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
         "matchedKeywords": [
-          "spacex",
-          "starship"
+          "tesla"
         ],
-        "category": "space"
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Werksleiter: Tesla stellt für Cybercab-Produktion massiv ein",
+        "link": "https://www.heise.de/news/Tesla-plant-Tausende-neue-Mitarbeiter-fuer-Werksausbau-11567228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "description": "Tesla will die Gigafactory für die Cybercab-Produktion ausbauen. Dafür sind 20.000 Pfähle und viele neue Beschäftigte geplant.",
+        "published": "2026-12-20T13:13:00.000Z",
+        "source": "heise online",
+        "sourceKey": "heise",
+        "priority": 2,
+        "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/8/9/8/shutterstock_1837404886-d97d4d578286abe6.jpeg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Tesla Cybercab riders recount police chase during their “robo-date”",
+        "link": "https://www.teslarati.com/tesla-cybercab-riders-police-chase/",
+        "description": "Tesla Cybercab riders recount how their car handled a police chase by holding its position. The post Tesla Cybercab riders recount police chase during their “robo-date” appeared first on TESLARATI.",
+        "published": "2026-12-20T17:57:26.000Z",
+        "source": "Teslarati",
+        "sourceKey": "teslarati",
+        "priority": 3,
+        "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f633.png",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Tesla app gives Cybercab owners a Banish style drop off",
+        "link": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/",
+        "description": "Tesla app version 4.64.0 adds Cybercab support and reveals a Banish style drop off flow. The post Tesla app gives Cybercab owners a Banish style drop off appeared first on TESLARATI.",
+        "published": "2026-12-20T04:29:07.000Z",
+        "source": "Teslarati",
+        "sourceKey": "teslarati",
+        "priority": 3,
+        "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-app-cybercab-banish-drop-off.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
       }
     ],
     "other": [
+      {
+        "title": "Google Antigravity now lets you create custom UI themes as free tier gets Remote Agents",
+        "link": "https://9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents/",
+        "description": "The latest release of Google Antigravity introduces custom UI themes, while free users now have access to Remote Agents. more…",
+        "published": "2026-12-20T21:28:48.000Z",
+        "source": "9to5Google",
+        "sourceKey": "9to5google",
+        "priority": 2,
+        "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-Custom-Themes.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "other"
+      },
       {
         "title": "Google appears to finally be updating its 5-year-old Nest Cam with 2K, more",
         "link": "https://9to5google.com/2026/12/20/google-nest-cam-floodlight-2nd-gen-2k-leak/",
@@ -1114,56 +1423,6 @@
         "category": "other"
       }
     ],
-    "ev_autonomous": [
-      {
-        "title": "Werksleiter: Tesla stellt für Cybercab-Produktion massiv ein",
-        "link": "https://www.heise.de/news/Tesla-plant-Tausende-neue-Mitarbeiter-fuer-Werksausbau-11567228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-        "description": "Tesla will die Gigafactory für die Cybercab-Produktion ausbauen. Dafür sind 20.000 Pfähle und viele neue Beschäftigte geplant.",
-        "published": "2026-12-20T13:13:00.000Z",
-        "source": "heise online",
-        "sourceKey": "heise",
-        "priority": 2,
-        "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/8/9/8/shutterstock_1837404886-d97d4d578286abe6.jpeg",
-        "baseScore": 4,
-        "relevanceScore": 4,
-        "matchedKeywords": [
-          "tesla"
-        ],
-        "category": "ev_autonomous"
-      },
-      {
-        "title": "Tesla Cybercab riders recount police chase during their “robo-date”",
-        "link": "https://www.teslarati.com/tesla-cybercab-riders-police-chase/",
-        "description": "Tesla Cybercab riders recount how their car handled a police chase by holding its position. The post Tesla Cybercab riders recount police chase during their “robo-date” appeared first on TESLARATI.",
-        "published": "2026-12-20T17:57:26.000Z",
-        "source": "Teslarati",
-        "sourceKey": "teslarati",
-        "priority": 3,
-        "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f633.png",
-        "baseScore": 4,
-        "relevanceScore": 4,
-        "matchedKeywords": [
-          "tesla"
-        ],
-        "category": "ev_autonomous"
-      },
-      {
-        "title": "Tesla app gives Cybercab owners a Banish style drop off",
-        "link": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/",
-        "description": "Tesla app version 4.64.0 adds Cybercab support and reveals a Banish style drop off flow. The post Tesla app gives Cybercab owners a Banish style drop off appeared first on TESLARATI.",
-        "published": "2026-12-20T04:29:07.000Z",
-        "source": "Teslarati",
-        "sourceKey": "teslarati",
-        "priority": 3,
-        "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-app-cybercab-banish-drop-off.jpg",
-        "baseScore": 4,
-        "relevanceScore": 4,
-        "matchedKeywords": [
-          "tesla"
-        ],
-        "category": "ev_autonomous"
-      }
-    ],
     "crypto": [
       {
         "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
@@ -1184,5 +1443,5 @@
       }
     ]
   },
-  "totalArticles": 56
+  "totalArticles": 71
 }
