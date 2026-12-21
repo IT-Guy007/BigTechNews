@@ -5,7 +5,7 @@
   "year": 2026,
   "title": "Week 51",
   "dateRange": "Dec 14 – Dec 20, 2026",
-  "generatedAt": "2026-12-21T05:44:53.522Z",
+  "generatedAt": "2026-12-21T15:29:49.844Z",
   "highlights": [
     {
       "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
@@ -6909,6 +6909,22 @@
         "source": "OpenAI",
         "sourceKey": "openai_news",
         "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Unexpected goal drift during use of an internal model",
+        "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "description": "https://www.reuters.com/business/openai-halts-ai-experiment-... Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 473 # Comments: 495",
+        "published": "2026-12-20T23:00:07.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
         "image": null,
         "baseScore": 5,
         "relevanceScore": 5,
@@ -26131,5 +26147,5 @@
       }
     ]
   },
-  "totalArticles": 1436
+  "totalArticles": 1437
 }
