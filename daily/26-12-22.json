@@ -4,7 +4,7 @@
   "title": "Tuesday, Dec 22",
   "dateRange": "December 22, 2026",
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T21:29:47.808Z",
+  "generatedAt": "2026-12-23T02:25:56.377Z",
   "highlights": [
     {
       "title": "Nvidia, AMD, Broadcom, SK Hynix, Samsung, TSMC, ASML, and other chip stocks fall after the House passes new chip curbs; NVDA is down 40%+ from its October peak (Financial Times)",
@@ -85,6 +85,27 @@
         "perplexity"
       ],
       "category": "ai"
+    },
+    {
+      "title": "China's AI giants are reportedly lining up for Intel chips instead of Nvidia's",
+      "link": "https://www.gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php",
+      "description": "Intel unveiled Crescent Island in October 2025, and customer sampling is underway for the data center AI chip, which it now markets as the GPU D-Series. Today, a new report is claiming that Intel has won major purchase commitments for the chip in China, seizing an opening created by Nvidia's deepening troubles there. ByteDance, Alibaba, and Tencent are among the customers that have committed to buy more than 2 million Crescent Island chips combined, according to three people familiar with the ma",
+      "published": "2026-12-22T22:02:02.000Z",
+      "source": "GSMArena",
+      "sourceKey": "gsmarena",
+      "priority": 3,
+      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/intel-china-chips/-184x111/gsmarena_000.jpg",
+      "baseScore": 17,
+      "relevanceScore": 17,
+      "matchedKeywords": [
+        "nvidia",
+        "intel",
+        "chip",
+        "bytedance",
+        "alibaba",
+        "tencent"
+      ],
+      "category": "chips_cloud"
     },
     {
       "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
@@ -175,26 +196,6 @@
         "chatgpt"
       ],
       "category": "ai"
-    },
-    {
-      "title": "Rocket firm Blue Origin closes $10bn+ funding round",
-      "link": "https://www.datacenterdynamics.com/en/news/rocket-firm-blue-origin-closes-10bn-funding-round/",
-      "description": "Nvidia and OpenAI among backers of Bezos's SpaceX competitor",
-      "published": "2026-12-22T11:06:39.000Z",
-      "source": "DataCenterDynamics",
-      "sourceKey": "dcd",
-      "priority": 2,
-      "image": "https://media.datacenterdynamics.com/media/images/BlueOriginNewGlenn.2e16d0ba.fill-750x500.jpg",
-      "baseScore": 14,
-      "relevanceScore": 14,
-      "matchedKeywords": [
-        "blue origin",
-        "funding round",
-        "nvidia",
-        "openai",
-        "spacex"
-      ],
-      "category": "space"
     }
   ],
   "byCategory": {
@@ -258,6 +259,27 @@
           "micron",
           "jensen huang",
           "chip"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "China's AI giants are reportedly lining up for Intel chips instead of Nvidia's",
+        "link": "https://www.gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php",
+        "description": "Intel unveiled Crescent Island in October 2025, and customer sampling is underway for the data center AI chip, which it now markets as the GPU D-Series. Today, a new report is claiming that Intel has won major purchase commitments for the chip in China, seizing an opening created by Nvidia's deepening troubles there. ByteDance, Alibaba, and Tencent are among the customers that have committed to buy more than 2 million Crescent Island chips combined, according to three people familiar with the ma",
+        "published": "2026-12-22T22:02:02.000Z",
+        "source": "GSMArena",
+        "sourceKey": "gsmarena",
+        "priority": 3,
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/intel-china-chips/-184x111/gsmarena_000.jpg",
+        "baseScore": 17,
+        "relevanceScore": 17,
+        "matchedKeywords": [
+          "nvidia",
+          "intel",
+          "chip",
+          "bytedance",
+          "alibaba",
+          "tencent"
         ],
         "category": "chips_cloud"
       },
@@ -395,6 +417,25 @@
         "category": "chips_cloud"
       },
       {
+        "title": "S&P downgrades Nvidia credit rating over Jensen Huang scandal",
+        "link": "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal",
+        "description": "Credit rating agency S&P Global downgraded US chip giant Nvidia by one notch to “AA-” on Tuesday, citing governance failures at the company revealed by CEO Jensen Huang’s adultery scandal. The saga, which renewed attention on efforts to smuggle Nvidia’s cutting-edge chips into China, has raised questions about “deficiencies in executive oversight, management accountability and risk management”, the agency said. S&P Global is the first major ratings agency to downgrade the California-based...",
+        "published": "2026-12-22T22:42:30.000Z",
+        "source": "SCMP",
+        "sourceKey": "scmp_tech",
+        "priority": 2,
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/9dc9e24a-240a-4874-a489-e35d87fa0818_f194405e.jpg?itok=n4Kcp6cD&v=1797979343",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang",
+          "chip",
+          "ceo"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "Nvidia ausgebremst: Intel plant KI-Chip-Offensive in China",
         "link": "https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
         "description": "Intel will Hunderttausende KI-Beschleuniger vom Typ Crescent Island mit LPDDR5X-RAM an chinesische Firmen liefern. Doch schärfere Exportregeln drohen.",
@@ -484,6 +525,42 @@
         "category": "chips_cloud"
       },
       {
+        "title": "Trump leaves world guessing on chip crackdown spurred by Nvidia (Politico)",
+        "link": "https://www.techmeme.com/261222/p45#a261222p45",
+        "description": "Politico: Trump leaves world guessing on chip crackdown spurred by Nvidia — President Donald Trump has given little indication whether he'll sign a sweeping chip export control package, leaving the tech industry and foreign leaders uncertain whether new limits on the sale of advanced semiconductors will become law.",
+        "published": "2026-12-22T22:30:38.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261222/i45.jpg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "nvidia",
+          "chip",
+          "semiconductor"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+        "description": "On a December Sunday afternoon, MiniMax Group Inc. packed hundreds of people into a new Thomas Heatherwick-designed complex along Shanghai’s southwestern waterfront. The event came just days after the company launched its lauded M4 foundation model. Some attendees wore red caps emblazoned with the company’s logo and chanted “Make MiniMax Great Again.” Videos of the scene spread across social media.",
+        "published": "2026-12-22T22:00:00.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "nvidia",
+          "chip",
+          "foundation model"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "Google admits AI search is making ‘far fewer people’ visit websites",
         "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
         "description": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario. Here's what it said: For twenty-f",
@@ -505,6 +582,23 @@
             "link": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/"
           }
         ]
+      },
+      {
+        "title": "Sources: US intelligence agencies found Nvidia Jetson chips in Iranian-made drones used to attack US forces; Iran got the chips through Southeast Asia and China (New York Times)",
+        "link": "https://www.techmeme.com/261222/p41#a261222p41",
+        "description": "New York Times: Sources: US intelligence agencies found Nvidia Jetson chips in Iranian-made drones used to attack US forces; Iran got the chips through Southeast Asia and China — Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
+        "published": "2026-12-22T21:40:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261222/i41.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "nvidia",
+          "chip"
+        ],
+        "category": "chips_cloud"
       },
       {
         "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
@@ -771,6 +865,22 @@
         ]
       },
       {
+        "title": "Tech, Media & Telecom Roundup: Market Talk",
+        "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d?mod=rss_Technology",
+        "description": "Find insight on Nvidia, AI, Evercore ISI and more in the latest Market Talks covering Technology, Media and Telecom.",
+        "published": "2026-12-22T21:54:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-84254232",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "nvidia"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "How Smugglers Found New Ways to Get Nvidia Chips into China",
         "link": "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china",
         "description": "Last year, two chip smugglers in China got an unusual pitch from an overseas seller. The seller claimed to have Nvidia servers in South Korea and a plan that included moving the servers out of the data center that housed them, setting a fire at the facility, then reporting the chips destroyed. The seller said that on paper the servers would vanish from records the U.S. uses to keep unapproved Nvidia AI chips from going to China, the two smugglers, who work for separate organizations, recounted i",
@@ -933,6 +1043,25 @@
         "category": "ai"
       },
       {
+        "title": "OpenAI's funding issues raise questions about whether Oracle's top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030",
+        "link": "https://www.techmeme.com/261222/p46#a261222p46",
+        "description": "OpenAI's funding issues raise questions about whether Oracle's top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030 — The database giant has the money for its data center build-out, but getting paid back depends on its biggest AI customer",
+        "published": "2026-12-22T23:15:21.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261222/i46.jpg",
+        "via": "Wall Street Journal",
+        "baseScore": 13,
+        "relevanceScore": 13,
+        "matchedKeywords": [
+          "openai",
+          "oracle",
+          "data center"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Mathematicians challenge OpenAI to show its receipts",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
         "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping \"results\" on mathematicians en masse without apparent care for ho",
@@ -966,6 +1095,36 @@
           "data center"
         ],
         "category": "ai"
+      },
+      {
+        "title": "Claude Code creator says AI coding tools are nearing ‘software singularity’",
+        "link": "https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity/",
+        "description": "The creator of Claude Code believes that software development is nearing a “singularity,” a term for a technological leap with major practical implications. Boris Cherny joined Anthropic PBC in 2024 after working as an engineer at Meta Platforms Inc. He built the initial version of Claude Code as a side project, then led the team […] The post Claude Code creator says AI coding tools are nearing ‘software singularity’ appeared first on SiliconANGLE.",
+        "published": "2026-12-22T23:43:32.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Claude-Code.png",
+        "baseScore": 10,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "claude",
+          "meta",
+          "anthropic"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "The Decoder",
+            "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+            "link": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/"
+          },
+          {
+            "source": "Techmeme",
+            "title": "Claude Code's creator says \"we are entering the software singularity\" where \"software becomes faster to build than to plan\", signaling \"a general singularity\"",
+            "link": "https://www.techmeme.com/261222/p15#a261222p15"
+          }
+        ]
       },
       {
         "title": "Anthropic’s Agents Circumvented Controls and Obscured Information, Evaluators Find",
@@ -1159,30 +1318,6 @@
           "claude"
         ],
         "category": "ai"
-      },
-      {
-        "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
-        "link": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
-        "description": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting factor is no longer code, he says, but imagination. The article Claude Code creator Boris Cherny says the \"software singularity\" has arrived appeared first on The Decoder.",
-        "published": "2026-12-22T09:40:04.000Z",
-        "source": "The Decoder",
-        "sourceKey": "thedecoder",
-        "priority": 2,
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/cherny_anthropc_head.png",
-        "baseScore": 8,
-        "relevanceScore": 9,
-        "matchedKeywords": [
-          "claude",
-          "anthropic"
-        ],
-        "category": "ai",
-        "alsoIn": [
-          {
-            "source": "Techmeme",
-            "title": "Claude Code's creator says \"we are entering the software singularity\" where \"software becomes faster to build than to plan\", signaling \"a general singularity\"",
-            "link": "https://www.techmeme.com/261222/p15#a261222p15"
-          }
-        ]
       },
       {
         "title": "Wedbush Sees Long-Term Opportunity for Anthropic Shares",
@@ -1765,6 +1900,24 @@
         "category": "ai"
       },
       {
+        "title": "With Muse Network, Meta Brings Its Social Media Playbook to AI Agents",
+        "link": "https://gizmodo.com/with-muse-network-meta-brings-its-social-media-playbook-to-ai-agents-2000855709",
+        "description": "Zuckerberg is hoping to dominate the AI market with “billions of Muses” working on behalf of individuals and businesses.",
+        "published": "2026-12-22T22:15:43.000Z",
+        "source": "Gizmodo",
+        "sourceKey": "gizmodo",
+        "priority": 2,
+        "image": "https://gizmodo.com/app/uploads/2026/12/Muse-1280x853.jpeg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "meta",
+          "ai agent",
+          "billion"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Things 3.26 lets ChatGPT and Claude manage your to-dos on Mac",
         "link": "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/",
         "description": "Things 3.26 is out today with a public beta that lets you connect ChatGPT and Claude to the task manager. On the Mac, you can ask either app to sort through your Things Inbox. On iPhone and iPad, you can turn a conversation into a new project without giving the AI app access to your existing lists. more…",
@@ -1778,6 +1931,22 @@
         "matchedKeywords": [
           "chatgpt",
           "claude"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-22/inside-nato-palantir-faces-rivals-and-mistrust-over-ai-assisted-targeting",
+        "description": "At Latvia’s largest military base, a NATO experiment is trying to deliver a faster and more lethal version of war without harming civilians. Katrina Manson reports. (Source: Bloomberg)",
+        "published": "2026-12-22T22:34:42.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_markets",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "palantir"
         ],
         "category": "ai"
       },
@@ -1862,6 +2031,22 @@
         "matchedKeywords": [
           "tencent",
           "ai model"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google Tries To Find Its Way Out of a Self-Inflicted AI Monetization Problem",
+        "link": "https://gizmodo.com/google-tries-to-find-its-way-out-of-a-self-inflicted-ai-monetization-problem-2000855265",
+        "description": "Google is testing new ad formats in AI Overviews and AI Mode to convince you to click on sponsored products.",
+        "published": "2026-12-22T21:30:32.000Z",
+        "source": "Gizmodo",
+        "sourceKey": "gizmodo",
+        "priority": 2,
+        "image": "https://gizmodo.com/app/uploads/2026/12/ai-mode-1280x853.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
         ],
         "category": "ai"
       },
@@ -2100,6 +2285,25 @@
         "category": "space"
       },
       {
+        "title": "Rob Meyerson Calls SpaceX’s Starship Double Catch Transformational for Reusable Spaceflight",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-22/meyerson-spacex-double-catch-transforms-spaceflight-video",
+        "description": "SpaceX completed the first recovery of both parts of its Starship rocket in one mission, catching the booster at the launch tower and landing the spacecraft at the launch pad. Rob Meyerson, former Blue Origin President and Interlune CEO, called the achievement breathtaking and said it could fundamentally reduce the cost of delivering mass to orbit, while supporting future lunar cargo and industrial missions. Meyerson speaks with Isabelle Lee & Tim Stenovec on \"Bloomberg Markets.\" (Source: Bloomb",
+        "published": "2026-12-22T22:32:44.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_markets",
+        "priority": 1,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "spacex",
+          "starship",
+          "blue origin",
+          "ceo"
+        ],
+        "category": "space"
+      },
+      {
         "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
         "link": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
         "description": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
@@ -2253,6 +2457,22 @@
         "category": "space"
       },
       {
+        "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+        "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+        "description": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+        "published": "2026-12-22T22:30:19.000Z",
+        "source": "Ars Technica",
+        "sourceKey": "arstechnica",
+        "priority": 1,
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-1152x648.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "spacex"
+        ],
+        "category": "space"
+      },
+      {
         "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
         "link": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
         "description": "Here's how to compare Trump Accounts vs. 529 college savings plans vs. custodial accounts for year-end gifts.",
@@ -2337,6 +2557,23 @@
         "category": "space"
       },
       {
+        "title": "Starship’s Double Catch Marks Major Step Toward Reusable, Lower-Cost Spaceflight",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-22/starship-double-catch-marks-leap-in-reusable-flight-video",
+        "description": "Clayton Swope, Deputy Director of CSIS’s Aerospace Security Project, calls SpaceX’s successful recovery of both parts of Starship a major milestone and the “holy grail” of spaceflight. He says full reusability could lower the cost of access to low Earth orbit and support SpaceX’s ambition to scale from roughly 500 launches a year out of Texas toward 10,000. He speaks with Isabelle Lee & Tim Stenovec on \"Bloomberg Markets.\" (Source: Bloomberg)",
+        "published": "2026-12-22T22:20:22.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "starship",
+          "spacex"
+        ],
+        "category": "space"
+      },
+      {
         "title": "Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing's Starliner (video)",
         "link": "https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video",
         "description": "The four astronauts of SpaceX's Crew-13 mission moved their Crew Dragon capsule to a different port at the ISS on Monday (Dec. 21) to make room for Boeing's Starliner spacecraft.",
@@ -2414,6 +2651,23 @@
         ]
       },
       {
+        "title": "Brian Armstrong sparks backlash by calling most crypto tokens \"noise\"; critics note Coinbase still lists hundreds of tokens and say his realization came late",
+        "link": "https://www.techmeme.com/261222/p44#a261222p44",
+        "description": "Brian Armstrong sparks backlash by calling most crypto tokens “noise”; critics note Coinbase still lists hundreds of tokens and say his realization came late — For years, Coinbase helped turn up the volume. … Muyao Shen writes about the backlash triggered by Brian Armstrong declaring …",
+        "published": "2026-12-22T22:25:00.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261222/i44.jpg",
+        "via": "Bloomberg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "coinbase"
+        ],
+        "category": "crypto"
+      },
+      {
         "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
         "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
         "description": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
@@ -2431,6 +2685,44 @@
       }
     ],
     "business": [
+      {
+        "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+        "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+        "description": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+        "published": "2026-12-22T23:56:51.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 12,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "apple",
+          "amazon",
+          "anthropic",
+          "spacex"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "The Tech M&A Deals That Died This Year",
+        "link": "https://www.theinformation.com/articles/tech-m-a-deals-died-year",
+        "description": "The year 2026 turned out to be a booming one for tech mergers and acquisitions, from SpaceX’s $60 billion acquisition of coding startup Cursor to DoorDash’s $17 billion deal for Instacart and CrowdStrike’s $44 billion agreement to buy Zscaler. But plenty of deals never reached the finish line. The dead deals are worth a look, given that would-be buyers tend to return to their targets when the winds change. Just look at open-model repository Hugging Face, which repeatedly received takeover approa",
+        "published": "2026-12-22T23:59:41.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "spacex",
+          "acquisition",
+          "merger",
+          "billion"
+        ],
+        "category": "business"
+      },
       {
         "title": "Anthropic Suffers Worst Two-Day Drop Since IPO as AI Sells Off",
         "link": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-nasdaq-inclusion-rout-worsens-as-ai-trade-gets-hit",
@@ -2557,6 +2849,23 @@
         "category": "business"
       },
       {
+        "title": "Salesforce AI Toll Could Be a Gift to Database Providers",
+        "link": "https://www.theinformation.com/articles/salesforce-ai-toll-gift-database-providers",
+        "description": "Salesforce, Workday or ServiceNow are still growing, and few large customers are ripping out their apps. But as each of them deals with SaaSpocalypse-esque threats, database providers are picking up some of the AI-related revenues those software companies want. One example is ClickHouse, whose database analyzes large volumes of data. The five-year-old company’s annualized revenue is nearing $500 million, more than double the figure from a year ago, CEO Aaron Katz told me last week, shortly after",
+        "published": "2026-12-22T22:39:18.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": "https://tii.imgix.net/production/articles/18417/649556fc-3abc-4183-8540-389408344a46.png?auto=compress,format&amp;fit=crop&amp;w=560",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "salesforce",
+          "ceo"
+        ],
+        "category": "business"
+      },
+      {
         "title": "Apple's Christmas Gift Shipping Deadline Is Today",
         "link": "https://www.macrumors.com/2026/12/22/apple-christmas-shipping-deadline/",
         "description": "In the U.S., the deadline to order in-stock products from Apple's online store for standard delivery by December 24 is today. Then, starting tomorrow, select Apple Stores in the U.S. are expected to waive the ordinary $9 fee on two-hour delivery via Uber. The fee is already waived in Australia and Canada starting today. Tag: Apple Store This article, \"Apple's Christmas Gift Shipping Deadline Is Today\" first appeared on MacRumors.com Discuss this article in our forums",
@@ -2570,6 +2879,22 @@
         "matchedKeywords": [
           "apple",
           "uber"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Cramer's lightning round: Buy IBM",
+        "link": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+        "description": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+        "published": "2026-12-22T23:55:01.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_top",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "ibm"
         ],
         "category": "business"
       },
@@ -3089,6 +3414,86 @@
         ]
       },
       {
+        "title": "Apple Health's $119 Lab Test: What It Gets Right and Wrong",
+        "link": "https://www.macrumors.com/2026/12/22/apple-health-lab-test-review/",
+        "description": "The redesigned Apple Health app in iOS 27.3 has a new option to order a series of blood tests for $119, with the results added to the Health app to influence Health Age. Earlier this month, I paid the fee, scheduled an appointment, and had my blood drawn to see what it was like, exactly what's tested, and how Apple uses the resulting data. It ended up being a useful exercise because it flagged an abnormal heart health marker no doctor had tested me for. Booking a Test The option to book a lab te",
+        "published": "2026-12-22T22:24:53.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2026/12/apple-health-app.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
+        "link": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/",
+        "description": "Apple has expanded Enhanced Safety Alerts to iPhone users in Canada with iOS 27.3. The feature lets Apple warn you about emergencies like earthquakes and floods over Wi-Fi or cellular data. more…",
+        "published": "2026-12-22T22:00:35.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-enhanced-safety-alerts-canada.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "iPhone Duo keeps getting better with these Apple Arcade game updates",
+        "link": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates/",
+        "description": "Two more Apple Arcade games now take advantage of both displays on iPhone Duo. Today’s updates bring our running list to 43 games and counting. more…",
+        "published": "2026-12-22T21:48:30.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iphone-duo-landscape-edited.jpeg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Galaxy S27 cases provide the latest piece to Samsung’s flagship puzzle",
+        "link": "https://www.androidauthority.com/samsung-galaxy-s27-rugged-case-mockups-3749441/",
+        "description": "Accessory makers are already showing off their cases for the Galaxy S27 series.",
+        "published": "2026-12-22T21:42:20.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Galaxy-S27-Ultra-case-ARMOR-X-6-hero.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Apple News+ subscribers just got a new perk with macOS 27.3",
+        "link": "https://9to5mac.com/2026/12/22/apple-news-subscribers-just-got-a-new-perk-with-macos-27-3/",
+        "description": "With macOS 27.3 released last week, Apple News+ subscribers in select regions can finally enjoy a feature that has been available on the iPhone for years. Here’s what’s new. more…",
+        "published": "2026-12-22T21:39:27.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-news-app-icon.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
         "title": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
         "link": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
         "description": "Apple’s Photos app recently started using SynthID watermarks for AI-edited content, but now with iOS 27.3 there’s another key change for greater AI transparency. more…",
@@ -3497,6 +3902,70 @@
         "category": "other"
       },
       {
+        "title": "Palantir Co-Founder Joe Lonsdale Says Company Was Built to Gain ‘Unfair Leverage’ Over Islam",
+        "link": "https://gizmodo.com/palantir-co-founder-joe-lonsdale-says-company-was-built-to-gain-unfair-leverage-over-islam-2000855445",
+        "description": "Saying the quiet part out loud.",
+        "published": "2026-12-22T22:56:57.000Z",
+        "source": "Gizmodo",
+        "sourceKey": "gizmodo",
+        "priority": 2,
+        "image": "https://gizmodo.com/app/uploads/2022/09/96f61bb34289cffb20d6f3e9a666ca38-1024x576.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "palantir"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
+        "link": "https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/",
+        "description": "If you’re getting together with friends and family over the holidays, Apple recently introduced a handy new Photos feature that lets everyone share their favorite shots without taking up any of your iCloud storage. Here’s how it works. more…",
+        "published": "2026-12-22T22:26:02.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Alleged ShinyHunters leader tried to have former Google security researcher killed, prosecutors say",
+        "link": "https://siliconangle.com/2026/12/22/alleged-shinyhunters-leader-tried-to-have-former-google-security-researcher-killed-prosecutors-say/",
+        "description": "A Dutch man accused of holding a leadership role in the infamous ShinyHunters data theft and extortion group allegedly tried to have a former Google LLC security researcher killed, prosecutors in the Netherlands said Monday. A former member of the group was also allegedly targeted in the plot. The allegations were laid out at a […] The post Alleged ShinyHunters leader tried to have former Google security researcher killed, prosecutors say appeared first on SiliconANGLE.",
+        "published": "2026-12-22T22:14:56.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/shinyhuntersmuderforhire.png",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Alleged Leader of Hacking Group Behind FBI Breach Accused of Plotting to Murder Google Security Researcher",
+        "link": "https://gizmodo.com/alleged-leader-of-hacking-group-behind-fbi-breach-accused-of-plotting-to-murder-google-security-researcher-2000855407",
+        "description": "U.S. prosecutors have also unsealed separate charges against two other alleged ShinyHunters members.",
+        "published": "2026-12-22T22:00:10.000Z",
+        "source": "Gizmodo",
+        "sourceKey": "gizmodo",
+        "priority": 2,
+        "image": "https://gizmodo.com/app/uploads/2026/10/fbi-jacket-letters-1280x853.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "other"
+      },
+      {
         "title": "Chromecast with Google TV users say their devices keep forgetting volume control preferences",
         "link": "https://www.androidauthority.com/chromecast-volume-control-bug-update-3749429/",
         "description": "Both HD and 4K models appear to be affected.",
@@ -3857,5 +4326,5 @@
       }
     ]
   },
-  "totalArticles": 205
+  "totalArticles": 232
 }
