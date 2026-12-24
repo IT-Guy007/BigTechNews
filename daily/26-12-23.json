@@ -4,7 +4,7 @@
   "title": "Wednesday, Dec 23",
   "dateRange": "December 23, 2026",
   "date": "2026-12-23",
-  "generatedAt": "2026-12-24T00:25:11.623Z",
+  "generatedAt": "2026-12-24T08:54:40.004Z",
   "highlights": [
     {
       "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
@@ -524,6 +524,24 @@
           "claude",
           "anthropic",
           "ai model"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "A Sonnet for Another Machine",
+        "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+        "published": "2026-12-23T00:00:00.000Z",
+        "source": "OpenAI",
+        "sourceKey": "openai_news",
+        "priority": 1,
+        "image": null,
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "openai",
+          "ai agent",
+          "alignment"
         ],
         "category": "ai"
       },
@@ -3304,5 +3322,5 @@
       }
     ]
   },
-  "totalArticles": 172
+  "totalArticles": 173
 }
