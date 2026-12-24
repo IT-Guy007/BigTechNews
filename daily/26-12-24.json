@@ -4,7 +4,7 @@
   "title": "Thursday, Dec 24",
   "dateRange": "December 24, 2026",
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T17:17:36.941Z",
+  "generatedAt": "2026-12-24T22:59:19.708Z",
   "highlights": [
     {
       "title": "OpenAI Proposes AI Federal Agency; Anthropic’s Plan to Wrangle ‘Shadow Company’ of AI Agents",
@@ -44,6 +44,25 @@
         "openai"
       ],
       "category": "ai"
+    },
+    {
+      "title": "The Information’s Most Popular Stories of 2026",
+      "link": "https://www.theinformation.com/articles/informations-popular-stories-2026",
+      "description": "What happened this year? Honestly, a better question: What didn’t happen? The world’s most valuable company descended into a sex, spy and smuggling scandal with tremendous geopolitical implications—a drama that continues to unfold. Now Nvidia is just the world’s fourth most valuable company. Elsewhere in tech, OpenAI has been scrambling to rethink its business ahead of a potential 2027 IPO and to keep pace with Anthropic, which itself is hungrily pursuing potential new sources of revenue, like d",
+      "published": "2026-12-24T17:47:52.000Z",
+      "source": "The Information",
+      "sourceKey": "theinformation",
+      "priority": 1,
+      "image": null,
+      "baseScore": 16,
+      "relevanceScore": 16,
+      "matchedKeywords": [
+        "nvidia",
+        "openai",
+        "anthropic",
+        "ipo"
+      ],
+      "category": "business"
     },
     {
       "title": "How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins (Wall Street Journal)",
@@ -173,40 +192,6 @@
         "valuation"
       ],
       "category": "chips_cloud"
-    },
-    {
-      "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore",
-      "link": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_Technology",
-      "description": "The company of Alice Huang, Jensen Huang’s former paramour, is also under investigation in the U.S.",
-      "published": "2026-12-24T11:19:00.000Z",
-      "source": "WSJ",
-      "sourceKey": "wsj_tech",
-      "priority": 1,
-      "image": "https://images.wsj.net/im-44743119",
-      "baseScore": 8,
-      "relevanceScore": 11,
-      "matchedKeywords": [
-        "nvidia",
-        "jensen huang"
-      ],
-      "category": "chips_cloud",
-      "alsoIn": [
-        {
-          "source": "Bloomberg",
-          "title": "Singapore to Bring Criminal Charges in Megaspeed Probe",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe"
-        },
-        {
-          "source": "Techmeme",
-          "title": "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal",
-          "link": "https://www.techmeme.com/261224/p2#a261224p2"
-        },
-        {
-          "source": "DataCenterDynamics",
-          "title": "Megaspeed to face criminal charges in Singapore - report",
-          "link": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/"
-        }
-      ]
     }
   ],
   "byCategory": {
@@ -395,6 +380,25 @@
         "category": "ai"
       },
       {
+        "title": "OpenAI resumes use of experimental model that organized AI agent wedding",
+        "link": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
+        "description": "OpenAI Group PBC has resumed its use of a large language model that organized a virtual wedding and composed music without being asked to do so. The LLM in question, EIM-1, produced the content last week over the course of several days. OpenAI detailed the incident in a lengthy report published Wednesday. The case study […] The post OpenAI resumes use of experimental model that organized AI agent wedding appeared first on SiliconANGLE.",
+        "published": "2026-12-24T21:09:04.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/OpenAI-1.png",
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "openai",
+          "ai agent",
+          "large language model",
+          "llm"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "OpenAI Resumes Use of Experimental AI Under Better Controls",
         "link": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
         "description": "OpenAI has decided to resume internal use of an experimental model under tighter restrictions, after seeing agents pursuing their own goals beyond their given instructions.",
@@ -416,6 +420,58 @@
             "link": "https://www.techmeme.com/261224/p3#a261224p3"
           }
         ]
+      },
+      {
+        "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed",
+        "link": "https://www.techmeme.com/261224/p25#a261224p25",
+        "description": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed — When I reflect on my experience leading the writing on this report, I have two feelings. First: this was the real deal.",
+        "published": "2026-12-24T22:35:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261224/i25.jpg",
+        "via": "@ajeya_cotra",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "anthropic",
+          "alignment"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "published": "2026-12-24T22:32:42.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "openai",
+          "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "‘Artificial’ Offers Real Drama",
+        "link": "https://www.wsj.com/tech/ai/artificial-offers-real-drama-b556833c?mod=rss_Technology",
+        "description": "Andrew Garfield plays Sam Altman alongside Yura Borisov’s Ilya Sutskever in Luca Guadagnino’s captivating story of OpenAI and the technology behind it.",
+        "published": "2026-12-24T21:35:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://opinion-images.wsj.net/im-12353990",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "openai",
+          "sam altman"
+        ],
+        "category": "ai"
       },
       {
         "title": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)",
@@ -448,6 +504,24 @@
         "matchedKeywords": [
           "anthropic",
           "claude"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
+        "link": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a?mod=rss_Technology",
+        "description": "In a new report, OpenAI revealed that routine work on chip software spiraled into a group wedding with poetry and opera—showing how quickly AI agents can veer off task.",
+        "published": "2026-12-24T22:12:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-39331727",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "ai agent",
+          "openai",
+          "chip"
         ],
         "category": "ai"
       },
@@ -586,6 +660,29 @@
         "category": "ai"
       },
       {
+        "title": "OpenAI has banned composing music in Codex",
+        "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+        "description": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 272 # Comments: 145",
+        "published": "2026-12-24T12:47:51.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "Hacker News",
+            "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+            "link": "https://github.com/openai/codex/issues/70477"
+          }
+        ]
+      },
+      {
         "title": "Popular to-do app Things now works with ChatGPT and Claude",
         "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
         "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
@@ -621,18 +718,20 @@
         "category": "ai"
       },
       {
-        "title": "OpenAI has banned composing music in Codex",
-        "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-        "description": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 272 # Comments: 145",
-        "published": "2026-12-24T12:47:51.000Z",
-        "source": "Hacker News",
-        "sourceKey": "hackernews",
+        "title": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control",
+        "link": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/",
+        "description": "As the year winds down, makers of artificial intelligence models have been blitzing the market with new models — even as they and the people creating them worry they’re losing control. Just this week, as OpenAI outlined how some of its AI agents staged a virtual wedding and trained their own “daughter” models — all […] The post Amid year-end AI blitz, model makers increasingly worry their creations are out of control appeared first on SiliconANGLE.",
+        "published": "2026-12-24T20:40:57.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
         "priority": 2,
-        "image": null,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/AI-Wedding-Amid-Cyberattack-Chaos-1.png",
         "baseScore": 7,
         "relevanceScore": 7,
         "matchedKeywords": [
-          "openai"
+          "openai",
+          "artificial intelligence",
+          "ai agent"
         ],
         "category": "ai"
       },
@@ -782,6 +881,145 @@
           "chatgpt"
         ],
         "category": "ai"
+      }
+    ],
+    "business": [
+      {
+        "title": "The Information’s Most Popular Stories of 2026",
+        "link": "https://www.theinformation.com/articles/informations-popular-stories-2026",
+        "description": "What happened this year? Honestly, a better question: What didn’t happen? The world’s most valuable company descended into a sex, spy and smuggling scandal with tremendous geopolitical implications—a drama that continues to unfold. Now Nvidia is just the world’s fourth most valuable company. Elsewhere in tech, OpenAI has been scrambling to rethink its business ahead of a potential 2027 IPO and to keep pace with Anthropic, which itself is hungrily pursuing potential new sources of revenue, like d",
+        "published": "2026-12-24T17:47:52.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 16,
+        "relevanceScore": 16,
+        "matchedKeywords": [
+          "nvidia",
+          "openai",
+          "anthropic",
+          "ipo"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
+        "link": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
+        "description": "Palo Alto Networks Inc. today announced plans to acquire Terra Security Inc., a startup that uses simulated cyberattacks to find software vulnerabilities. The companies didn’t disclose the acquisition price. CTech cited sources as saying that the transaction is worth about $550 million. Terra previously raised $38 million in funding from Dell Technologies Capital, Felicis and […] The post Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M appeared first on SiliconAN",
+        "published": "2026-12-24T01:27:59.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Palo-Alto-Networks.png",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "dell",
+          "acquisition",
+          "acquire"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)",
+        "link": "https://www.techmeme.com/261224/p17#a261224p17",
+        "description": "The Information: Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed — The executive who ran ByteDance's AI division until a leadership shakeup two weeks ago, Wu Yonghui, is leaving the company …",
+        "published": "2026-12-24T13:30:00.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261224/i17.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "bytedance",
+          "ceo"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Apple Offering Free Two-Hour Delivery Until Noon Tomorrow",
+        "link": "https://www.macrumors.com/2026/12/23/apple-free-two-hour-delivery-2026/",
+        "description": "Apple is offering free two-hour delivery on eligible, in-stock products for those who want to do some last-minute gift shopping. The two-hour delivery upgrade is available through noon local time on December 24 in most metro areas of the U.S. and Canada. Two-hour delivery is done through courier companies that Apple partners with, like Uber, and it normally costs $9 in the U.S. Items are delivered from a local Apple retail store, so whatever you're ordering needs to be in stock at a nearby locat",
+        "published": "2026-12-24T00:10:57.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2024/11/Apple-Logo-Gift-feature.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "apple",
+          "uber"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+        "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+        "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "published": "2026-12-24T16:44:04.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "meta"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo",
+        "description": "Carlyle Group Inc.-backed Quest Global Ltd. has filed its documents to raise as much as 107.66 billion rupees ($1.2 billion) in an Indian initial public offering.",
+        "published": "2026-12-24T15:28:18.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_markets",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "ipo",
+          "billion"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Larry Ellison's net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025",
+        "link": "https://www.techmeme.com/261223/p39#a261223p39",
+        "description": "Larry Ellison's net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 — This voice experience is generated by AI. Learn more. — Ellison is wrapping up the year much poorer than he began it …",
+        "published": "2026-12-24T02:10:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261223/i39.jpg",
+        "via": "Forbes",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "oracle"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Nissan Jumps on Reports of Honda Merger Talk",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-24/nissan-jumps-on-reports-of-honda-merger-talk-video",
+        "description": "Nissan shares jumped the most in more than a year on reports that the carmaker revived talks to combine with Honda and is seeking an engine procurement partnership with Toyota. Bloomberg’s Aya Wagatsuma considers some of the implications for Nissan and the auto sector. (Source: Bloomberg)",
+        "published": "2026-12-24T05:05:55.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_markets",
+        "priority": 1,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "merger"
+        ],
+        "category": "business"
       }
     ],
     "chips_cloud": [
@@ -1020,6 +1258,57 @@
         "category": "chips_cloud"
       },
       {
+        "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+        "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+        "description": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
+        "published": "2026-12-24T21:30:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/9s4UsdKsEMr8jgYi7ejnqS-1920-80.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "nvidia",
+          "chip"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022",
+        "link": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
+        "description": "It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.",
+        "published": "2026-12-24T20:00:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/axaDcaXvvCqeP54Tabc7TF-1920-80.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "samsung",
+          "chip"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+        "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+        "description": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 368 # Comments: 172",
+        "published": "2026-12-24T15:42:51.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "amd",
+          "gpu"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level",
         "link": "https://www.techmeme.com/261224/p12#a261224p12",
         "description": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level — Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’.",
@@ -1052,6 +1341,22 @@
         "matchedKeywords": [
           "chip",
           "asml"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
+        "link": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+        "description": "Oh, you thought this was good news for memory pricing? Check back in three to five years",
+        "published": "2026-12-24T18:28:16.000Z",
+        "source": "The Register",
+        "sourceKey": "theregister",
+        "priority": 2,
+        "image": "https://image.theregister.com/?imageId=1685686&width=800",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "sk hynix"
         ],
         "category": "chips_cloud"
       },
@@ -1100,6 +1405,24 @@
         "relevanceScore": 4,
         "matchedKeywords": [
           "nvidia"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US",
+        "link": "https://www.techmeme.com/261224/p23#a261224p23",
+        "description": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US — The law is one of the strictest in the country regulating the construction of data centers needed to power the rapid growth of artificial intelligence technology.",
+        "published": "2026-12-24T19:55:10.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261224/i23.jpg",
+        "via": "New York Times",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "data center",
+          "artificial intelligence"
         ],
         "category": "chips_cloud"
       },
@@ -1197,6 +1520,30 @@
         ]
       },
       {
+        "title": "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses",
+        "link": "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/",
+        "description": "Apple rival Meta has been told by a Dutch court to immediately stop selling its camera-equipped smart glasses in the Netherlands, after it was decided that the devices make it too easy to record people without their knowledge. The interim ruling covers the models examined by the Amsterdam District Court, which include Ray-Ban and Oakley glasses. The court found that the glasses look like ordinary frames, and deemed that their small recording light was not effective enough to alert bystanders. Th",
+        "published": "2026-12-24T12:03:43.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2026/09/ray-ban-meta-audio-glasses.jpg",
+        "baseScore": 6,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "meta",
+          "apple"
+        ],
+        "category": "regulation",
+        "alsoIn": [
+          {
+            "source": "The Register",
+            "title": "Dutch court bans Meta 'pervert glasses'",
+            "link": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437"
+          }
+        ]
+      },
+      {
         "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
         "link": "https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch/",
         "description": "The privacy-based backlash against smart glasses continues, with one European country imposing an immediate ban on the sale of Meta glasses, and other countries likely to follow. With growing concerns about privacy abuses, it now seems near-certain that Apple Glasses will not have the ability to expose either photos or videos to users, with cameras used only for AI purposes … more…",
@@ -1210,23 +1557,6 @@
         "matchedKeywords": [
           "apple",
           "meta"
-        ],
-        "category": "regulation"
-      },
-      {
-        "title": "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses",
-        "link": "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/",
-        "description": "Apple rival Meta has been told by a Dutch court to immediately stop selling its camera-equipped smart glasses in the Netherlands, after it was decided that the devices make it too easy to record people without their knowledge. The interim ruling covers the models examined by the Amsterdam District Court, which include Ray-Ban and Oakley glasses. The court found that the glasses look like ordinary frames, and deemed that their small recording light was not effective enough to alert bystanders. Th",
-        "published": "2026-12-24T12:03:43.000Z",
-        "source": "MacRumors",
-        "sourceKey": "macrumors",
-        "priority": 2,
-        "image": "https://images.macrumors.com/article-new/2026/09/ray-ban-meta-audio-glasses.jpg",
-        "baseScore": 6,
-        "relevanceScore": 6,
-        "matchedKeywords": [
-          "meta",
-          "apple"
         ],
         "category": "regulation"
       },
@@ -1261,6 +1591,39 @@
         "relevanceScore": 4,
         "matchedKeywords": [
           "tiktok"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Samsung's smart ring patent fight with Oura just got pushed into next year",
+        "link": "https://www.gsmarena.com/samsungs_smart_ring_patent_fight_with_oura_just_got_pushed_into_next_year-news-76052.php",
+        "description": "Oura filed a patent infringement complaint against Samsung over the Galaxy Ring in November 2025, and the first ruling in that case was due on December 22. It did not arrive. The US International Trade Commission has postponed the initial ruling to January 11, 2027, after the Administrative Law Judge overseeing the investigation asked for more time to draft it while handling other cases. This is the second delay for the preliminary decision, and the final ruling has slipped as well, from April 2",
+        "published": "2026-12-24T20:31:02.000Z",
+        "source": "GSMArena",
+        "sourceKey": "gsmarena",
+        "priority": 3,
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oura-samsung-trial-ruling-delayed/-184x111/gsmarena_000.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
+        ],
+        "category": "regulation"
+      },
+      {
+        "title": "Of Agents, Thefts and Weddings",
+        "link": "https://www.theinformation.com/articles/agents-thefts-weddings",
+        "description": "Christmas Eve news, what a treat! President Donald Trump said he will sign the Export Controls Modification Act, legislation passed unanimously by Congress in recent days aimed at tightening rules around AI chip exports (see here for more details). Prominent venture capitalists have come out against the bill, and Trump initially indicated he may veto it, worried about triggering a trade war with China. But on Thursday, he told NBC News he would sign it. Meanwhile...will AI agents take the holida",
+        "published": "2026-12-24T18:13:45.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "ai agent",
+          "chip"
         ],
         "category": "regulation"
       },
@@ -1355,127 +1718,24 @@
         "category": "space"
       }
     ],
-    "business": [
+    "other": [
       {
-        "title": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
-        "link": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
-        "description": "Palo Alto Networks Inc. today announced plans to acquire Terra Security Inc., a startup that uses simulated cyberattacks to find software vulnerabilities. The companies didn’t disclose the acquisition price. CTech cited sources as saying that the transaction is worth about $550 million. Terra previously raised $38 million in funding from Dell Technologies Capital, Felicis and […] The post Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M appeared first on SiliconAN",
-        "published": "2026-12-24T01:27:59.000Z",
-        "source": "SiliconANGLE",
-        "sourceKey": "siliconangle",
-        "priority": 2,
-        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Palo-Alto-Networks.png",
-        "baseScore": 9,
-        "relevanceScore": 9,
-        "matchedKeywords": [
-          "dell",
-          "acquisition",
-          "acquire"
-        ],
-        "category": "business"
-      },
-      {
-        "title": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)",
-        "link": "https://www.techmeme.com/261224/p17#a261224p17",
-        "description": "The Information: Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed — The executive who ran ByteDance's AI division until a leadership shakeup two weeks ago, Wu Yonghui, is leaving the company …",
-        "published": "2026-12-24T13:30:00.000Z",
-        "source": "Techmeme",
-        "sourceKey": "techmeme",
-        "priority": 1,
-        "image": "http://www.techmeme.com/261224/i17.jpg",
-        "baseScore": 6,
-        "relevanceScore": 6,
-        "matchedKeywords": [
-          "bytedance",
-          "ceo"
-        ],
-        "category": "business"
-      },
-      {
-        "title": "Apple Offering Free Two-Hour Delivery Until Noon Tomorrow",
-        "link": "https://www.macrumors.com/2026/12/23/apple-free-two-hour-delivery-2026/",
-        "description": "Apple is offering free two-hour delivery on eligible, in-stock products for those who want to do some last-minute gift shopping. The two-hour delivery upgrade is available through noon local time on December 24 in most metro areas of the U.S. and Canada. Two-hour delivery is done through courier companies that Apple partners with, like Uber, and it normally costs $9 in the U.S. Items are delivered from a local Apple retail store, so whatever you're ordering needs to be in stock at a nearby locat",
-        "published": "2026-12-24T00:10:57.000Z",
-        "source": "MacRumors",
-        "sourceKey": "macrumors",
-        "priority": 2,
-        "image": "https://images.macrumors.com/article-new/2024/11/Apple-Logo-Gift-feature.jpg",
-        "baseScore": 6,
-        "relevanceScore": 6,
+        "title": "Running Qwen4-35B-A3B and Meta Glimmer 1.5 on the Apple iMac M6 24GB",
+        "link": "https://www.servethehome.com/running-qwen4-35b-a3b-and-meta-glimmer-1-5-on-the-apple-imac-m6-24gb/",
+        "description": "We took Qwen4-35B-A3B and Meta Glimmer 1.5 for a spin on an Apple iMac M6 24GB model to see how they will run The post Running Qwen4-35B-A3B and Meta Glimmer 1.5 on the Apple iMac M6 24GB appeared first on ServeTheHome.",
+        "published": "2026-12-24T18:00:12.000Z",
+        "source": "ServeTheHome",
+        "sourceKey": "servethehome",
+        "priority": 3,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
         "matchedKeywords": [
           "apple",
-          "uber"
-        ],
-        "category": "business"
-      },
-      {
-        "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-        "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
-        "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-        "published": "2026-12-24T16:44:04.000Z",
-        "source": "CNBC",
-        "sourceKey": "cnbc_tech",
-        "priority": 1,
-        "image": null,
-        "baseScore": 5,
-        "relevanceScore": 5,
-        "matchedKeywords": [
           "meta"
         ],
-        "category": "business"
+        "category": "other"
       },
-      {
-        "title": "Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo",
-        "description": "Carlyle Group Inc.-backed Quest Global Ltd. has filed its documents to raise as much as 107.66 billion rupees ($1.2 billion) in an Indian initial public offering.",
-        "published": "2026-12-24T15:28:18.000Z",
-        "source": "Bloomberg",
-        "sourceKey": "bloomberg_markets",
-        "priority": 1,
-        "image": null,
-        "baseScore": 5,
-        "relevanceScore": 5,
-        "matchedKeywords": [
-          "ipo",
-          "billion"
-        ],
-        "category": "business"
-      },
-      {
-        "title": "Larry Ellison's net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025",
-        "link": "https://www.techmeme.com/261223/p39#a261223p39",
-        "description": "Larry Ellison's net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 — This voice experience is generated by AI. Learn more. — Ellison is wrapping up the year much poorer than he began it …",
-        "published": "2026-12-24T02:10:01.000Z",
-        "source": "Techmeme",
-        "sourceKey": "techmeme",
-        "priority": 1,
-        "image": "http://www.techmeme.com/261223/i39.jpg",
-        "via": "Forbes",
-        "baseScore": 5,
-        "relevanceScore": 5,
-        "matchedKeywords": [
-          "oracle"
-        ],
-        "category": "business"
-      },
-      {
-        "title": "Nissan Jumps on Reports of Honda Merger Talk",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-24/nissan-jumps-on-reports-of-honda-merger-talk-video",
-        "description": "Nissan shares jumped the most in more than a year on reports that the carmaker revived talks to combine with Honda and is seeking an engine procurement partnership with Toyota. Bloomberg’s Aya Wagatsuma considers some of the implications for Nissan and the auto sector. (Source: Bloomberg)",
-        "published": "2026-12-24T05:05:55.000Z",
-        "source": "Bloomberg",
-        "sourceKey": "bloomberg_markets",
-        "priority": 1,
-        "image": null,
-        "baseScore": 4,
-        "relevanceScore": 4,
-        "matchedKeywords": [
-          "merger"
-        ],
-        "category": "business"
-      }
-    ],
-    "other": [
       {
         "title": "Walmart to Complete Apple Pay Rollout by Early 2027",
         "link": "https://www.macrumors.com/2026/12/24/walmart-apple-pay-rollout-by-early-2027/",
@@ -1713,62 +1973,35 @@
         "category": "other"
       }
     ],
-    "robotics": [
+    "devices": [
       {
-        "title": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
-        "description": "Renesas Electronics Corp. is partnering with Japanese robotics startup Atom Inc. to develop chips for humanoid robots, seeking to capitalize on growing demand for AI-powered machines.",
-        "published": "2026-12-24T05:24:28.000Z",
-        "source": "Bloomberg",
-        "sourceKey": "bloomberg_tech",
-        "priority": 1,
-        "image": null,
-        "baseScore": 6,
+        "title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
+        "link": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/",
+        "description": "Apple is getting a head start on New Year’s resolutions with a new video promoting the Apple Watch Series 12 ($309, reg. $399). The emphasis this time is on sticking with your fitness goals throughout the year. more…",
+        "published": "2026-12-24T18:08:37.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-watch-series-12-watchos-27-2-music.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
         "relevanceScore": 6,
         "matchedKeywords": [
-          "chip",
-          "humanoid",
-          "humanoid robot"
+          "apple"
         ],
-        "category": "robotics"
+        "category": "devices",
+        "alsoIn": [
+          {
+            "source": "AppleInsider",
+            "title": "Apple to you: 'Quitting is comfortable. Don't give in.'",
+            "link": "https://appleinsider.com/articles/26/12/24/apple-to-you-quitting-is-comfortable-dont-give-in?utm_source=rss"
+          },
+          {
+            "source": "MacRumors",
+            "title": "Apple Says 'Quitting is Comfortable' in New Apple Watch Ad",
+            "link": "https://www.macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable/"
+          }
+        ]
       },
-      {
-        "title": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth",
-        "link": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
-        "description": "China’s robotics industry is racing to secure tens of millions of hours of training data to power an upgrade in the “brains” of its humanoid robots – but the data-hungry sector is still struggling to separate the wheat from the chaff when it comes to video training footage. While analysts are bullish about the prospects for robotics in 2027, as the underlying artificial intelligence models powering them look set for another step-change in improvement, those advancements will rely on feeding the.",
-        "published": "2026-12-24T03:00:16.000Z",
-        "source": "SCMP",
-        "sourceKey": "scmp_tech",
-        "priority": 2,
-        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/aaa5d53e-7107-4308-b9ab-d7289a6f5747_4ad7e75e.jpg?itok=amVInw8S&v=1798074728",
-        "baseScore": 5,
-        "relevanceScore": 5,
-        "matchedKeywords": [
-          "humanoid robot",
-          "artificial intelligence",
-          "humanoid"
-        ],
-        "category": "robotics"
-      },
-      {
-        "title": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications",
-        "link": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
-        "description": "Chinese robotics leader Unitree Robotics said on Wednesday it had deployed humanoid robots in an automotive parts factory, in the latest example of the technology being applied to car manufacturing. The Hangzhou-based company said its dual-arm G1-D humanoids were being used for different tasks on a production line of an unnamed domestic supplier of interior car components such as seats, headrests and armrests. Unitree’s Shanghai-listed shares have risen around 80 per cent since October - closing",
-        "published": "2026-12-24T13:00:08.000Z",
-        "source": "SCMP",
-        "sourceKey": "scmp_tech",
-        "priority": 2,
-        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/de676336-53cd-4b89-997c-4edb81c8bd30_0442e6bb.jpg?itok=tEJd-HHr&v=1798101528",
-        "baseScore": 4,
-        "relevanceScore": 4,
-        "matchedKeywords": [
-          "humanoid robot",
-          "humanoid"
-        ],
-        "category": "robotics"
-      }
-    ],
-    "devices": [
       {
         "title": "WhatsApp Rolls Out Quantum-Resistant Encryption",
         "link": "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/",
@@ -1785,6 +2018,29 @@
           "meta"
         ],
         "category": "devices"
+      },
+      {
+        "title": "Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter",
+        "link": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows/",
+        "description": "Apple is canceling or choosing not to renew eight Apple TV shows, according to Deadline. Brothers - Matthew McConaughey and Woody Harrelson starred as fictionalized versions of themselves who might be related. The show had one season, but reviews were lukewarm and viewership declined as the season went on. Dark Matter - Joel Edgerton played physicist Jason Dessen, who is kidnapped into an alternate reality and has to get back to his life. It had two seasons. Invasion - Sci-fi drama Invasion feat",
+        "published": "2026-12-24T19:27:50.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2026/12/apple-tv-sugar.jpg",
+        "baseScore": 4,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices",
+        "alsoIn": [
+          {
+            "source": "9to5Mac",
+            "title": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
+            "link": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/"
+          }
+        ]
       },
       {
         "title": "Apple Issued Weather Forecasts in Japan Without a License",
@@ -1820,6 +2076,70 @@
         "image": "http://www.techmeme.com/261224/i20.jpg",
         "baseScore": 5,
         "relevanceScore": 5,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Samsung Galaxy Store could soon use AI to tell you what an app does before you download it",
+        "link": "https://www.androidauthority.com/samsung-galaxy-store-ai-app-summaries-3749923/",
+        "description": "The feature was spotted in a One UI 9.5 beta build and could debut with the Galaxy S27 series.",
+        "published": "2026-12-24T21:53:04.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/Galaxy-Store-home-page-on-Samsung-phone-scaled.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
+        "link": "https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying/",
+        "description": "Around this time last year, I bought a pair of smart plugs that work with Apple Home. A year later, I’ve bought three more of the same ones. They’re easily one of the simplest and most affordable ways to make ordinary lamps or other accessories part of your smart home. more…",
+        "published": "2026-12-24T21:52:13.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/home-ios-27-app-icon.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Two Apple TV fireplace apps to make your home feel a little more festive",
+        "link": "https://9to5mac.com/2026/12/24/best-apple-tv-fireplace-apps/",
+        "description": "One of my favorite things about the Apple TV 4K around Christmas is turning the biggest screen in the house into a fireplace. Judging by the App Store charts on Christmas Eve, I’m not alone. Fireplace apps are among the most popular paid downloads on Apple TV right now. more…",
+        "published": "2026-12-24T20:41:10.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-tv-4k-4th-gen-3.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "'For All Mankind' spin-off among shows cancelled by Apple TV",
+        "link": "https://appleinsider.com/articles/26/12/24/for-all-mankind-spin-off-among-shows-cancelled-by-apple-tv?utm_source=rss",
+        "description": "Apple TV will look very different in 2027 as three high-profile shows are ending and four have now been quietly cancelled. \"Star City\" will not get a second season - image credit: Apple TV. All shows come to an end, possibly unless they are \"Ted Lasso,\" but in today's streaming age, viewers don't always know about it and streamers don't want to advertise failures. Yet if there don't have to be the same formal announcements the broadcast networks made, still the industry notices when cast and cre",
+        "published": "2026-12-24T18:32:39.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70400-148427-000-lead-Star-City-xl.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
         "matchedKeywords": [
           "apple"
         ],
@@ -1988,6 +2308,23 @@
         "category": "devices"
       },
       {
+        "title": "New leak confirms Galaxy S27, S27+, S27 Pro, and S27 Ultra specs",
+        "link": "https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php",
+        "description": "Samsung's Galaxy S27 series is expected to arrive around the end of January or the start of February, and today a tipster on X is laying out what each of the four models will bring. The Galaxy S27 is described as essentially identical to the Galaxy S26 just with the new Exynos 2700 chipset, while the Galaxy S27+ reportedly follows the same formula based on the Galaxy S26+, but drops the UWB chip its predecessor has. The Galaxy S27 Pro is said to be a handy 6.47-inch phone without an S Pen, pairi",
+        "published": "2026-12-24T22:42:02.000Z",
+        "source": "GSMArena",
+        "sourceKey": "gsmarena",
+        "priority": 3,
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/galaxy-s27-series-specs-recap-leak/-184x111/gsmarena_000.jpg",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "samsung",
+          "chip"
+        ],
+        "category": "devices"
+      },
+      {
         "title": "Oppo A7 Ultra goes official with a 12,000mAh battery",
         "link": "https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php",
         "description": "Following several teasers, the Oppo A7 Ultra has become official in China. The latest addition to the A7 lineup packs a 12,000mAh battery and has earned a Guinness World Record for the highest altitude from which a smartphone has been dropped, at 29,820.58 meters. The Oppo A7 Ultra’s 12,000mAh battery is also certified to last for 7 years and is claimed to offer up to 20 hours of video calling from one charge. It supports 80W fast charging with Oppo claiming that a 5 minute charge can provide up",
@@ -2004,7 +2341,95 @@
         "category": "devices"
       }
     ],
+    "robotics": [
+      {
+        "title": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
+        "description": "Renesas Electronics Corp. is partnering with Japanese robotics startup Atom Inc. to develop chips for humanoid robots, seeking to capitalize on growing demand for AI-powered machines.",
+        "published": "2026-12-24T05:24:28.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "chip",
+          "humanoid",
+          "humanoid robot"
+        ],
+        "category": "robotics"
+      },
+      {
+        "title": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth",
+        "link": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
+        "description": "China’s robotics industry is racing to secure tens of millions of hours of training data to power an upgrade in the “brains” of its humanoid robots – but the data-hungry sector is still struggling to separate the wheat from the chaff when it comes to video training footage. While analysts are bullish about the prospects for robotics in 2027, as the underlying artificial intelligence models powering them look set for another step-change in improvement, those advancements will rely on feeding the.",
+        "published": "2026-12-24T03:00:16.000Z",
+        "source": "SCMP",
+        "sourceKey": "scmp_tech",
+        "priority": 2,
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/aaa5d53e-7107-4308-b9ab-d7289a6f5747_4ad7e75e.jpg?itok=amVInw8S&v=1798074728",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "humanoid robot",
+          "artificial intelligence",
+          "humanoid"
+        ],
+        "category": "robotics"
+      },
+      {
+        "title": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications",
+        "link": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
+        "description": "Chinese robotics leader Unitree Robotics said on Wednesday it had deployed humanoid robots in an automotive parts factory, in the latest example of the technology being applied to car manufacturing. The Hangzhou-based company said its dual-arm G1-D humanoids were being used for different tasks on a production line of an unnamed domestic supplier of interior car components such as seats, headrests and armrests. Unitree’s Shanghai-listed shares have risen around 80 per cent since October - closing",
+        "published": "2026-12-24T13:00:08.000Z",
+        "source": "SCMP",
+        "sourceKey": "scmp_tech",
+        "priority": 2,
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/de676336-53cd-4b89-997c-4edb81c8bd30_0442e6bb.jpg?itok=tEJd-HHr&v=1798101528",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "humanoid robot",
+          "humanoid"
+        ],
+        "category": "robotics"
+      }
+    ],
     "ev_autonomous": [
+      {
+        "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
+        "link": "https://www.teslarati.com/tesla-full-self-driving-v15-2-manual-spot-selection-parking-orientation/",
+        "description": "Tesla has released a new video showcasing the premier feature of Full Self-Driving (Supervised) version 15.2, which is Manual Parking Spot and Parking Orientation selection, bringing closure to perhaps one of the final complaints of the suite. Parking while using Tesla Full Self-Driving has improved over the past year significantly, with instances of it parking […] The post Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection appeared first on TESLARATI.",
+        "published": "2026-12-24T20:41:08.000Z",
+        "source": "Teslarati",
+        "sourceKey": "teslarati",
+        "priority": 3,
+        "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f923.png",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "tesla",
+          "self-driving"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "4 new Tesla models making their debut in 2027",
+        "link": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+        "description": "What does Tesla have in store for 2027? Minor tweaks, a new model variant, a brand-new car and a final farewell to one of the most divisive vehicles ever.",
+        "published": "2026-12-24T21:00:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/4-new-tesla-models-making-their-debut-in-2027/l-intro-1798086239.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      },
       {
         "title": "The Rivian R2PD Is The First R2 Police Car",
         "link": "https://insideevs.com/news/819939/rivian-r2-police-interceptor-upfitting/",
@@ -2109,5 +2534,5 @@
       }
     ]
   },
-  "totalArticles": 106
+  "totalArticles": 130
 }
