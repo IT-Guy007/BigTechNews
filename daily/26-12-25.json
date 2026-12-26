@@ -4,7 +4,7 @@
   "title": "Friday, Dec 25",
   "dateRange": "December 25, 2026",
   "date": "2026-12-25",
-  "generatedAt": "2026-12-26T00:03:41.193Z",
+  "generatedAt": "2026-12-26T05:58:11.796Z",
   "highlights": [
     {
       "title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions",
@@ -151,6 +151,22 @@
       "category": "ai"
     },
     {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "description": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 292 # Comments: 170",
+      "published": "2026-12-25T19:58:31.000Z",
+      "source": "Hacker News",
+      "sourceKey": "hackernews",
+      "priority": 2,
+      "image": null,
+      "baseScore": 7,
+      "relevanceScore": 7,
+      "matchedKeywords": [
+        "anthropic"
+      ],
+      "category": "ai"
+    },
+    {
       "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
       "description": "A lawsuit alleges that Cerebras’ wafer-scale AI chips wear out far faster than its IPO filings represented.",
@@ -168,25 +184,6 @@
         "ipo"
       ],
       "category": "business"
-    },
-    {
-      "title": "Singapore files charges against Megaspeed, deepening firm’s woes amid Jensen Huang affair",
-      "link": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
-      "description": "Megaspeed International – the Singapore-based cloud-computing firm embroiled in the controversy around Jensen Huang, founder and CEO of US chip giant Nvidia – will face criminal charges in its home territory on Monday, adding to the mounting scrutiny on the company. The charges were filed against Megaspeed under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 and other legislation, according to a hearing listing published by Singapore’s court system.",
-      "published": "2026-12-25T05:30:06.000Z",
-      "source": "SCMP",
-      "sourceKey": "scmp_tech",
-      "priority": 2,
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/8a7b14b4-fe07-4f91-b0be-afc73a55ea12_db7a731f.jpg?itok=RhVknTHn&v=1798176598",
-      "baseScore": 7,
-      "relevanceScore": 7,
-      "matchedKeywords": [
-        "jensen huang",
-        "nvidia",
-        "chip",
-        "ceo"
-      ],
-      "category": "chips_cloud"
     }
   ],
   "byCategory": {
@@ -278,6 +275,22 @@
         "matchedKeywords": [
           "openai",
           "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+        "description": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 292 # Comments: 170",
+        "published": "2026-12-25T19:58:31.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "anthropic"
         ],
         "category": "ai"
       },
@@ -1053,5 +1066,5 @@
       }
     ]
   },
-  "totalArticles": 49
+  "totalArticles": 50
 }
