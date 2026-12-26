@@ -4,7 +4,7 @@
   "title": "Saturday, Dec 26",
   "dateRange": "December 26, 2026",
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T05:58:11.926Z",
+  "generatedAt": "2026-12-26T13:11:44.292Z",
   "highlights": [
     {
       "title": "Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites",
@@ -28,6 +28,146 @@
       "category": "space"
     },
     {
+      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+      "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+      "description": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder.",
+      "published": "2026-12-26T09:48:43.000Z",
+      "source": "The Decoder",
+      "sourceKey": "thedecoder",
+      "priority": 2,
+      "image": "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png",
+      "baseScore": 11,
+      "relevanceScore": 11,
+      "matchedKeywords": [
+        "tencent",
+        "deepseek"
+      ],
+      "category": "ai"
+    },
+    {
+      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+      "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+      "description": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article Claude Opus 5.6 takes rule-following too far and silently deletes research data appeared first on The Decoder.",
+      "published": "2026-12-26T09:34:32.000Z",
+      "source": "The Decoder",
+      "sourceKey": "thedecoder",
+      "priority": 2,
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
+      "baseScore": 8,
+      "relevanceScore": 8,
+      "matchedKeywords": [
+        "claude",
+        "anthropic"
+      ],
+      "category": "ai"
+    },
+    {
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "description": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "published": "2026-12-26T10:30:00.000Z",
+      "source": "Wired",
+      "sourceKey": "wired",
+      "priority": 2,
+      "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+      "baseScore": 7,
+      "relevanceScore": 7,
+      "matchedKeywords": [
+        "google",
+        "gemini"
+      ],
+      "category": "ai"
+    },
+    {
+      "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
+      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+      "description": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
+      "published": "2026-12-26T12:15:00.000Z",
+      "source": "Tom's Hardware",
+      "sourceKey": "tomshardware",
+      "priority": 2,
+      "image": "https://cdn.mos.cms.futurecdn.net/tGCdojtNuwPvq8mpFLx6rG-1920-80.jpg",
+      "baseScore": 6,
+      "relevanceScore": 6,
+      "matchedKeywords": [
+        "nvidia",
+        "llm",
+        "gpu"
+      ],
+      "category": "chips_cloud"
+    },
+    {
+      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+      "description": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them locally. The article Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning",
+      "published": "2026-12-26T08:00:06.000Z",
+      "source": "The Decoder",
+      "sourceKey": "thedecoder",
+      "priority": 2,
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg",
+      "baseScore": 6,
+      "relevanceScore": 6,
+      "matchedKeywords": [
+        "alibaba",
+        "ai model",
+        "billion"
+      ],
+      "category": "devices"
+    },
+    {
+      "title": "At Huawei EV partner Seres, AI is both a selling point and a barrier to going global",
+      "link": "https://www.scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global",
+      "description": "China wants to harness “new quality productive forces” to upgrade its vast industrial base. Last month, I saw this attempted upgrading close-up during a tour of a sprawling car factory in the southwestern Chinese city of Chongqing, where Chinese carmaker Seres Group and domestic tech giant Huawei Technologies are applying artificial intelligence and robotics to transform the way cars are manufactured and the experience of driving them. Built with an investment exceeding 12.5 billion yuan...",
+      "published": "2026-12-26T06:38:09.000Z",
+      "source": "SCMP",
+      "sourceKey": "scmp_tech",
+      "priority": 2,
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/cdef9a31-f18e-4a37-8357-0be7d2eb2f09_563e96b2.jpg?itok=tjOeIs4q&v=1798267031",
+      "baseScore": 6,
+      "relevanceScore": 6,
+      "matchedKeywords": [
+        "huawei",
+        "artificial intelligence",
+        "billion"
+      ],
+      "category": "ai"
+    },
+    {
+      "title": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\"",
+      "link": "https://www.techmeme.com/261226/p3#a261226p3",
+      "description": "Filing: Meta spends “somewhere north of $100M in an annual run rate” for news content, including an October 2024 deal worth $11.2M/year for “real-time AI use” — What's a publisher's journalism worth to an AI company? A new court filing just offered a rare peek behind the curtain.",
+      "published": "2026-12-26T06:40:01.000Z",
+      "source": "Techmeme",
+      "sourceKey": "techmeme",
+      "priority": 1,
+      "image": "http://www.techmeme.com/261226/i3.jpg",
+      "via": "Business Insider",
+      "baseScore": 5,
+      "relevanceScore": 5,
+      "matchedKeywords": [
+        "meta"
+      ],
+      "category": "ai"
+    },
+    {
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "description": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on cloning popular open-source software without source code appeared first on The Decoder.",
+      "published": "2026-12-26T08:12:33.000Z",
+      "source": "The Decoder",
+      "sourceKey": "thedecoder",
+      "priority": 2,
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg",
+      "baseScore": 5,
+      "relevanceScore": 5,
+      "matchedKeywords": [
+        "ai agent",
+        "claude",
+        "ai model"
+      ],
+      "category": "ai"
+    },
+    {
       "title": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?",
       "link": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
       "description": "An Anthropic researcher says Opus 5.6 helped him locate what appear to be images of a Chinese nuclear test from space.",
@@ -42,22 +182,6 @@
         "anthropic"
       ],
       "category": "ai"
-    },
-    {
-      "title": "Don't Want That Apple Gift? You Have Until January 8 to Return It",
-      "link": "https://www.macrumors.com/2026/12/25/apple-gift-return-january-8/",
-      "description": "If you were gifted an Apple product that you don't need, you can send it back for a gift card without asking the giver to return it. Apple has a dedicated Gift Returns page in the U.S. where you can enter a serial number or an order number and UPC from the box to initiate a return for most products purchased through the online Apple Store. Once you enter your information, Apple will give you a prepaid shipping label to print. You can schedule a pickup with the shipping carrier or drop off the pa",
-      "published": "2026-12-26T03:22:10.000Z",
-      "source": "MacRumors",
-      "sourceKey": "macrumors",
-      "priority": 2,
-      "image": "https://images.macrumors.com/article-new/2026/11/product-red-homepod-mini-2.jpg",
-      "baseScore": 4,
-      "relevanceScore": 4,
-      "matchedKeywords": [
-        "apple"
-      ],
-      "category": "other"
     }
   ],
   "byCategory": {
@@ -86,6 +210,110 @@
     ],
     "ai": [
       {
+        "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+        "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+        "description": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder.",
+        "published": "2026-12-26T09:48:43.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "tencent",
+          "deepseek"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+        "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+        "description": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article Claude Opus 5.6 takes rule-following too far and silently deletes research data appeared first on The Decoder.",
+        "published": "2026-12-26T09:34:32.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "claude",
+          "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+        "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+        "description": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+        "published": "2026-12-26T10:30:00.000Z",
+        "source": "Wired",
+        "sourceKey": "wired",
+        "priority": 2,
+        "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "google",
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "At Huawei EV partner Seres, AI is both a selling point and a barrier to going global",
+        "link": "https://www.scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global",
+        "description": "China wants to harness “new quality productive forces” to upgrade its vast industrial base. Last month, I saw this attempted upgrading close-up during a tour of a sprawling car factory in the southwestern Chinese city of Chongqing, where Chinese carmaker Seres Group and domestic tech giant Huawei Technologies are applying artificial intelligence and robotics to transform the way cars are manufactured and the experience of driving them. Built with an investment exceeding 12.5 billion yuan...",
+        "published": "2026-12-26T06:38:09.000Z",
+        "source": "SCMP",
+        "sourceKey": "scmp_tech",
+        "priority": 2,
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/cdef9a31-f18e-4a37-8357-0be7d2eb2f09_563e96b2.jpg?itok=tjOeIs4q&v=1798267031",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "huawei",
+          "artificial intelligence",
+          "billion"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\"",
+        "link": "https://www.techmeme.com/261226/p3#a261226p3",
+        "description": "Filing: Meta spends “somewhere north of $100M in an annual run rate” for news content, including an October 2024 deal worth $11.2M/year for “real-time AI use” — What's a publisher's journalism worth to an AI company? A new court filing just offered a rare peek behind the curtain.",
+        "published": "2026-12-26T06:40:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261226/i3.jpg",
+        "via": "Business Insider",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "meta"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Researchers test AI agents on cloning popular open-source software without source code",
+        "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+        "description": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on cloning popular open-source software without source code appeared first on The Decoder.",
+        "published": "2026-12-26T08:12:33.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "ai agent",
+          "claude",
+          "ai model"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?",
         "link": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
         "description": "An Anthropic researcher says Opus 5.6 helped him locate what appear to be images of a Chinese nuclear test from space.",
@@ -100,9 +328,179 @@
           "anthropic"
         ],
         "category": "ai"
+      },
+      {
+        "title": "Big Tech’s Worst Nightmare Is a Lawyer From New Mexico",
+        "link": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?mod=rss_Technology",
+        "description": "Attorney General Raúl Torrez won billions from Meta and has compared the AI race to nuclear weapons. Critics say he is driving off jobs; supporters say he is filling a void Washington won’t.",
+        "published": "2026-12-26T11:00:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-38823110",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "meta",
+          "billion"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+        "link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+        "description": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder.",
+        "published": "2026-12-26T10:19:36.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "alibaba"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+        "link": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+        "description": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder.",
+        "published": "2026-12-26T09:34:13.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "mistral"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "‘Serious Warning’: Stanford Researcher Claims Claude’s Misguided ‘Biosafety’ Concerns Undermined Legitimate Work",
+        "link": "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745",
+        "description": "It's not the first time someone has complained about Claude being so cautious it interfered with their work.",
+        "published": "2026-12-26T10:00:00.000Z",
+        "source": "Gizmodo",
+        "sourceKey": "gizmodo",
+        "priority": 2,
+        "image": "https://gizmodo.com/app/uploads/2026/10/GettyImages-2297777280-1280x853.jpg",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "claude"
+        ],
+        "category": "ai"
+      }
+    ],
+    "chips_cloud": [
+      {
+        "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
+        "link": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+        "description": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
+        "published": "2026-12-26T12:15:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/tGCdojtNuwPvq8mpFLx6rG-1920-80.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "nvidia",
+          "llm",
+          "gpu"
+        ],
+        "category": "chips_cloud"
+      }
+    ],
+    "devices": [
+      {
+        "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+        "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+        "description": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them locally. The article Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning",
+        "published": "2026-12-26T08:00:06.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "alibaba",
+          "ai model",
+          "billion"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+        "link": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+        "description": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
+        "published": "2026-12-26T12:00:00.000Z",
+        "source": "Wired",
+        "sourceKey": "wired",
+        "priority": 2,
+        "image": "https://media.wired.com/photos/6b21d1bf5f2aae4509568f2d/master/pass/1DSC_0778.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "You’ll Need to Update Your Phone More Often Now",
+        "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+        "description": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+        "published": "2026-12-26T10:00:00.000Z",
+        "source": "Wired",
+        "sourceKey": "wired",
+        "priority": 2,
+        "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google",
+          "apple"
+        ],
+        "category": "devices"
       }
     ],
     "other": [
+      {
+        "title": "Microsoft wil NVMe-ssd's officieel ondersteunen in Windows 11",
+        "link": "https://tweakers.net/nieuws/255948/microsoft-wil-nvme-ssds-officieel-ondersteunen-in-windows-11.html",
+        "description": "Microsoft wil NVMe-ssd's officieel ondersteunen in Windows 11. Dat moet de latency van lees- en schrijfopdrachten flink verlagen. Vorig jaar kreeg Windows Server 2025 al native NVMe-ondersteuning.",
+        "published": "2026-12-26T10:25:23.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
+        "priority": 2,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "microsoft"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Google ontdekt backdoor die aanvallers rootrechten op Ubuntu en Kali kon geven",
+        "link": "https://tweakers.net/nieuws/255944/google-ontdekt-backdoor-die-aanvallers-rootrechten-op-ubuntu-en-kali-kon-geven.html",
+        "description": "Google heeft een backdoor in Anacron ontdekt. Dat is software die standaard bij Linux-distro's Ubuntu, Debian en Kali Linux wordt geleverd. Al een jaar lang kon een aanvaller met beperkte toegang tot een Linux-pc daarmee rootrechten krijgen. De kwetsbaarheid is inmiddels gepatcht.",
+        "published": "2026-12-26T09:20:18.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
+        "priority": 2,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "other"
+      },
       {
         "title": "Don't Want That Apple Gift? You Have Until January 8 to Return It",
         "link": "https://www.macrumors.com/2026/12/25/apple-gift-return-january-8/",
@@ -119,7 +517,41 @@
         ],
         "category": "other"
       }
+    ],
+    "ev_autonomous": [
+      {
+        "title": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
+        "link": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/",
+        "description": "Japan drops steering wheel and pedal rules on December 27, opening doors for Tesla Cybercab. The post Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements appeared first on TESLARATI.",
+        "published": "2026-12-26T07:12:59.000Z",
+        "source": "Teslarati",
+        "sourceKey": "teslarati",
+        "priority": 3,
+        "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybercab-autonomous-vehicle-japan-standards.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+        "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+        "description": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC 400 4Matic. Both models are compelling, but the Mercedes surprised me as being likely the better all-around SUV, even if it manages closer to 340 miles on a charge. The Mercedes bec",
+        "published": "2026-12-26T12:00:00.000Z",
+        "source": "The Verge",
+        "sourceKey": "theverge",
+        "priority": 1,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      }
     ]
   },
-  "totalArticles": 3
+  "totalArticles": 21
 }
