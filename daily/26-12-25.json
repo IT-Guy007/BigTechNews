@@ -4,7 +4,7 @@
   "title": "Friday, Dec 25",
   "dateRange": "December 25, 2026",
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T19:52:35.957Z",
+  "generatedAt": "2026-12-26T00:03:41.193Z",
   "highlights": [
     {
       "title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions",
@@ -23,6 +23,24 @@
         "meta",
         "openai",
         "ai agent"
+      ],
+      "category": "ai"
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "link": "https://news.ycombinator.com/item?id=51050528",
+      "description": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine? That would explain these subsidized $20/$200 subscriptions. Comments URL",
+      "published": "2026-12-25T15:34:21.000Z",
+      "source": "Hacker News",
+      "sourceKey": "hackernews",
+      "priority": 2,
+      "image": null,
+      "baseScore": 11,
+      "relevanceScore": 11,
+      "matchedKeywords": [
+        "anthropic",
+        "claude",
+        "ai model"
       ],
       "category": "ai"
     },
@@ -169,23 +187,6 @@
         "ceo"
       ],
       "category": "chips_cloud"
-    },
-    {
-      "title": "Google Antigravity resets Gemini quota as holiday surprise",
-      "link": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
-      "description": "As a holiday surprise for users, Google on Christmas Eve reset the Gemini quota in Antigravity. more…",
-      "published": "2026-12-25T00:28:54.000Z",
-      "source": "9to5Google",
-      "sourceKey": "9to5google",
-      "priority": 2,
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-holiday-reset.webp?w=1600",
-      "baseScore": 7,
-      "relevanceScore": 7,
-      "matchedKeywords": [
-        "google",
-        "gemini"
-      ],
-      "category": "ai"
     }
   ],
   "byCategory": {
@@ -207,6 +208,24 @@
           "meta",
           "openai",
           "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+        "link": "https://news.ycombinator.com/item?id=51050528",
+        "description": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine? That would explain these subsidized $20/$200 subscriptions. Comments URL",
+        "published": "2026-12-25T15:34:21.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "anthropic",
+          "claude",
+          "ai model"
         ],
         "category": "ai"
       },
@@ -316,6 +335,41 @@
         "category": "ai"
       },
       {
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+        "published": "2026-12-25T23:25:29.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "superintelligence",
+          "regulation"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns",
+        "link": "https://www.techmeme.com/261225/p14#a261225p14",
+        "description": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns — A serious warning for anyone using Claude Opus for scientific data preparation: During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concerns,...",
+        "published": "2026-12-25T22:40:00.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/img/pml.png",
+        "via": "@wufang40615703",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "claude",
+          "foundation model"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "ByteDance’s former AI chief Wu Yonghui has left the company, now in the US: source",
         "link": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source",
         "description": "Former ByteDance AI chief Wu Yonghui has left the company and is now in the United States, a person familiar with the matter told the South China Morning Post. The departure came after Wu lost much of his decision-making authority before the Chinese tech giant’s leadership reshuffle earlier this month, another source said. A third person familiar with the company’s AI efforts said senior management appeared increasingly dissatisfied with the progress of its foundation models, as ByteDance...",
@@ -346,6 +400,22 @@
         "matchedKeywords": [
           "tencent",
           "artificial intelligence"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Opinion | I Miss Freshman English, Before ChatGPT",
+        "link": "https://www.wsj.com/opinion/i-miss-freshman-english-before-chatgpt-88f1cece?mod=rss_Technology",
+        "description": "When AI came along, my high-school classmates started choosing topics with the chatbot in mind.",
+        "published": "2026-12-25T19:57:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://opinion-images.wsj.net/im-07836251",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "chatgpt"
         ],
         "category": "ai"
       },
@@ -896,6 +966,38 @@
         "category": "other"
       },
       {
+        "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
+        "link": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
+        "description": "Apple Pay is making its way back to Walmart’s online channels. This week, I noticed the option was available again when shopping online at Walmart, following its disappearance last month. The company also confirms plans to fully roll out support — making the disappearance just a blip. more…",
+        "published": "2026-12-25T22:28:40.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-pay-walmart.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Is Apple One still worth it in 2027? We did the math.",
+        "link": "https://appleinsider.com/articles/26/12/25/is-apple-one-still-worth-it-in-2027-we-did-the-math?utm_source=rss",
+        "description": "Two rounds of price increases in 2026 made every Apple One tier more expensive, with Family and Premier now offering greater potential savings than before. Here's how the three plans stack up for winter 2026-27. Apple One The Apple One bundle arrived in 2020 and has become a common option for Apple device owners who subscribe to several of the company's services. It offers three tiers aimed at individuals, families, and people who want nearly everything included. However, favorite services can c",
+        "published": "2026-12-25T21:14:49.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://photos5.appleinsider.com/gallery/68281-143929-Apple-One-xl.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other"
+      },
+      {
         "title": "Achtergrond - Nederland flirt met open source, maar van een relatie is het nog niet gekomen",
         "link": "https://tweakers.net/reviews/15702/nederland-flirt-met-open-source-maar-van-een-relatie-is-het-nog-niet-gekomen.html",
         "description": "2026 leek het jaar van opensourcealternatieven voor Microsoft en Google, maar grote adoptie bleef uit. Hoe komt dat?",
@@ -951,5 +1053,5 @@
       }
     ]
   },
-  "totalArticles": 43
+  "totalArticles": 49
 }
