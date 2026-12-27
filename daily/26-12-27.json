@@ -4,8 +4,47 @@
   "title": "Sunday, Dec 27",
   "dateRange": "December 27, 2026",
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T13:24:27.963Z",
+  "generatedAt": "2026-12-27T18:54:07.379Z",
   "highlights": [
+    {
+      "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
+      "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+      "description": "",
+      "published": "2026-12-27T18:54:00.486Z",
+      "source": "Nikkei Asia",
+      "sourceKey": "nikkei_asia",
+      "priority": 1,
+      "image": null,
+      "baseScore": 17,
+      "relevanceScore": 17,
+      "matchedKeywords": [
+        "nvidia",
+        "huawei",
+        "deepseek",
+        "chip"
+      ],
+      "category": "chips_cloud"
+    },
+    {
+      "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+      "description": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+      "published": "2026-12-27T14:00:00.000Z",
+      "source": "Tom's Hardware",
+      "sourceKey": "tomshardware",
+      "priority": 2,
+      "image": "https://cdn.mos.cms.futurecdn.net/nQbdiAHvToNbJNYqXzUbqa-1920-80.jpg",
+      "baseScore": 13,
+      "relevanceScore": 13,
+      "matchedKeywords": [
+        "nvidia",
+        "chip",
+        "aws",
+        "openai",
+        "ai model"
+      ],
+      "category": "chips_cloud"
+    },
     {
       "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
       "link": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
@@ -88,6 +127,48 @@
       "category": "chips_cloud"
     },
     {
+      "title": "Sam Altman Further Bolsters the Doomsday Prepper Part of His Personal Brand",
+      "link": "https://gizmodo.com/sam-altman-further-bolsters-the-doomsday-prepper-part-of-his-personal-brand-2000856810",
+      "description": "The OpenAI CEO's Napa Valley home is reportedly getting more bunker-y.",
+      "published": "2026-12-27T18:17:46.000Z",
+      "source": "Gizmodo",
+      "sourceKey": "gizmodo",
+      "priority": 2,
+      "image": "https://gizmodo.com/app/uploads/2026/12/prepper-cans-bunker-1280x854.jpg",
+      "baseScore": 9,
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "sam altman",
+        "openai",
+        "ceo"
+      ],
+      "category": "business"
+    },
+    {
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "description": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption appeared first on The Decoder.",
+      "published": "2026-12-27T18:35:03.000Z",
+      "source": "The Decoder",
+      "sourceKey": "thedecoder",
+      "priority": 2,
+      "image": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png",
+      "baseScore": 7,
+      "relevanceScore": 8,
+      "matchedKeywords": [
+        "google",
+        "gemini"
+      ],
+      "category": "ai",
+      "alsoIn": [
+        {
+          "source": "Techmeme",
+          "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
+          "link": "https://www.techmeme.com/261227/p9#a261227p9"
+        }
+      ]
+    },
+    {
       "title": "Jensen Huang lehnt klare Nachfolgeregelung für Nvidia ab",
       "link": "https://www.heise.de/news/Jensen-Huang-lehnt-klare-Nachfolgeregelung-fuer-Nvidia-ab-11572089.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "description": "Ein Krisenstab soll Nvidia bei einem Ausfall von Jensen Huang weiterführen. Eine klare Nachfolgeregelung lehnt CEO Jensen Huang jedoch ab.",
@@ -121,185 +202,49 @@
         "claude"
       ],
       "category": "ai"
-    },
-    {
-      "title": "Claude Opus 5.6 is 'paranoïde over regels' en verwijderde stilletjes data",
-      "link": "https://tweakers.net/nieuws/255960/claude-opus-56-is-paranoide-over-regels-en-verwijderde-stilletjes-data.html",
-      "description": "Claude Opus 5.6 verwijdert onderzoeksdata van wetenschappers zonder dat te melden, zo erkent Anthropic. Dat doet het AI-model omdat het paranoïde is over het volgen van regels. Anthropic probeert dat te fiksen.",
-      "published": "2026-12-27T09:17:00.000Z",
-      "source": "Tweakers",
-      "sourceKey": "tweakers",
-      "priority": 2,
-      "image": null,
-      "baseScore": 8,
-      "relevanceScore": 8,
-      "matchedKeywords": [
-        "claude",
-        "anthropic"
-      ],
-      "category": "ai"
-    },
-    {
-      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-      "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-      "description": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The article OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem appeared first on The Decoder.",
-      "published": "2026-12-27T10:45:24.000Z",
-      "source": "The Decoder",
-      "sourceKey": "thedecoder",
-      "priority": 2,
-      "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
-      "baseScore": 7,
-      "relevanceScore": 7,
-      "matchedKeywords": [
-        "openai"
-      ],
-      "category": "ai"
-    },
-    {
-      "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
-      "description": "MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm AI accelerator that has been tested on FPGAs.",
-      "published": "2026-12-27T12:40:00.000Z",
-      "source": "Tom's Hardware",
-      "sourceKey": "tomshardware",
-      "priority": 2,
-      "image": "https://cdn.mos.cms.futurecdn.net/tLLtFtV8FofFBLJdH48T7g-1920-80.jpg",
-      "baseScore": 6,
-      "relevanceScore": 6,
-      "matchedKeywords": [
-        "nvidia",
-        "ai model",
-        "chip"
-      ],
-      "category": "chips_cloud"
-    },
-    {
-      "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
-      "link": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/",
-      "description": "After holding out on the tech for years, Walmart finally rolled out NFC tap-to-pay support in stores this year and, now, it’s also adding Google Pay support to its Android app (and Apple Pay on iPhone). more…",
-      "published": "2026-12-27T12:00:00.000Z",
-      "source": "9to5Google",
-      "sourceKey": "9to5google",
-      "priority": 2,
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/Google-Pay-Walmart.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "baseScore": 6,
-      "relevanceScore": 6,
-      "matchedKeywords": [
-        "google",
-        "apple"
-      ],
-      "category": "devices"
     }
   ],
   "byCategory": {
-    "ai": [
+    "chips_cloud": [
       {
-        "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
-        "link": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
-        "description": "Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic’s access to and use of their software, AI models and online content, amid a global backlash against the US company’s decision to restrict AI research using Claude. On Tuesday, Ant Group’s AI research team, InclusionAI, applied a new software license to its RefineICL-2 foundation model for tabular data, excluding Anthropic and its affiliates from using the...",
-        "published": "2026-12-27T08:59:17.000Z",
-        "source": "SCMP",
-        "sourceKey": "scmp_tech",
+        "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
+        "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+        "description": "",
+        "published": "2026-12-27T18:54:00.486Z",
+        "source": "Nikkei Asia",
+        "sourceKey": "nikkei_asia",
+        "priority": 1,
+        "image": null,
+        "baseScore": 17,
+        "relevanceScore": 17,
+        "matchedKeywords": [
+          "nvidia",
+          "huawei",
+          "deepseek",
+          "chip"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+        "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+        "description": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+        "published": "2026-12-27T14:00:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
         "priority": 2,
-        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/5ef49e1d-8b0e-4ab3-a245-35bcb7e32fc3_fa6059ed.jpg?itok=88TLq8d3&v=1798361898",
+        "image": "https://cdn.mos.cms.futurecdn.net/nQbdiAHvToNbJNYqXzUbqa-1920-80.jpg",
         "baseScore": 13,
         "relevanceScore": 13,
         "matchedKeywords": [
-          "anthropic",
-          "claude",
-          "ai model",
-          "artificial intelligence",
-          "foundation model"
-        ],
-        "category": "ai"
-      },
-      {
-        "title": "It’s Official. I’m a Widget Guy Now",
-        "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-        "description": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-        "published": "2026-12-27T10:30:00.000Z",
-        "source": "Wired",
-        "sourceKey": "wired",
-        "priority": 2,
-        "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
-        "baseScore": 8,
-        "relevanceScore": 8,
-        "matchedKeywords": [
-          "anthropic",
-          "claude"
-        ],
-        "category": "ai"
-      },
-      {
-        "title": "Claude Opus 5.6 is 'paranoïde over regels' en verwijderde stilletjes data",
-        "link": "https://tweakers.net/nieuws/255960/claude-opus-56-is-paranoide-over-regels-en-verwijderde-stilletjes-data.html",
-        "description": "Claude Opus 5.6 verwijdert onderzoeksdata van wetenschappers zonder dat te melden, zo erkent Anthropic. Dat doet het AI-model omdat het paranoïde is over het volgen van regels. Anthropic probeert dat te fiksen.",
-        "published": "2026-12-27T09:17:00.000Z",
-        "source": "Tweakers",
-        "sourceKey": "tweakers",
-        "priority": 2,
-        "image": null,
-        "baseScore": 8,
-        "relevanceScore": 8,
-        "matchedKeywords": [
-          "claude",
-          "anthropic"
-        ],
-        "category": "ai"
-      },
-      {
-        "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-        "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-        "description": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The article OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem appeared first on The Decoder.",
-        "published": "2026-12-27T10:45:24.000Z",
-        "source": "The Decoder",
-        "sourceKey": "thedecoder",
-        "priority": 2,
-        "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
-        "baseScore": 7,
-        "relevanceScore": 7,
-        "matchedKeywords": [
-          "openai"
-        ],
-        "category": "ai"
-      },
-      {
-        "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release",
-        "link": "https://www.techmeme.com/261227/p6#a261227p6",
-        "description": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release — Puzzle games created by A.I. researcher François Chollet, collectively called ARC-AGI-3, designed to test the problem-solving skills of A.I. agents.",
-        "published": "2026-12-27T07:01:41.000Z",
-        "source": "Techmeme",
-        "sourceKey": "techmeme",
-        "priority": 1,
-        "image": "http://www.techmeme.com/261227/i6.jpg",
-        "via": "New York Times",
-        "baseScore": 5,
-        "relevanceScore": 5,
-        "matchedKeywords": [
-          "agi",
+          "nvidia",
+          "chip",
+          "aws",
+          "openai",
           "ai model"
         ],
-        "category": "ai"
+        "category": "chips_cloud"
       },
-      {
-        "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
-        "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-        "description": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on Pangram (or worse, its percentage scores) to determine whether someone used AI need to rethink that approach. The article Pangram's AI detector isn't nearly as trustworthy as some pe",
-        "published": "2026-12-27T09:50:42.000Z",
-        "source": "The Decoder",
-        "sourceKey": "thedecoder",
-        "priority": 2,
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
-        "baseScore": 5,
-        "relevanceScore": 5,
-        "matchedKeywords": [
-          "apple",
-          "chatgpt"
-        ],
-        "category": "ai"
-      }
-    ],
-    "chips_cloud": [
       {
         "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
         "link": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
@@ -415,6 +360,23 @@
         "category": "chips_cloud"
       },
       {
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "description": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 216 # Comments: 139",
+        "published": "2026-12-27T13:29:24.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "nvidia",
+          "chip"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement — now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs",
         "link": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
         "description": "WinPOPBit 1.1 patches Windows 11 to boot on AMD’s Athlon 64 and Intel’s Core 2 Duo by emulating CPU instructions they lack.",
@@ -448,6 +410,243 @@
           "data center"
         ],
         "category": "chips_cloud"
+      },
+      {
+        "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7",
+        "link": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
+        "description": "A Geekbench 7 submission shows Sony's console running Windows 11, with its AMD GPU delivering a Vulkan score just shy of the RTX 4060's average.",
+        "published": "2026-12-27T14:20:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/QJ7BGnw9aPPtrYmWgRFpK7-1920-80.jpg",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "amd",
+          "gpu"
+        ],
+        "category": "chips_cloud"
+      }
+    ],
+    "ai": [
+      {
+        "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
+        "link": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+        "description": "Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic’s access to and use of their software, AI models and online content, amid a global backlash against the US company’s decision to restrict AI research using Claude. On Tuesday, Ant Group’s AI research team, InclusionAI, applied a new software license to its RefineICL-2 foundation model for tabular data, excluding Anthropic and its affiliates from using the...",
+        "published": "2026-12-27T08:59:17.000Z",
+        "source": "SCMP",
+        "sourceKey": "scmp_tech",
+        "priority": 2,
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/5ef49e1d-8b0e-4ab3-a245-35bcb7e32fc3_fa6059ed.jpg?itok=88TLq8d3&v=1798361898",
+        "baseScore": 13,
+        "relevanceScore": 13,
+        "matchedKeywords": [
+          "anthropic",
+          "claude",
+          "ai model",
+          "artificial intelligence",
+          "foundation model"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+        "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+        "description": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption appeared first on The Decoder.",
+        "published": "2026-12-27T18:35:03.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png",
+        "baseScore": 7,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "google",
+          "gemini"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "Techmeme",
+            "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
+            "link": "https://www.techmeme.com/261227/p9#a261227p9"
+          }
+        ]
+      },
+      {
+        "title": "It’s Official. I’m a Widget Guy Now",
+        "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+        "description": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+        "published": "2026-12-27T10:30:00.000Z",
+        "source": "Wired",
+        "sourceKey": "wired",
+        "priority": 2,
+        "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "anthropic",
+          "claude"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Claude Opus 5.6 is 'paranoïde over regels' en verwijderde stilletjes data",
+        "link": "https://tweakers.net/nieuws/255960/claude-opus-56-is-paranoide-over-regels-en-verwijderde-stilletjes-data.html",
+        "description": "Claude Opus 5.6 verwijdert onderzoeksdata van wetenschappers zonder dat te melden, zo erkent Anthropic. Dat doet het AI-model omdat het paranoïde is over het volgen van regels. Anthropic probeert dat te fiksen.",
+        "published": "2026-12-27T09:17:00.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
+        "priority": 2,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "claude",
+          "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+        "link": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+        "description": "On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). more…",
+        "published": "2026-12-27T18:35:44.000Z",
+        "source": "9to5Google",
+        "sourceKey": "9to5google",
+        "priority": 2,
+        "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/gemini-logo.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "google",
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+        "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+        "description": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions. The article AI models think GPT-6.2 Astra is hilarious, humans don't appeared first on The Decoder.",
+        "published": "2026-12-27T15:09:44.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_networks_humor.png",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "ai model",
+          "claude",
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+        "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+        "description": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The article OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem appeared first on The Decoder.",
+        "published": "2026-12-27T10:45:24.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
+        "link": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
+        "description": "Would you rather have a nice chatbot or an accurate one?",
+        "published": "2026-12-27T16:15:00.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/claude-may-seem-a-little-meaner-than-chatgpt-but-its-for-your-own-good/l-intro-1797455940.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "chatgpt",
+          "claude"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release",
+        "link": "https://www.techmeme.com/261227/p6#a261227p6",
+        "description": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release — Puzzle games created by A.I. researcher François Chollet, collectively called ARC-AGI-3, designed to test the problem-solving skills of A.I. agents.",
+        "published": "2026-12-27T07:01:41.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261227/i6.jpg",
+        "via": "New York Times",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "agi",
+          "ai model"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+        "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+        "description": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on Pangram (or worse, its percentage scores) to determine whether someone used AI need to rethink that approach. The article Pangram's AI detector isn't nearly as trustworthy as some pe",
+        "published": "2026-12-27T09:50:42.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "apple",
+          "chatgpt"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+        "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+        "description": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it. The article \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with",
+        "published": "2026-12-27T14:19:17.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/poisonless_poisoning.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "ai model",
+          "llama"
+        ],
+        "category": "ai"
+      }
+    ],
+    "business": [
+      {
+        "title": "Sam Altman Further Bolsters the Doomsday Prepper Part of His Personal Brand",
+        "link": "https://gizmodo.com/sam-altman-further-bolsters-the-doomsday-prepper-part-of-his-personal-brand-2000856810",
+        "description": "The OpenAI CEO's Napa Valley home is reportedly getting more bunker-y.",
+        "published": "2026-12-27T18:17:46.000Z",
+        "source": "Gizmodo",
+        "sourceKey": "gizmodo",
+        "priority": 2,
+        "image": "https://gizmodo.com/app/uploads/2026/12/prepper-cans-bunker-1280x854.jpg",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "sam altman",
+          "openai",
+          "ceo"
+        ],
+        "category": "business"
       }
     ],
     "devices": [
@@ -484,6 +683,57 @@
           "apple"
         ],
         "category": "devices"
+      },
+      {
+        "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
+        "link": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
+        "description": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in. more…",
+        "published": "2026-12-27T15:30:32.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-daruma-wallpapers-iphone-macbook.png?w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "2026 Winners and losers: Samsung",
+        "link": "https://www.gsmarena.com/2026_winners_and_losers_samsung-news-75967.php",
+        "description": "2026 was a tough year in the smartphone world. Squeezed by the skyrocketing memory prices, brands limited their R&D budgets and focused on refining existing technologies like batteries, displays and cameras, instead of delivering more groundbreaking innovations. Looking at Samsung it had a few hits and misses along the way, so let's check them out. Winner: Galaxy Z Fold8 One of the few new things we got to experience this year is the new widescreen foldable format. Samsung was the first to actua",
+        "published": "2026-12-27T17:01:02.000Z",
+        "source": "GSMArena",
+        "sourceKey": "gsmarena",
+        "priority": 3,
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/winners-and-losers-samsung/-184x111/gsmarena_000.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
+        ],
+        "category": "devices"
+      }
+    ],
+    "regulation": [
+      {
+        "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
+        "description": "Bloomberg’s Davey Alba joins Bloomberg This Weekend to discuss her reporting on how ChatGPT’s memory feature retains sensitive personal information, including details about users’ health and relationships, raising questions about privacy and data security. Speaking with hosts David Gura and Christina Ruffini, Alba examines users’ awareness of data collection and the potential implications for advertising, legal proceedings and unauthorized disclosure. Original filename: 20261227_142608_Bitcoin_R",
+        "published": "2026-12-27T14:52:45.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_markets",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "chatgpt",
+          "bitcoin"
+        ],
+        "category": "regulation"
       }
     ],
     "other": [
@@ -500,6 +750,22 @@
         "relevanceScore": 4,
         "matchedKeywords": [
           "acquire"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+        "link": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+        "description": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+        "published": "2026-12-27T14:28:00.000Z",
+        "source": "The Register",
+        "sourceKey": "theregister",
+        "priority": 2,
+        "image": "https://image.theregister.com/?imageId=254867&width=800",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "microsoft"
         ],
         "category": "other"
       },
@@ -552,25 +818,39 @@
         "category": "other"
       }
     ],
-    "space": [
+    "ev_autonomous": [
       {
-        "title": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
-        "link": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
-        "description": "Musk says SpaceX will transfer 2 shares to Trump Accounts claimed after last week's distribution. The post SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says appeared first on TESLARATI.",
-        "published": "2026-12-27T08:23:11.000Z",
-        "source": "Teslarati",
-        "sourceKey": "teslarati",
-        "priority": 3,
-        "image": "https://www.teslarati.com/wp-content/uploads/2026/12/spacex-starship-shares-trump-accounts.jpg",
+        "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+        "link": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
+        "description": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments. more…",
+        "published": "2026-12-27T16:36:40.000Z",
+        "source": "Electrek",
+        "sourceKey": "electrek",
+        "priority": 2,
+        "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/byd_t_MAIN.jpg?quality=82&#038;strip=all&#038;w=1600",
         "baseScore": 4,
         "relevanceScore": 4,
         "matchedKeywords": [
-          "spacex"
+          "byd"
         ],
-        "category": "space"
-      }
-    ],
-    "ev_autonomous": [
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch",
+        "link": "https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/",
+        "description": "A Cybercab owner shows his car driving off to charge while he walks his dog. The post Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch appeared first on TESLARATI.",
+        "published": "2026-12-27T18:39:05.000Z",
+        "source": "Teslarati",
+        "sourceKey": "teslarati",
+        "priority": 3,
+        "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybercab-gold-robotaxi-shared-fleet-earnings.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      },
       {
         "title": "How China’s EVs became an existential threat to the US",
         "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
@@ -604,6 +884,42 @@
         "category": "ev_autonomous"
       }
     ],
+    "crypto": [
+      {
+        "title": "Kryptobörse Coinbase erleidet Cyberangriff",
+        "link": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "description": "Unbekannte haben bei Coinbase Kryptowährung im Wert von vermutlich rund 86 Millionen US-Dollar entwendet.",
+        "published": "2026-12-27T15:49:00.000Z",
+        "source": "heise online",
+        "sourceKey": "heise",
+        "priority": 2,
+        "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/6/2/shutterstock_2283269045-7e1f70dfd0caf83b.jpeg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "coinbase"
+        ],
+        "category": "crypto"
+      }
+    ],
+    "space": [
+      {
+        "title": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
+        "link": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
+        "description": "Musk says SpaceX will transfer 2 shares to Trump Accounts claimed after last week's distribution. The post SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says appeared first on TESLARATI.",
+        "published": "2026-12-27T08:23:11.000Z",
+        "source": "Teslarati",
+        "sourceKey": "teslarati",
+        "priority": 3,
+        "image": "https://www.teslarati.com/wp-content/uploads/2026/12/spacex-starship-shares-trump-accounts.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "spacex"
+        ],
+        "category": "space"
+      }
+    ],
     "robotics": [
       {
         "title": "Kawasaki Heavy Industries' CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware",
@@ -625,5 +941,5 @@
       }
     ]
   },
-  "totalArticles": 24
+  "totalArticles": 41
 }
