@@ -4,7 +4,7 @@
   "title": "Sunday, Dec 27",
   "dateRange": "December 27, 2026",
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T18:54:07.379Z",
+  "generatedAt": "2026-12-27T23:57:53.386Z",
   "highlights": [
     {
       "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
@@ -22,6 +22,24 @@
         "huawei",
         "deepseek",
         "chip"
+      ],
+      "category": "chips_cloud"
+    },
+    {
+      "title": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)",
+      "link": "https://www.techmeme.com/261227/p11#a261227p11",
+      "description": "Financial Times: Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 — The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+      "published": "2026-12-27T20:15:00.000Z",
+      "source": "Techmeme",
+      "sourceKey": "techmeme",
+      "priority": 1,
+      "image": "http://www.techmeme.com/261227/i11.jpg",
+      "baseScore": 13,
+      "relevanceScore": 13,
+      "matchedKeywords": [
+        "meta",
+        "nvidia",
+        "oracle"
       ],
       "category": "chips_cloud"
     },
@@ -64,6 +82,35 @@
         "foundation model"
       ],
       "category": "ai"
+    },
+    {
+      "title": "Google Bars Gemini From Helping Break Encryption",
+      "link": "https://www.theinformation.com/briefings/google-bars-gemini-helping-break-encryption",
+      "description": "Google DeepMind said Sunday it has started rolling out safeguards on its latest Gemini models, Carbon and Neon, meant to stop people from using them to break widely used forms of encryption software. It will also update its prohibited-use policy to explicitly ban using its models to weaken such ...",
+      "published": "2026-12-27T20:40:57.000Z",
+      "source": "The Information",
+      "sourceKey": "theinformation",
+      "priority": 1,
+      "image": null,
+      "baseScore": 8,
+      "relevanceScore": 10,
+      "matchedKeywords": [
+        "google",
+        "gemini"
+      ],
+      "category": "ai",
+      "alsoIn": [
+        {
+          "source": "The Decoder",
+          "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+          "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
+        },
+        {
+          "source": "Techmeme",
+          "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
+          "link": "https://www.techmeme.com/261227/p9#a261227p9"
+        }
+      ]
     },
     {
       "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
@@ -127,6 +174,24 @@
       "category": "chips_cloud"
     },
     {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "published": "2026-12-27T19:32:22.000Z",
+      "source": "TechCrunch",
+      "sourceKey": "techcrunch",
+      "priority": 1,
+      "image": null,
+      "baseScore": 9,
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "google",
+        "gemini",
+        "ai model"
+      ],
+      "category": "ai"
+    },
+    {
       "title": "Sam Altman Further Bolsters the Doomsday Prepper Part of His Personal Brand",
       "link": "https://gizmodo.com/sam-altman-further-bolsters-the-doomsday-prepper-part-of-his-personal-brand-2000856810",
       "description": "The OpenAI CEO's Napa Valley home is reportedly getting more bunker-y.",
@@ -143,65 +208,6 @@
         "ceo"
       ],
       "category": "business"
-    },
-    {
-      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-      "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-      "description": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption appeared first on The Decoder.",
-      "published": "2026-12-27T18:35:03.000Z",
-      "source": "The Decoder",
-      "sourceKey": "thedecoder",
-      "priority": 2,
-      "image": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png",
-      "baseScore": 7,
-      "relevanceScore": 8,
-      "matchedKeywords": [
-        "google",
-        "gemini"
-      ],
-      "category": "ai",
-      "alsoIn": [
-        {
-          "source": "Techmeme",
-          "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
-          "link": "https://www.techmeme.com/261227/p9#a261227p9"
-        }
-      ]
-    },
-    {
-      "title": "Jensen Huang lehnt klare Nachfolgeregelung für Nvidia ab",
-      "link": "https://www.heise.de/news/Jensen-Huang-lehnt-klare-Nachfolgeregelung-fuer-Nvidia-ab-11572089.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "description": "Ein Krisenstab soll Nvidia bei einem Ausfall von Jensen Huang weiterführen. Eine klare Nachfolgeregelung lehnt CEO Jensen Huang jedoch ab.",
-      "published": "2026-12-27T12:57:00.000Z",
-      "source": "heise online",
-      "sourceKey": "heise",
-      "priority": 2,
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/3/1/shutterstock_4255794141-fc7f98f6f5291128.jpeg",
-      "baseScore": 8,
-      "relevanceScore": 8,
-      "matchedKeywords": [
-        "nvidia",
-        "jensen huang",
-        "ceo"
-      ],
-      "category": "chips_cloud"
-    },
-    {
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "description": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-      "published": "2026-12-27T10:30:00.000Z",
-      "source": "Wired",
-      "sourceKey": "wired",
-      "priority": 2,
-      "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
-      "baseScore": 8,
-      "relevanceScore": 8,
-      "matchedKeywords": [
-        "anthropic",
-        "claude"
-      ],
-      "category": "ai"
     }
   ],
   "byCategory": {
@@ -222,6 +228,24 @@
           "huawei",
           "deepseek",
           "chip"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)",
+        "link": "https://www.techmeme.com/261227/p11#a261227p11",
+        "description": "Financial Times: Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 — The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+        "published": "2026-12-27T20:15:00.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261227/i11.jpg",
+        "baseScore": 13,
+        "relevanceScore": 13,
+        "matchedKeywords": [
+          "meta",
+          "nvidia",
+          "oracle"
         ],
         "category": "chips_cloud"
       },
@@ -394,6 +418,22 @@
         "category": "chips_cloud"
       },
       {
+        "title": "Dynatron J25 4U AMD SP7 Cooler Quick Look",
+        "link": "https://www.servethehome.com/dynatron-j25-4u-amd-sp7-cooler-quick-look/",
+        "description": "Today we are looking at Dynatron's towering 4U J25 cooler for socket SP7 processors. The sizeable cooler is able to remove up to 600 Watts of heat, allowing it handle AMD's most powerful Venice processors The post Dynatron J25 4U AMD SP7 Cooler Quick Look appeared first on ServeTheHome.",
+        "published": "2026-12-27T22:55:06.000Z",
+        "source": "ServeTheHome",
+        "sourceKey": "servethehome",
+        "priority": 3,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "amd"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions",
         "link": "https://www.techmeme.com/261227/p8#a261227p8",
         "description": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions — The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
@@ -451,16 +491,16 @@
         "category": "ai"
       },
       {
-        "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-        "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-        "description": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption appeared first on The Decoder.",
-        "published": "2026-12-27T18:35:03.000Z",
-        "source": "The Decoder",
-        "sourceKey": "thedecoder",
-        "priority": 2,
-        "image": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png",
-        "baseScore": 7,
-        "relevanceScore": 8,
+        "title": "Google Bars Gemini From Helping Break Encryption",
+        "link": "https://www.theinformation.com/briefings/google-bars-gemini-helping-break-encryption",
+        "description": "Google DeepMind said Sunday it has started rolling out safeguards on its latest Gemini models, Carbon and Neon, meant to stop people from using them to break widely used forms of encryption software. It will also update its prohibited-use policy to explicitly ban using its models to weaken such ...",
+        "published": "2026-12-27T20:40:57.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 10,
         "matchedKeywords": [
           "google",
           "gemini"
@@ -468,11 +508,52 @@
         "category": "ai",
         "alsoIn": [
           {
+            "source": "The Decoder",
+            "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+            "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
+          },
+          {
             "source": "Techmeme",
             "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
             "link": "https://www.techmeme.com/261227/p9#a261227p9"
           }
         ]
+      },
+      {
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "published": "2026-12-27T19:32:22.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "google",
+          "gemini",
+          "ai model"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+        "link": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/",
+        "description": "Google LLC today began rolling out new safeguards designed to stop its latest Gemini artificial intelligence models from being used to break widely used cryptography. Covered by the safeguards for now are Gemini 4 Carbon, the flagship model Google released in October, and Gemini 4 Neon, a midtier model that arrived in November. According to […] The post Google rolls out safeguards to stop Gemini from being used to break cryptography appeared first on SiliconANGLE.",
+        "published": "2026-12-27T22:33:17.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/geminicryptographtyprotection.png",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "google",
+          "gemini",
+          "artificial intelligence"
+        ],
+        "category": "ai"
       },
       {
         "title": "It’s Official. I’m a Widget Guy Now",
@@ -505,6 +586,23 @@
         "matchedKeywords": [
           "claude",
           "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google Says It’s Adding Safeguards to Gemini Aimed at Preventing a Cryptography Apocalypse",
+        "link": "https://gizmodo.com/google-says-its-adding-safeguards-to-gemini-aimed-at-preventing-a-cryptography-apocalypse-2000856815",
+        "description": "Neon and Carbon are no longer supposed to be able to \"weaken hardness assumptions underlying cryptography.\"",
+        "published": "2026-12-27T20:21:57.000Z",
+        "source": "Gizmodo",
+        "sourceKey": "gizmodo",
+        "priority": 2,
+        "image": "https://gizmodo.com/app/uploads/2026/11/gemini-logo-1280x853.jpg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "google",
+          "gemini"
         ],
         "category": "ai"
       },
@@ -556,6 +654,41 @@
         "relevanceScore": 7,
         "matchedKeywords": [
           "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories",
+        "link": "https://www.techmeme.com/261227/p14#a261227p14",
+        "description": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories — Mistral AI suffered a “security incident” in November that impacted some of the French artificial intelligence startup's so-called sandboxes, Agence France-Presse reported.",
+        "published": "2026-12-27T23:05:00.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261227/i14.jpg",
+        "via": "Bloomberg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "mistral",
+          "artificial intelligence"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+        "description": "Mistral AI suffered a “security incident” in November that affected some of the French artificial intelligence startup’s so-called sandboxes, the company said.",
+        "published": "2026-12-27T19:46:03.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "mistral",
+          "artificial intelligence"
         ],
         "category": "ai"
       },
@@ -612,6 +745,22 @@
         "category": "ai"
       },
       {
+        "title": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
+        "link": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
+        "description": "The story of a tumultuous year in global markets, from record-breaking IPOs and the capitulation of longtime Treasury bulls to a soldier’s prediction-market windfall.",
+        "published": "2026-12-27T21:00:27.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_markets",
+        "priority": 1,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "ipo"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
         "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
         "description": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it. The article \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with",
@@ -645,6 +794,23 @@
           "sam altman",
           "openai",
           "ceo"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Amazon’s Black Box",
+        "link": "https://www.theinformation.com/articles/amazons-black-box",
+        "description": "Now that Christmas is over, the real bargain hunting can begin. With that in mind, check out Amazon’s stock—and we don’t mean the stuff sold on its website. Amazon shares are currently trading at their lowest level—adjusted for the company’s expected profit growth—since 2008, according to Koyfin data. We know why the stock is cheap—investors are fretting that Amazon won’t make a return on its huge capital spending for new data centers. But if you talk to bulls on Amazon, they like to point out h",
+        "published": "2026-12-27T23:01:20.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "amazon",
+          "data center"
         ],
         "category": "business"
       }
@@ -717,26 +883,30 @@
         "category": "devices"
       }
     ],
-    "regulation": [
+    "other": [
       {
-        "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
-        "description": "Bloomberg’s Davey Alba joins Bloomberg This Weekend to discuss her reporting on how ChatGPT’s memory feature retains sensitive personal information, including details about users’ health and relationships, raising questions about privacy and data security. Speaking with hosts David Gura and Christina Ruffini, Alba examines users’ awareness of data collection and the potential implications for advertising, legal proceedings and unauthorized disclosure. Original filename: 20261227_142608_Bitcoin_R",
-        "published": "2026-12-27T14:52:45.000Z",
-        "source": "Bloomberg",
-        "sourceKey": "bloomberg_markets",
-        "priority": 1,
-        "image": null,
-        "baseScore": 5,
+        "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
+        "link": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
+        "description": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50). You won’t know which of the six designs you bought until you open the box. more…",
+        "published": "2026-12-27T04:47:59.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/daruma-airtag-cases-japan-wide.png?w=1600",
+        "baseScore": 4,
         "relevanceScore": 5,
         "matchedKeywords": [
-          "chatgpt",
-          "bitcoin"
+          "apple"
         ],
-        "category": "regulation"
-      }
-    ],
-    "other": [
+        "category": "other",
+        "alsoIn": [
+          {
+            "source": "MacRumors",
+            "title": "Apple to Sell Limited-Edition AirTag Cases in 'Blind Boxes'",
+            "link": "https://www.macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes/"
+          }
+        ]
+      },
       {
         "title": "Japan's SMFG set to acquire India's Yes Bank",
         "link": "https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank",
@@ -770,18 +940,18 @@
         "category": "other"
       },
       {
-        "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
-        "link": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
-        "description": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50). You won’t know which of the six designs you bought until you open the box. more…",
-        "published": "2026-12-27T04:47:59.000Z",
-        "source": "9to5Mac",
-        "sourceKey": "9to5mac",
+        "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+        "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+        "description": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 219 # Comments: 432",
+        "published": "2026-12-27T03:47:52.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
         "priority": 2,
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/daruma-airtag-cases-japan-wide.png?w=1600",
+        "image": null,
         "baseScore": 4,
         "relevanceScore": 4,
         "matchedKeywords": [
-          "apple"
+          "meta"
         ],
         "category": "other"
       },
@@ -816,6 +986,25 @@
           "fusion"
         ],
         "category": "other"
+      }
+    ],
+    "regulation": [
+      {
+        "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
+        "description": "Bloomberg’s Davey Alba joins Bloomberg This Weekend to discuss her reporting on how ChatGPT’s memory feature retains sensitive personal information, including details about users’ health and relationships, raising questions about privacy and data security. Speaking with hosts David Gura and Christina Ruffini, Alba examines users’ awareness of data collection and the potential implications for advertising, legal proceedings and unauthorized disclosure. Original filename: 20261227_142608_Bitcoin_R",
+        "published": "2026-12-27T14:52:45.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_markets",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "chatgpt",
+          "bitcoin"
+        ],
+        "category": "regulation"
       }
     ],
     "ev_autonomous": [
@@ -941,5 +1130,5 @@
       }
     ]
   },
-  "totalArticles": 41
+  "totalArticles": 51
 }
