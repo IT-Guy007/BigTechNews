@@ -4,7 +4,7 @@
   "title": "Sunday, Dec 27",
   "dateRange": "December 27, 2026",
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T23:57:53.386Z",
+  "generatedAt": "2026-12-28T06:43:10.611Z",
   "highlights": [
     {
       "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
@@ -156,6 +156,23 @@
       "category": "chips_cloud"
     },
     {
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "description": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 227 # Comments: 218",
+      "published": "2026-12-27T23:05:55.000Z",
+      "source": "Hacker News",
+      "sourceKey": "hackernews",
+      "priority": 2,
+      "image": null,
+      "baseScore": 10,
+      "relevanceScore": 10,
+      "matchedKeywords": [
+        "anthropic",
+        "claude"
+      ],
+      "category": "ai"
+    },
+    {
       "title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays — Intel and AMD deals start at $899.99",
       "link": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
       "description": "The best gaming laptop deals available over the holiday season. Nvidia graphics solutions and a choice of AMD or Intel-based CPUs.",
@@ -190,24 +207,6 @@
         "ai model"
       ],
       "category": "ai"
-    },
-    {
-      "title": "Sam Altman Further Bolsters the Doomsday Prepper Part of His Personal Brand",
-      "link": "https://gizmodo.com/sam-altman-further-bolsters-the-doomsday-prepper-part-of-his-personal-brand-2000856810",
-      "description": "The OpenAI CEO's Napa Valley home is reportedly getting more bunker-y.",
-      "published": "2026-12-27T18:17:46.000Z",
-      "source": "Gizmodo",
-      "sourceKey": "gizmodo",
-      "priority": 2,
-      "image": "https://gizmodo.com/app/uploads/2026/12/prepper-cans-bunker-1280x854.jpg",
-      "baseScore": 9,
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "sam altman",
-        "openai",
-        "ceo"
-      ],
-      "category": "business"
     }
   ],
   "byCategory": {
@@ -520,6 +519,23 @@
         ]
       },
       {
+        "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+        "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
+        "description": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 227 # Comments: 218",
+        "published": "2026-12-27T23:05:55.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "anthropic",
+          "claude"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
         "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
         "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
@@ -811,6 +827,22 @@
         "matchedKeywords": [
           "amazon",
           "data center"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
+        "description": "A relatively minor player in the Japan equity deals space is set to become the nation’s second-biggest underwriter of initial public offerings for 2026, beating Wall Street heavyweights like Goldman Sachs Group Inc. and Morgan Stanley, after a tough year for large deals.",
+        "published": "2026-12-27T23:27:04.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_markets",
+        "priority": 1,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "ipo"
         ],
         "category": "business"
       }
@@ -1130,5 +1162,5 @@
       }
     ]
   },
-  "totalArticles": 51
+  "totalArticles": 53
 }
