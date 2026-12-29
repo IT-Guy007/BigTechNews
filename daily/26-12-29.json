@@ -4,8 +4,27 @@
   "title": "Tuesday, Dec 29",
   "dateRange": "December 29, 2026",
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T03:00:00.655Z",
+  "generatedAt": "2026-12-29T12:37:32.166Z",
   "highlights": [
+    {
+      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+      "link": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "description": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trillion target valuation. Like rival Anthropic, OpenAI is under pressure to show how much more it can grow. The article OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO appeared",
+      "published": "2026-12-29T11:00:10.000Z",
+      "source": "The Decoder",
+      "sourceKey": "thedecoder",
+      "priority": 2,
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_logo_large_right.png",
+      "baseScore": 16,
+      "relevanceScore": 16,
+      "matchedKeywords": [
+        "openai",
+        "ipo",
+        "anthropic",
+        "valuation"
+      ],
+      "category": "business"
+    },
     {
       "title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
       "link": "https://www.techmeme.com/261228/p23#a261228p23",
@@ -16,12 +35,108 @@
       "priority": 1,
       "image": "http://www.techmeme.com/261228/i23.jpg",
       "baseScore": 11,
+      "relevanceScore": 12,
+      "matchedKeywords": [
+        "anthropic",
+        "claude"
+      ],
+      "category": "devices",
+      "alsoIn": [
+        {
+          "source": "Hacker News",
+          "title": "Removing a fraud prevention test from Claude",
+          "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+      "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+      "description": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser appeared first on The Decoder.",
+      "published": "2026-12-29T09:35:14.000Z",
+      "source": "The Decoder",
+      "sourceKey": "thedecoder",
+      "priority": 2,
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png",
+      "baseScore": 12,
+      "relevanceScore": 12,
+      "matchedKeywords": [
+        "openai",
+        "apple",
+        "chatgpt"
+      ],
+      "category": "devices"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "description": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications,",
+      "published": "2026-12-29T11:11:29.000Z",
+      "source": "The Verge",
+      "sourceKey": "theverge",
+      "priority": 1,
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "baseScore": 11,
       "relevanceScore": 11,
       "matchedKeywords": [
         "anthropic",
         "claude"
       ],
-      "category": "devices"
+      "category": "ai"
+    },
+    {
+      "title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
+      "link": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+      "description": "Prospective investors in OpenAI Group PBC’s initial public offering are reportedly having second thoughts about the idea amid concerns that its revenue simply doesn’t justify its proposed valuation, according to a report by the Financial Times today. The report suggests that investors worry OpenAI doesn’t have any meaningful path to generating consistent revenue after it […] The post Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan appeared first on SiliconANGLE.",
+      "published": "2026-12-29T03:32:20.000Z",
+      "source": "SiliconANGLE",
+      "sourceKey": "siliconangle",
+      "priority": 2,
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/OpenAI-2-1.png",
+      "baseScore": 11,
+      "relevanceScore": 11,
+      "matchedKeywords": [
+        "openai",
+        "ipo",
+        "valuation"
+      ],
+      "category": "business"
+    },
+    {
+      "title": "Nvidia Faces Continuing Pressure From Skeptical Lawmakers, Leery Investors",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-29/nvidia-faces-continuing-pressure-from-skeptical-lawmakers-leery-investors",
+      "description": "The chipmaker and its CEO Jensen Huang seek stability amid a continuing scandal",
+      "published": "2026-12-29T12:02:01.000Z",
+      "source": "Bloomberg",
+      "sourceKey": "bloomberg_tech",
+      "priority": 1,
+      "image": null,
+      "baseScore": 10,
+      "relevanceScore": 10,
+      "matchedKeywords": [
+        "nvidia",
+        "jensen huang",
+        "chipmaker",
+        "ceo"
+      ],
+      "category": "chips_cloud"
+    },
+    {
+      "title": "'OpenAI werkt aan Spotify-speler in ChatGPT die volledige nummers afspeelt'",
+      "link": "https://tweakers.net/nieuws/255988/openai-werkt-aan-spotify-speler-in-chatgpt-die-volledige-nummers-afspeelt.html",
+      "description": "OpenAI lijkt te werken aan een Spotify-speler die volledige nummers kan afspelen in ChatGPT. Dat meldt de doorgaans betrouwbare apponderzoeker Nima Owji op X. Ook kunnen gebruikers naar verluidt nummers toevoegen aan of verwijderen uit hun favorieten via de chatbot.",
+      "published": "2026-12-29T10:52:41.000Z",
+      "source": "Tweakers",
+      "sourceKey": "tweakers",
+      "priority": 2,
+      "image": null,
+      "baseScore": 10,
+      "relevanceScore": 10,
+      "matchedKeywords": [
+        "openai",
+        "chatgpt"
+      ],
+      "category": "ai"
     },
     {
       "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
@@ -44,124 +159,190 @@
       "category": "business"
     },
     {
-      "title": "Ant Group’s Robotics Arm Raises $840 million",
-      "link": "https://www.theinformation.com/briefings/ant-groups-robotics-arm-raises-840-million",
-      "description": "Robbyant, the robotics arm of Chinese fintech giant Ant Group, raised 6 billion yuan ($840 million) in a fundraising by more than 20 investors, the company said on Tuesday. Founded in 2024, Robbyant has developed a series of foundational models for general-purpose humanoid robots. The series A ...",
-      "published": "2026-12-29T02:00:53.000Z",
-      "source": "The Information",
-      "sourceKey": "theinformation",
-      "priority": 1,
-      "image": null,
-      "baseScore": 6,
-      "relevanceScore": 6,
-      "matchedKeywords": [
-        "humanoid robot",
-        "humanoid",
-        "billion"
-      ],
-      "category": "robotics"
-    },
-    {
-      "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
-      "link": "https://www.techmeme.com/261228/p22#a261228p22",
-      "description": "Financial Times: Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes — Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers",
-      "published": "2026-12-29T00:50:32.000Z",
-      "source": "Techmeme",
-      "sourceKey": "techmeme",
-      "priority": 1,
-      "image": "http://www.techmeme.com/261228/i22.jpg",
-      "baseScore": 5,
-      "relevanceScore": 5,
-      "matchedKeywords": [
-        "amazon"
-      ],
-      "category": "ai"
-    },
-    {
-      "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
-      "link": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
-      "description": "How many ineligible services fit on the head of a pin?",
-      "published": "2026-12-29T01:28:51.000Z",
-      "source": "The Register",
-      "sourceKey": "theregister",
-      "priority": 2,
-      "image": "https://image.theregister.com/?imageId=5318539&width=800",
-      "baseScore": 5,
-      "relevanceScore": 5,
-      "matchedKeywords": [
-        "aws",
-        "gpu"
-      ],
-      "category": "chips_cloud"
-    },
-    {
-      "title": "Ant Unit Robbyant Raises $898 Million for Humanoid Expansion",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion",
-      "description": "Ant Group Co. unit Robbyant has raised about 6 billion yuan ($898 million) for humanoid expansion and develop its foundation models.",
-      "published": "2026-12-29T02:00:00.000Z",
+      "title": "Google Labs Team Tries to Turn Gemini Into Hit AI Products",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products",
+      "description": "Simon Tokumine, a senior product executive at Google, used to send himself emails late at night with reminders and rambling thoughts. They piled up in his inbox, often forgotten.",
+      "published": "2026-12-29T12:00:00.000Z",
       "source": "Bloomberg",
       "sourceKey": "bloomberg_tech",
       "priority": 1,
       "image": null,
-      "baseScore": 4,
-      "relevanceScore": 4,
+      "baseScore": 8,
+      "relevanceScore": 8,
       "matchedKeywords": [
-        "humanoid",
-        "foundation model",
+        "google",
+        "gemini"
+      ],
+      "category": "ai"
+    },
+    {
+      "title": "Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg)",
+      "link": "https://www.techmeme.com/261229/p3#a261229p3",
+      "description": "Bloomberg: Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content — Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round …",
+      "published": "2026-12-29T10:45:02.000Z",
+      "source": "Techmeme",
+      "sourceKey": "techmeme",
+      "priority": 1,
+      "image": "http://www.techmeme.com/261229/i3.jpg",
+      "baseScore": 8,
+      "relevanceScore": 8,
+      "matchedKeywords": [
+        "apple",
+        "valuation",
+        "funding round",
         "billion"
       ],
-      "category": "robotics"
-    },
-    {
-      "title": "What’s new in Android’s December 2026 Google System Updates",
-      "link": "https://9to5google.com/2026/12/28/december-2026-google-system-updates/",
-      "description": "The monthly “Google System Release Notes” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. Some features apply to end users, while others are aimed at developers. more…",
-      "published": "2026-12-29T01:21:00.000Z",
-      "source": "9to5Google",
-      "sourceKey": "9to5google",
-      "priority": 2,
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/01/google-play-services-2.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "baseScore": 4,
-      "relevanceScore": 4,
-      "matchedKeywords": [
-        "google"
-      ],
-      "category": "devices"
-    },
-    {
-      "title": "Samsung's first over-ear headphones and ear-hook earbuds leak in images",
-      "link": "https://www.gsmarena.com/samsungs_first_overear_headphones_and_earhook_earbuds_leak_in_images-news-76085.php",
-      "description": "Samsung is preparing two new audio products, the Galaxy Studio over-ear headphones and the Galaxy Buds Active ear-hook earbuds, and today both have leaked in clear images. They have already received Bluetooth SIG certification earlier this month, and the Buds Active previously surfaced in a One UI 9.5 beta with high-end features in tow. The Galaxy Studio will come in Beige and Black, with large earcups. The headband has chrome accents and a soft, cushion-like material, while the earcups seem to",
-      "published": "2026-12-29T02:21:02.000Z",
-      "source": "GSMArena",
-      "sourceKey": "gsmarena",
-      "priority": 3,
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-studio-galaxy-buds-active-renders-leak/-184x111/gsmarena_000.jpg",
-      "baseScore": 4,
-      "relevanceScore": 4,
-      "matchedKeywords": [
-        "samsung"
-      ],
-      "category": "devices"
-    },
-    {
-      "title": "Samsung ISOCELL HPU brings a nearly 1-inch format to its 200MP sensors",
-      "link": "https://www.gsmarena.com/samsung_isocell_hpu_brings_a_nearly_1inch_format_to_its_200mp_sensors-news-76087.php",
-      "description": "Samsung has unveiled the ISOCELL HPU, its largest mobile image sensor yet. It is a 200MP sensor in a 1/1.1-inch optical format, up from the 1/1.3-inch format of the ISOCELL HPC it introduced in August, and its individual pixels grow from 0.6µm to 0.7µm in the process. The HPU builds on the DeepPix technology that debuted in the HPC, with a larger photodiode area per pixel. Full well capacity rises to up to 180,000 electrons, a 12.5% increase over the HPC's 160,000, which should help prevent pixe",
-      "published": "2026-12-29T00:23:01.000Z",
-      "source": "GSMArena",
-      "sourceKey": "gsmarena",
-      "priority": 3,
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-unveils-isocell-hpu/-184x111/gsmarena_000.jpg",
-      "baseScore": 4,
-      "relevanceScore": 4,
-      "matchedKeywords": [
-        "samsung"
-      ],
-      "category": "devices"
+      "category": "business"
     }
   ],
   "byCategory": {
+    "business": [
+      {
+        "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+        "link": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+        "description": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trillion target valuation. Like rival Anthropic, OpenAI is under pressure to show how much more it can grow. The article OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO appeared",
+        "published": "2026-12-29T11:00:10.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_logo_large_right.png",
+        "baseScore": 16,
+        "relevanceScore": 16,
+        "matchedKeywords": [
+          "openai",
+          "ipo",
+          "anthropic",
+          "valuation"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
+        "link": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+        "description": "Prospective investors in OpenAI Group PBC’s initial public offering are reportedly having second thoughts about the idea amid concerns that its revenue simply doesn’t justify its proposed valuation, according to a report by the Financial Times today. The report suggests that investors worry OpenAI doesn’t have any meaningful path to generating consistent revenue after it […] The post Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan appeared first on SiliconANGLE.",
+        "published": "2026-12-29T03:32:20.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/OpenAI-2-1.png",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "openai",
+          "ipo",
+          "valuation"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
+        "description": "Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can generate revenue.",
+        "published": "2026-12-29T01:26:23.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "apple",
+          "billion",
+          "artificial intelligence",
+          "valuation",
+          "funding round"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg)",
+        "link": "https://www.techmeme.com/261229/p3#a261229p3",
+        "description": "Bloomberg: Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content — Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round …",
+        "published": "2026-12-29T10:45:02.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261229/i3.jpg",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "apple",
+          "valuation",
+          "funding round",
+          "billion"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Alwaleed Firm Sells $2 Billion of Stocks Including Citi, Meta",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
+        "description": "Saudi Prince Alwaleed bin Talal’s Kingdom Holding Co. raised $2 billion by paring its stakes in global firms, reshaping its portfolio as the Gulf nation pushes for more domestic investment.",
+        "published": "2026-12-29T05:24:21.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_markets",
+        "priority": 1,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "meta",
+          "billion"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "The top 10 astronomical discoveries of 2026",
+        "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+        "description": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
+        "published": "2026-12-29T11:00:00.000Z",
+        "source": "Space.com",
+        "sourceKey": "spacecom",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "merger",
+          "billion"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Why Hong Kong’s IPO market thrived in 2026 even as the Hang Seng Index tumbled",
+        "link": "https://www.scmp.com/business/banking-finance/article/3379556/why-hong-kongs-ipo-market-thrived-2026-even-hang-seng-index-tumbled",
+        "description": "Hong Kong finished 2026 in second place in global initial public offering (IPO) rankings despite posting its largest fundraising haul since 2010, underscoring how a flood of mainland “A+H” deals was overshadowed by jumbo Wall Street listings. A total of 132 companies raised US$51.8 billion on the Hong Kong stock exchange’s main board in 2026, up 38.5 per cent from a year earlier, according to full-year data from LSEG Data & Analytics. Two additional companies listed on the second board, GEM,...",
+        "published": "2026-12-29T05:47:26.000Z",
+        "source": "SCMP",
+        "sourceKey": "scmp_tech",
+        "priority": 2,
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/3c4d0a56-3a6a-42a6-ba6a-7cf3af2eb866_7f3c389a.jpg?itok=ouCgW0xs&v=1798449095",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "ipo",
+          "billion"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
+        "link": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+        "description": "Robbyant, the embodied artificial intelligence firm spun out of Chinese fintech giant Ant Group, has closed a 6 billion yuan (US$896.2 million) maiden funding round, capitalising on strong investor appetite for the software powering China’s fast-growing robotics sector. The round drew backing from more than 20 strategic and financial investors, the Shanghai-based start-up said on Tuesday. It said the fresh capital would go primarily towards further developing its embodied-native foundation...",
+        "published": "2026-12-29T05:01:11.000Z",
+        "source": "SCMP",
+        "sourceKey": "scmp_tech",
+        "priority": 2,
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/01230fb7-6b10-4c0b-b919-2d2ea2e9bb14_70f262a3.jpg?itok=aHj_fcei&v=1798520170",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "funding round",
+          "artificial intelligence",
+          "billion"
+        ],
+        "category": "business"
+      }
+    ],
     "devices": [
       {
         "title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
@@ -173,10 +354,166 @@
         "priority": 1,
         "image": "http://www.techmeme.com/261228/i23.jpg",
         "baseScore": 11,
-        "relevanceScore": 11,
+        "relevanceScore": 12,
         "matchedKeywords": [
           "anthropic",
           "claude"
+        ],
+        "category": "devices",
+        "alsoIn": [
+          {
+            "source": "Hacker News",
+            "title": "Removing a fraud prevention test from Claude",
+            "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+          }
+        ]
+      },
+      {
+        "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+        "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+        "description": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser appeared first on The Decoder.",
+        "published": "2026-12-29T09:35:14.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png",
+        "baseScore": 12,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "openai",
+          "apple",
+          "chatgpt"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "OpenAI’s Codex Cloud adds support for live app previews on iPhones and iPads",
+        "link": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/",
+        "description": "OpenAI Group PBC said today it has added live iPhone and iPad application previews to its coding tool Codex Cloud. As a result, users can now describe an app they want to build to ChatGPT on their iPhone, take it for a spin and request edits, all without touching a Mac computer. The announcement builds […] The post OpenAI’s Codex Cloud adds support for live app previews on iPhones and iPads appeared first on SiliconANGLE.",
+        "published": "2026-12-29T04:10:16.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-29-11-09-49.png",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "openai",
+          "chatgpt"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Samsung Galaxy A18 5G certifications point to satellite support in more markets",
+        "link": "https://www.gsmarena.com/samsung_galaxy_a18_5g_certifications_point_to_satellite_support_in_more_markets-news-76086.php",
+        "description": "Samsung's Galaxy A18 5G is still unannounced, but it keeps collecting certifications, and today a new round of listings has revealed more about its connectivity. The phone has surfaced in Canada's ISED database and at the Global Certification Forum (GCF), with support for 5G, Bluetooth, NFC, and satellite connectivity confirmed, while the Wi-Fi generation is unclear, listed as Wi-Fi 5 with Wi-Fi 6E also mentioned. Both the international model (SM-A186B) and the US variant (SM-A186U) have already",
+        "published": "2026-12-29T06:17:02.000Z",
+        "source": "GSMArena",
+        "sourceKey": "gsmarena",
+        "priority": 3,
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-a18-5g-new-certification/-184x111/gsmarena_000.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "samsung",
+          "satellite"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "vivo Pad FE shows up in the Google Play Console revealing its main specs",
+        "link": "https://www.gsmarena.com/vivo_pad_fe_shows_up_in_the_google_play_console_revealing_its_main_specs-news-76088.php",
+        "description": "vivo's tablets have so far mostly stayed in China, but the unannounced Pad FE looks set to change that in the near future. After turning up in several certification databases, it has now appeared in the Google Play Console, which reveals some of its key specs along with the image you can see below. The tablet carries the model number VP2601 and runs on the Unisoc T7300 chipset, a 6nm part with two Cortex-A78 cores at 2.2GHz, six Cortex-A55 cores at 2.0GHz, and a Mali-G57 GPU. It has 4GB of RAM,",
+        "published": "2026-12-29T04:11:02.000Z",
+        "source": "GSMArena",
+        "sourceKey": "gsmarena",
+        "priority": 3,
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-pad-fe-google-play-console/-184x111/gsmarena_000.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "google",
+          "gpu"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
+        "link": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
+        "description": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
+        "published": "2026-12-29T12:00:00.000Z",
+        "source": "Wired",
+        "sourceKey": "wired",
+        "priority": 2,
+        "image": "https://media.wired.com/photos/6b29df202a790a34c5aeff87/master/pass/IMG_3967.JPG",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "dell"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Android’s storage notifications can now double as a checkout for Google One upgrades",
+        "link": "https://www.androidauthority.com/google-one-storage-upgrade-android-notifications-3750575/",
+        "description": "Paying for more Google storage just got easier.",
+        "published": "2026-12-29T10:24:32.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/08/google-one-storage-manager-on-a-smartphone-screen-scaled.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Samsung’s Tips app shows off One UI 9.5’s text copying and one-tap framing tools before they work",
+        "link": "https://www.androidauthority.com/samsung-tips-one-ui-9-5-text-copying-one-tap-framing-3750543/",
+        "description": "We spotted both tools in One UI 9.5 code last month, and they still look tied to the Galaxy S27.",
+        "published": "2026-12-29T08:38:44.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/05/Samsung-Galaxy-S26-Ultra-with-S-Pen-out-in-hand.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Samsung’s ‘Origin’ Android laptops could feature a dedicated Bixby button",
+        "link": "https://www.androidauthority.com/samsung-android-laptops-bixby-key-3750503/",
+        "description": "Remember the Galaxy S8's Bixby button?",
+        "published": "2026-12-29T06:49:29.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/01/Samsung-Galaxy-Book-6-Ultra-6-of-7.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Samsung update policy: Every Galaxy device and how many Android updates it gets",
+        "link": "https://www.androidauthority.com/samsung-android-updates-tracker-1148888/",
+        "description": "Samsung now promises up to seven years of Android updates, but not every Galaxy gets the same deal.",
+        "published": "2026-12-29T04:20:09.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/Samsung-Galaxy-S26-Ultras-camera-module-zoomed-in.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
         ],
         "category": "devices"
       },
@@ -227,28 +564,447 @@
           "samsung"
         ],
         "category": "devices"
+      },
+      {
+        "title": "One-box telecoms a breakthrough for researchers with a mountain to climb",
+        "link": "https://www.scmp.com/native/tech/topics/technological-game-changers/article/3379059/one-box-telecoms-breakthrough-researchers-mountain-climb",
+        "description": "Jing Yan has worked in outdoor exploration for almost 15 years. In the past, while working in the Pan-Himalayan region, even at a base camp 3,800 metres up, her team’s mobile phones had no signal, leaving handheld radios as their only means of communication. Today, the botanical researcher can venture to altitudes of up to 6,000 metres and contact her professor in real time. “I feel I’m their eyes, and their hands [are] reaching out to the plants themselves,” she says. Her experience is one of..",
+        "published": "2026-12-29T03:00:09.000Z",
+        "source": "SCMP",
+        "sourceKey": "scmp_tech",
+        "priority": 2,
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/6e2d9b83-4de5-4261-91e5-7c3bee7da688_3a7e35b6.jpg?itok=0Rh_hYeK&v=1797993514",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "breakthrough"
+        ],
+        "category": "devices"
       }
     ],
-    "business": [
+    "ai": [
       {
-        "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
-        "description": "Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can generate revenue.",
-        "published": "2026-12-29T01:26:23.000Z",
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "description": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications,",
+        "published": "2026-12-29T11:11:29.000Z",
+        "source": "The Verge",
+        "sourceKey": "theverge",
+        "priority": 1,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "anthropic",
+          "claude"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "'OpenAI werkt aan Spotify-speler in ChatGPT die volledige nummers afspeelt'",
+        "link": "https://tweakers.net/nieuws/255988/openai-werkt-aan-spotify-speler-in-chatgpt-die-volledige-nummers-afspeelt.html",
+        "description": "OpenAI lijkt te werken aan een Spotify-speler die volledige nummers kan afspelen in ChatGPT. Dat meldt de doorgaans betrouwbare apponderzoeker Nima Owji op X. Ook kunnen gebruikers naar verluidt nummers toevoegen aan of verwijderen uit hun favorieten via de chatbot.",
+        "published": "2026-12-29T10:52:41.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
+        "priority": 2,
+        "image": null,
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "openai",
+          "chatgpt"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google Labs Team Tries to Turn Gemini Into Hit AI Products",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products",
+        "description": "Simon Tokumine, a senior product executive at Google, used to send himself emails late at night with reminders and rambling thoughts. They piled up in his inbox, often forgotten.",
+        "published": "2026-12-29T12:00:00.000Z",
         "source": "Bloomberg",
         "sourceKey": "bloomberg_tech",
         "priority": 1,
         "image": null,
-        "baseScore": 9,
-        "relevanceScore": 9,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "google",
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Four predictions for cybersecurity in 2027",
+        "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+        "description": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
+        "published": "2026-12-29T10:00:00.000Z",
+        "source": "MIT Technology Review",
+        "sourceKey": "techreview",
+        "priority": 1,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "microsoft",
+          "apple",
+          "amazon"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
+        "link": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
+        "description": "Google is responding to the government's warnings around AI and cybersecurity.",
+        "published": "2026-12-29T10:06:37.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/l-intro-1798538492.jpg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "google",
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
+        "link": "https://www.techmeme.com/261228/p22#a261228p22",
+        "description": "Financial Times: Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes — Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers",
+        "published": "2026-12-29T00:50:32.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261228/i22.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "amazon"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+        "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+        "description": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate. The article AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest appeared firs",
+        "published": "2026-12-29T10:16:13.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/smat-01-hero.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "microsoft",
+          "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Amazon's Health AI points out potential security flaws in its own code",
+        "link": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+        "description": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon's Health AI points out potential security flaws in its own code appeared first on The Decoder.",
+        "published": "2026-12-29T10:01:39.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "amazon"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "China's Moore Threads unveil new chips for AI model training",
+        "link": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training",
+        "description": "",
+        "published": "2026-12-29T12:37:25.515Z",
+        "source": "Nikkei Asia",
+        "sourceKey": "nikkei_asia",
+        "priority": 1,
+        "image": null,
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "ai model",
+          "chip"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+        "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+        "description": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+        "published": "2026-12-29T12:03:33.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_top",
+        "priority": 1,
+        "image": null,
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "nvidia"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "heise-Angebot: iX-Workshop: Effizienter programmieren mit Claude Code",
+        "link": "https://www.heise.de/news/iX-Workshop-Effizienter-programmieren-mit-Claude-Code-11550483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "description": "Erfahren Sie, wie Sie Ihre Entwicklungsaufgaben mit Claude Code autonom bearbeiten lassen und Ihre Workflows mit KI-Agenten spürbar beschleunigen können.",
+        "published": "2026-12-29T07:00:00.000Z",
+        "source": "heise online",
+        "sourceKey": "heise",
+        "priority": 2,
+        "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/4/2/8/Hands-on-Claude-Code_ticker_1920x1080-61c759c53ec186c9.png",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "claude"
+        ],
+        "category": "ai"
+      }
+    ],
+    "chips_cloud": [
+      {
+        "title": "Nvidia Faces Continuing Pressure From Skeptical Lawmakers, Leery Investors",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-29/nvidia-faces-continuing-pressure-from-skeptical-lawmakers-leery-investors",
+        "description": "The chipmaker and its CEO Jensen Huang seek stability amid a continuing scandal",
+        "published": "2026-12-29T12:02:01.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "nvidia",
+          "jensen huang",
+          "chipmaker",
+          "ceo"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+        "link": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+        "description": "Chinese graphics processing unit (GPU) maker Moore Threads Technology has unveiled a next-generation AI chip and a “supernode” system designed to train massive 10-trillion-parameter models, in a move that could intensify Beijing’s push to develop domestic alternatives to Nvidia hardware. Speaking at the company’s annual developer conference in Beijing on Tuesday, founder and CEO Zhang Jianzhong said the domestically manufactured MTT S6000 tripled the AI computing power of its predecessor, the...",
+        "published": "2026-12-29T11:30:25.000Z",
+        "source": "SCMP",
+        "sourceKey": "scmp_tech",
+        "priority": 2,
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/7594b3f5-237b-491c-a939-6d54568bc2f5_2b6409a9.jpg?itok=DlvIrN4-&v=1798543819",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "chip",
+          "nvidia",
+          "gpu",
+          "ceo"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Save $700 on Apple's Mac Studio, now $1,799 today only",
+        "link": "https://appleinsider.com/articles/26/12/29/save-700-on-apples-mac-studio-now-1799-today-only?utm_source=rss",
+        "description": "B&H has slashed $700 off Apple's M4 Max Mac Studio today only during its year-end Deal Zone savings event. Save $700 on Apple's M4 Max Mac Studio today only. The $1,799 blowout price applies to Apple's last-gen M4 Max Mac Studio that has a 14-core CPU and 32-core GPU. The desktop also has 36GB of unified memory and a 512GB SSD. Buy M4 Max Mac Studio for $1,799 Continue Reading on AppleInsider | Discuss on our Forums",
+        "published": "2026-12-29T06:18:22.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70417-148473-mac-studio-1799-deal-zone-xl.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
         "matchedKeywords": [
           "apple",
-          "billion",
-          "artificial intelligence",
-          "valuation",
-          "funding round"
+          "gpu"
         ],
-        "category": "business"
+        "category": "chips_cloud"
+      },
+      {
+        "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+        "link": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+        "description": "How many ineligible services fit on the head of a pin?",
+        "published": "2026-12-29T01:28:51.000Z",
+        "source": "The Register",
+        "sourceKey": "theregister",
+        "priority": 2,
+        "image": "https://image.theregister.com/?imageId=5318539&width=800",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "aws",
+          "gpu"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU — experimental gpucc hits 61x in SQLite, with major performance catches",
+        "link": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries",
+        "description": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Epyc 7H12 CPU, though the resulting binary runs up to 7.2x slower than expected right now.",
+        "published": "2026-12-29T11:00:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/bAAtL2X2d7JgUYb84AsgQM-1920-80.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "amd"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "SK hynix Starts Mass Production of 8-High HBM4E",
+        "link": "https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e/",
+        "description": "SK hynix says that it has completed its HBM4E development and is in mass production of its 8-high HBM4E 32GB stacks The post SK hynix Starts Mass Production of 8-High HBM4E appeared first on ServeTheHome.",
+        "published": "2026-12-29T03:48:57.000Z",
+        "source": "ServeTheHome",
+        "sourceKey": "servethehome",
+        "priority": 3,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "sk hynix"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+        "link": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+        "description": "The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips.",
+        "published": "2026-12-29T02:51:38.000Z",
+        "source": "Engadget",
+        "sourceKey": "engadget",
+        "priority": 2,
+        "image": "https://www.engadget.com/img/gallery/pentagon-removes-chinese-ram-manufacturer-cxmt-from-its-blacklist/l-intro-1798512395.jpg",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "apple",
+          "chip"
+        ],
+        "category": "chips_cloud"
+      }
+    ],
+    "other": [
+      {
+        "title": "Windows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS",
+        "link": "https://www.techmeme.com/261229/p2#a261229p2",
+        "description": "Windows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS — More than 34 years after its launch, Microsoft's original Windows 3.1 source code has surfaced on the Internet Archive inside an old IBM OS/2 CD dump.",
+        "published": "2026-12-29T09:40:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261229/i2.jpg",
+        "via": "Notebookcheck",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "microsoft",
+          "ibm"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Why Scientists See Promise for Alzheimer’s Breakthroughs After Years of Failures",
+        "link": "https://www.wsj.com/health/pharma/why-scientists-see-promise-for-alzheimers-breakthroughs-after-years-of-failures-d618cd16?mod=rss_Technology",
+        "description": "Researchers are pushing ahead with a new suite of treatments that target different aspects of the disease.",
+        "published": "2026-12-29T11:00:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-05125779",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "breakthrough"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Meta-Brillen: Forscher kritisiert niederländisches Verkaufsverbot",
+        "link": "https://www.heise.de/news/Meta-Brillen-Forscher-kritisiert-niederlaendisches-Verkaufsverbot-11572963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "description": "Ein Smart-Glasses-Forscher hält die Risikobewertung des Amsterdamer Gerichts zu Metas Kamerabrillen für unzureichend belegt und warnt vor weiten Verboten.",
+        "published": "2026-12-29T12:06:00.000Z",
+        "source": "heise online",
+        "sourceKey": "heise",
+        "priority": 2,
+        "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/7/6/8/shutterstock_2397215569-7b8dcf5e6fb89ba5.jpeg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "meta"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Apple HomeView's Ethernet Wall Mount Set to Launch on January 15",
+        "link": "https://www.macrumors.com/2026/12/29/homeview-ethernet-wall-mount-to-launch-january-15/",
+        "description": "Schneider Electric now lists January 15, 2027 as the U.S. launch date for its Power over Ethernet (PoE) wall mount for Apple's HomeView. Developed in collaboration with Apple, the mount uses a single Ethernet cable to provide both 20W of power and a wired network connection, eliminating the need for Wi-Fi or a nearby power outlet. without a mount or power adapter. Apple already lists Schneider's accessory on its online store for $129.95, but does not specify a shipping date. Related Roundup: App",
+        "published": "2026-12-29T12:05:29.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2026/12/apple-homeview-ethernet-wall-mount.png",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "2027: Welche Produkte Apple im kommenden Jahr plant",
+        "link": "https://www.heise.de/news/2027-Welche-Produkte-Apple-im-kommenden-Jahr-plant-11570637.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "description": "Das Jahr endet – Zeit, einen Blick in die Zukunft zu wagen: Im kommenden Jahr hat Apple eine Menge auf dem Zettel. Los geht es vermutlich schon im Frühjahr.",
+        "published": "2026-12-29T09:38:00.000Z",
+        "source": "heise online",
+        "sourceKey": "heise",
+        "priority": 2,
+        "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/6/0/5/videoframe_254703-24e3b25948dd031d.png",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other"
+      },
+      {
+        "title": ".Adv - Hoe Huawei de LUNA2000-S1-thuisbatterij beveiligt én laat testen",
+        "link": "https://tweakers.net/plan/4960/hoe-huawei-de-luna2000-s1-thuisbatterij-beveiligt-en-laat-testen.html",
+        "description": "De salderingsregeling stopt op 1 januari 2027. Voor huishoudens die daarom zonnestroom willen opslaan, is het ook van belang hoe een batterij reageert als een cel oververhit raakt.",
+        "published": "2026-12-29T07:00:00.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
+        "priority": 2,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "huawei"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "The movies we couldn’t stop talking about in 2026",
+        "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+        "description": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show up in droves for less expected, often more challenging stuff. You Can See Everything, a two-and-a-half-hour meta documentary, broke $100 million at the box office. Two 20-something directors, Obsession's Curry Barker (27)",
+        "published": "2026-12-29T12:00:00.000Z",
+        "source": "The Verge",
+        "sourceKey": "theverge",
+        "priority": 1,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "meta"
+        ],
+        "category": "other"
       }
     ],
     "robotics": [
@@ -266,6 +1022,26 @@
         "matchedKeywords": [
           "humanoid robot",
           "humanoid",
+          "billion"
+        ],
+        "category": "robotics"
+      },
+      {
+        "title": "Robbyant, a Chinese humanoid robotics startup founded by Ant Group in 2024, raised an ~$840M Series A, sources say at a ~$3B valuation, to develop AI models",
+        "link": "https://www.techmeme.com/261228/p24#a261228p24",
+        "description": "Robbyant, a Chinese humanoid robotics startup founded by Ant Group in 2024, raised an ~$840M Series A, sources say at a ~$3B valuation, to develop AI models — Chinese AI company Robbyant, founded by fintech firm Ant Group, said on Tuesday it raised 6 billion yuan ($840 million) in a Series A financing.",
+        "published": "2026-12-29T03:45:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261228/i24.jpg",
+        "via": "Reuters",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "ai model",
+          "humanoid",
+          "valuation",
           "billion"
         ],
         "category": "robotics"
@@ -289,43 +1065,92 @@
         "category": "robotics"
       }
     ],
-    "ai": [
+    "regulation": [
       {
-        "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
-        "link": "https://www.techmeme.com/261228/p22#a261228p22",
-        "description": "Financial Times: Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes — Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers",
-        "published": "2026-12-29T00:50:32.000Z",
-        "source": "Techmeme",
-        "sourceKey": "techmeme",
-        "priority": 1,
-        "image": "http://www.techmeme.com/261228/i22.jpg",
-        "baseScore": 5,
-        "relevanceScore": 5,
+        "title": "Apple and Epic Have Until Tomorrow to Submit 50 Documents to Judge",
+        "link": "https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/",
+        "description": "Apple and Epic Games have until tomorrow to submit 50 internal Apple documents to a federal judge amid allegations that the company withheld evidence about the App Store. According to a court order on December 23, a U.S. magistrate judge will privately examine the documents to help determine whether Apple should have shared them with Epic. At the heart of the dispute is how much Apple should be allowed to charge developers when users follow a link in an app to make a purchase on the web. propose",
+        "published": "2026-12-29T11:47:25.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2021/05/app-store-blue-banner-epic-1.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
         "matchedKeywords": [
-          "amazon"
+          "apple"
         ],
-        "category": "ai"
+        "category": "regulation"
       }
     ],
-    "chips_cloud": [
+    "ev_autonomous": [
       {
-        "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
-        "link": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
-        "description": "How many ineligible services fit on the head of a pin?",
-        "published": "2026-12-29T01:28:51.000Z",
-        "source": "The Register",
-        "sourceKey": "theregister",
+        "title": "Volkswagen ID. Up: VW’s $22,000 EV With Rivian Software Has A Name",
+        "link": "https://insideevs.com/news/819748/volkswagen-id-up-every1-ev-name-official/",
+        "description": "The lovable e-Up gets a modern successor with state-of-the art electronics developed by America’s Rivian.",
+        "published": "2026-12-29T11:00:00.000Z",
+        "source": "InsideEVs",
+        "sourceKey": "insideevs",
         "priority": 2,
-        "image": "https://image.theregister.com/?imageId=5318539&width=800",
-        "baseScore": 5,
-        "relevanceScore": 5,
+        "image": "https://cdn.motor1.com/images/mgl/6ZObrk/s3/vw-id.-up-2027-teaser.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
         "matchedKeywords": [
-          "aws",
-          "gpu"
+          "rivian"
         ],
-        "category": "chips_cloud"
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Waymo Is Bringing Its Driverless Taxis to Pennsylvania. Winter Weather Will Be the Real Test",
+        "link": "https://insideevs.com/news/820257/waymo-pennsilvania-philadelphia-pittsburgh-next/",
+        "description": "Philadelphia is first on the list, followed by Pittsburgh, and both cities will put the cabs’ winter driving abilities to the test.",
+        "published": "2026-12-29T07:10:25.000Z",
+        "source": "InsideEVs",
+        "sourceKey": "insideevs",
+        "priority": 2,
+        "image": "https://cdn.motor1.com/images/mgl/W87jrN/s3/zeekr-waymo-cab.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "waymo"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Achtergrond - Dankzij Tesla FSD kwam de zelfrijdende auto in 2026 een stapje dichterbij",
+        "link": "https://tweakers.net/reviews/15578/dankzij-tesla-fsd-kwam-de-zelfrijdende-auto-in-2026-een-stapje-dichterbij.html",
+        "description": "Tesla zette in 2026 een grote stap naar de zelfrijdende auto in Europa. Sinds april 2026 is Tesla FSD goedgekeurd in Nederland. Maar de concurrentie staat niet stil.",
+        "published": "2026-12-29T05:00:00.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
+        "priority": 2,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      }
+    ],
+    "crypto": [
+      {
+        "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
+        "link": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+        "description": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
+        "published": "2026-12-29T09:17:57.000Z",
+        "source": "The Block",
+        "sourceKey": "theblock",
+        "priority": 3,
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/julius-drost-kuXu5N2saNk-unsplash-scaled.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "acquisition"
+        ],
+        "category": "crypto"
       }
     ]
   },
-  "totalArticles": 9
+  "totalArticles": 55
 }
