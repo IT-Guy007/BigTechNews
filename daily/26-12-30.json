@@ -4,7 +4,7 @@
   "title": "Wednesday, Dec 30",
   "dateRange": "December 30, 2026",
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T02:43:50.926Z",
+  "generatedAt": "2026-12-30T11:55:32.345Z",
   "highlights": [
     {
       "title": "Congress calls on top tech CEOs to testify on AI regulation",
@@ -28,23 +28,77 @@
       "category": "regulation"
     },
     {
-      "title": "Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips",
-      "link": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
-      "description": "Oracle has arranged to borrow nearly $16 billion for the purchase of OpenAI’s custom-designed data center chips in the first such financing arrangement for the AI developer, according to two people familiar with the deal. The loan is coming from Broadcom, OpenAI’s partner in developing the AI chip, which is called Jalapeño, the people said. In regulatory filings, Broadcom and Oracle have each separately disclosed some details about the loan, which could amount to as much as $15.7 billion and can",
-      "published": "2026-12-30T02:39:19.000Z",
-      "source": "The Information",
-      "sourceKey": "theinformation",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "description": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "published": "2026-12-30T06:23:11.000Z",
+      "source": "CNBC",
+      "sourceKey": "cnbc_tech",
       "priority": 1,
       "image": null,
-      "baseScore": 17,
-      "relevanceScore": 17,
+      "baseScore": 20,
+      "relevanceScore": 22,
       "matchedKeywords": [
         "openai",
+        "broadcom",
         "oracle",
         "chip",
         "billion",
-        "broadcom",
-        "data center"
+        "nvidia"
+      ],
+      "category": "chips_cloud",
+      "alsoIn": [
+        {
+          "source": "Techmeme",
+          "title": "Filings: Oracle is borrowing up to $15.7B from Broadcom; sources say Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom (The Information)",
+          "link": "https://www.techmeme.com/261230/p4#a261230p4"
+        },
+        {
+          "source": "The Information",
+          "title": "Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips",
+          "link": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips"
+        }
+      ]
+    },
+    {
+      "title": "Visible Alpha: Amazon, Alphabet, Meta, Microsoft, and Oracle will spend a combined $1.2T on capex in 2027, more than all other S&P 500 companies combined",
+      "link": "https://www.techmeme.com/261230/p8#a261230p8",
+      "description": "Visible Alpha: Amazon, Alphabet, Meta, Microsoft, and Oracle will spend a combined $1.2T on capex in 2027, more than all other S&P 500 companies combined — Amazon, Alphabet, Meta, Microsoft and Oracle's collective capital expenditure is expected to be $1.2tn in 2027",
+      "published": "2026-12-30T07:10:02.000Z",
+      "source": "Techmeme",
+      "sourceKey": "techmeme",
+      "priority": 1,
+      "image": "http://www.techmeme.com/261230/i8.jpg",
+      "via": "Financial Times",
+      "baseScore": 21,
+      "relevanceScore": 21,
+      "matchedKeywords": [
+        "alphabet",
+        "microsoft",
+        "amazon",
+        "meta",
+        "oracle"
+      ],
+      "category": "other"
+    },
+    {
+      "title": "Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters)",
+      "link": "https://www.techmeme.com/261230/p7#a261230p7",
+      "description": "Reuters: Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals — A month after Jensen Huang's abrupt departure and return as Nvidia (NVDA.O) CEO, the chipmaker faces growing competition …",
+      "published": "2026-12-30T07:00:40.000Z",
+      "source": "Techmeme",
+      "sourceKey": "techmeme",
+      "priority": 1,
+      "image": "http://www.techmeme.com/261230/i7.jpg",
+      "baseScore": 19,
+      "relevanceScore": 19,
+      "matchedKeywords": [
+        "google",
+        "nvidia",
+        "tsmc",
+        "chip",
+        "chipmaker",
+        "jensen huang"
       ],
       "category": "chips_cloud"
     },
@@ -68,6 +122,71 @@
       "category": "business"
     },
     {
+      "title": "Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch; CrowdStrike CEO George Kurtz said, \"Trust. Earned in drips. Lost in buckets.\"",
+      "link": "https://www.techmeme.com/261230/p10#a261230p10",
+      "description": "Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch; CrowdStrike CEO George Kurtz said, “Trust. Earned in drips. Lost in buckets.” — Kyle Mack was halfway through writing a LinkedIn post defending Anthropic's right to restrict how customers use Claude …",
+      "published": "2026-12-30T07:30:00.000Z",
+      "source": "Techmeme",
+      "sourceKey": "techmeme",
+      "priority": 1,
+      "image": "http://www.techmeme.com/261230/i10.jpg",
+      "via": "CNBC",
+      "baseScore": 12,
+      "relevanceScore": 13,
+      "matchedKeywords": [
+        "anthropic",
+        "claude",
+        "ceo"
+      ],
+      "category": "ai",
+      "alsoIn": [
+        {
+          "source": "CNBC",
+          "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+          "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+        }
+      ]
+    },
+    {
+      "title": "SK Hynix Plans to Spend $7 Billion on ASML Chipmaking Gear",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
+      "description": "SK Hynix Inc. will spend about $7 billion on deep ultraviolet lithography equipment from ASML Holding NV, reflecting an expansion of output to compete against homegrown rival Samsung Electronics Co.",
+      "published": "2026-12-30T08:21:41.000Z",
+      "source": "Bloomberg",
+      "sourceKey": "bloomberg_tech",
+      "priority": 1,
+      "image": null,
+      "baseScore": 12,
+      "relevanceScore": 12,
+      "matchedKeywords": [
+        "sk hynix",
+        "asml",
+        "billion",
+        "samsung"
+      ],
+      "category": "chips_cloud"
+    },
+    {
+      "title": "Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027",
+      "link": "https://www.techmeme.com/261230/p13#a261230p13",
+      "description": "Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 — SK Hynix Inc. will spend about $7 billion on deep ultraviolet lithography equipment from ASML Holding NV, reflecting an expansion …",
+      "published": "2026-12-30T09:35:02.000Z",
+      "source": "Techmeme",
+      "sourceKey": "techmeme",
+      "priority": 1,
+      "image": "http://www.techmeme.com/261230/i13.jpg",
+      "via": "Bloomberg",
+      "baseScore": 11,
+      "relevanceScore": 11,
+      "matchedKeywords": [
+        "sk hynix",
+        "asml",
+        "chip",
+        "billion"
+      ],
+      "category": "chips_cloud"
+    },
+    {
       "title": "SEC Asked Extensive Questions Around Anthropic’s Compute Deals Before IPO",
       "link": "https://www.theinformation.com/briefings/sec-asked-extensive-questions-around-anthropics-compute-deals-ipo",
       "description": "The Securities and Exchange Commission repeatedly asked Anthropic to expand its disclosures around its compute commitments and relationships with cloud providers in its IPO prospectus, recent securities filings show. The regulator’s questions and Anthropic’s response, made public last week, ...",
@@ -85,110 +204,34 @@
       "category": "business"
     },
     {
-      "title": "Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies",
-      "link": "https://www.techmeme.com/261229/p24#a261229p24",
-      "description": "Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies — Anthropic is already under fire from some users over limits it introduced with its newest AI model.",
-      "published": "2026-12-30T00:05:00.000Z",
-      "source": "Techmeme",
-      "sourceKey": "techmeme",
-      "priority": 1,
-      "image": "http://www.techmeme.com/261229/i24.jpg",
-      "via": "The Information",
-      "baseScore": 9,
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "anthropic",
-        "ai model"
-      ],
-      "category": "ai"
-    },
-    {
-      "title": "SpaceX Wants To Build A Satellite Network Around the Moon",
-      "link": "https://gizmodo.com/spacex-wants-to-build-a-satellite-network-around-the-moon-2000858318",
-      "description": "\"Humanity is ready to establish a permanent presence on the Moon,\" the Elon Musk-led company said.",
-      "published": "2026-12-30T01:37:24.000Z",
-      "source": "Gizmodo",
-      "sourceKey": "gizmodo",
+      "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident'",
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+      "description": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential, but it stopped short of saying that the weights of those models were accessed.",
+      "published": "2026-12-30T11:00:00.000Z",
+      "source": "Tom's Hardware",
+      "sourceKey": "tomshardware",
       "priority": 2,
-      "image": "https://gizmodo.com/app/uploads/2026/12/Musk-at-maralago-1280x853.jpg",
+      "image": "https://cdn.mos.cms.futurecdn.net/D5SCWBXrqqLEfXw83KGGS5-1920-80.jpg",
       "baseScore": 8,
-      "relevanceScore": 8,
-      "matchedKeywords": [
-        "spacex",
-        "satellite",
-        "elon musk"
-      ],
-      "category": "space"
-    },
-    {
-      "title": "AI CEOs Headed to Congress for a Grilling",
-      "link": "https://www.theinformation.com/articles/ai-ceos-headed-congress-grilling",
-      "description": "This year was a collage of stunning moments for the AI industry, most recently that of a chastened Nvidia CEO Jensen Huang sitting in front of a panel of senators in December, where he endured a barrage of humiliating questions. It looks like the grillings will continue in 2027. On Tuesday, a prominent House of Representatives committee announced the first blockbuster hearing of the new, Democratic-controlled Congress, featuring five of the AI industry’s top executives as star witnesses: Anthrop",
-      "published": "2026-12-30T01:11:15.000Z",
-      "source": "The Information",
-      "sourceKey": "theinformation",
-      "priority": 1,
-      "image": "https://tii.imgix.net/article/pictures/newsletters-production/35a1f40b-90fd-4bbf-9dee-776959a19605-8iggys.png?auto=compress",
-      "baseScore": 7,
-      "relevanceScore": 7,
-      "matchedKeywords": [
-        "ceo",
-        "nvidia",
-        "jensen huang"
-      ],
-      "category": "business"
-    },
-    {
-      "title": "Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed (The Information)",
-      "link": "https://www.techmeme.com/261229/p25#a261229p25",
-      "description": "The Information: Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed — Last year, two chip smugglers in China got an unusual pitch from an overseas seller. The seller claimed to have Nvidia servers …",
-      "published": "2026-12-30T00:20:00.000Z",
-      "source": "Techmeme",
-      "sourceKey": "techmeme",
-      "priority": 1,
-      "image": "http://www.techmeme.com/261229/i25.jpg",
-      "baseScore": 7,
-      "relevanceScore": 7,
-      "matchedKeywords": [
-        "nvidia",
-        "chip",
-        "data center"
-      ],
-      "category": "chips_cloud"
-    },
-    {
-      "title": "Hacker Stole Google Gemini AI Code",
-      "link": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
-      "description": "Google today said that it \"experienced a cyber intrusion\" on December 24 and 25. An attacker exploited a vulnerability \"involving an employee credential\" to access a cloud testing environment for Gemini models. Code from Gemini 4 Hydrogen and Gemini 4 Carbon was stolen before Google's security team blocked the hacker's access. Hydrogen and Carbon are two already-released models, but Google did not say if the hacker was able to access model weights, which would potentially allow for safeguards to",
-      "published": "2026-12-30T00:48:39.000Z",
-      "source": "MacRumors",
-      "sourceKey": "macrumors",
-      "priority": 2,
-      "image": "https://images.macrumors.com/article-new/2026/04/gemini-for-mac-app-google.jpg",
-      "baseScore": 7,
-      "relevanceScore": 7,
+      "relevanceScore": 10,
       "matchedKeywords": [
         "google",
-        "gemini"
+        "gemini",
+        "ai model"
       ],
-      "category": "ai"
-    },
-    {
-      "title": "SpaceX Seeks FCC Approval for 605-Satellite Moon Network",
-      "link": "https://www.theinformation.com/briefings/spacex-seeks-fcc-approval-605-satellite-moon-network",
-      "description": "SpaceX has asked the Federal Communications Commission for permission to launch and operate Lunarlink, a network of 605 satellites meant to serve as what it called the “communications backbone for the lunar surface.” According to the Dec. 28 application, 288 of the satellites would circle the ...",
-      "published": "2026-12-30T02:27:13.000Z",
-      "source": "The Information",
-      "sourceKey": "theinformation",
-      "priority": 1,
-      "image": null,
-      "baseScore": 6,
-      "relevanceScore": 6,
-      "matchedKeywords": [
-        "spacex",
-        "satellite"
-      ],
-      "category": "space"
+      "category": "ai",
+      "alsoIn": [
+        {
+          "source": "MacRumors",
+          "title": "Hacker Stole Google Gemini AI Code",
+          "link": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/"
+        },
+        {
+          "source": "Android Authority",
+          "title": "Google says an attacker made off with Gemini 4 Hydrogen and Carbon code",
+          "link": "https://www.androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838/"
+        }
+      ]
     }
   ],
   "byCategory": {
@@ -234,23 +277,167 @@
     ],
     "chips_cloud": [
       {
-        "title": "Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips",
-        "link": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
-        "description": "Oracle has arranged to borrow nearly $16 billion for the purchase of OpenAI’s custom-designed data center chips in the first such financing arrangement for the AI developer, according to two people familiar with the deal. The loan is coming from Broadcom, OpenAI’s partner in developing the AI chip, which is called Jalapeño, the people said. In regulatory filings, Broadcom and Oracle have each separately disclosed some details about the loan, which could amount to as much as $15.7 billion and can",
-        "published": "2026-12-30T02:39:19.000Z",
-        "source": "The Information",
-        "sourceKey": "theinformation",
+        "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+        "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+        "description": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+        "published": "2026-12-30T06:23:11.000Z",
+        "source": "CNBC",
+        "sourceKey": "cnbc_tech",
         "priority": 1,
         "image": null,
-        "baseScore": 17,
-        "relevanceScore": 17,
+        "baseScore": 20,
+        "relevanceScore": 22,
         "matchedKeywords": [
           "openai",
+          "broadcom",
           "oracle",
           "chip",
           "billion",
-          "broadcom",
-          "data center"
+          "nvidia"
+        ],
+        "category": "chips_cloud",
+        "alsoIn": [
+          {
+            "source": "Techmeme",
+            "title": "Filings: Oracle is borrowing up to $15.7B from Broadcom; sources say Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom (The Information)",
+            "link": "https://www.techmeme.com/261230/p4#a261230p4"
+          },
+          {
+            "source": "The Information",
+            "title": "Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips",
+            "link": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips"
+          }
+        ]
+      },
+      {
+        "title": "Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters)",
+        "link": "https://www.techmeme.com/261230/p7#a261230p7",
+        "description": "Reuters: Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals — A month after Jensen Huang's abrupt departure and return as Nvidia (NVDA.O) CEO, the chipmaker faces growing competition …",
+        "published": "2026-12-30T07:00:40.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261230/i7.jpg",
+        "baseScore": 19,
+        "relevanceScore": 19,
+        "matchedKeywords": [
+          "google",
+          "nvidia",
+          "tsmc",
+          "chip",
+          "chipmaker",
+          "jensen huang"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "SK Hynix Plans to Spend $7 Billion on ASML Chipmaking Gear",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
+        "description": "SK Hynix Inc. will spend about $7 billion on deep ultraviolet lithography equipment from ASML Holding NV, reflecting an expansion of output to compete against homegrown rival Samsung Electronics Co.",
+        "published": "2026-12-30T08:21:41.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 12,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "sk hynix",
+          "asml",
+          "billion",
+          "samsung"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027",
+        "link": "https://www.techmeme.com/261230/p13#a261230p13",
+        "description": "Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 — SK Hynix Inc. will spend about $7 billion on deep ultraviolet lithography equipment from ASML Holding NV, reflecting an expansion …",
+        "published": "2026-12-30T09:35:02.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261230/i13.jpg",
+        "via": "Bloomberg",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "sk hynix",
+          "asml",
+          "chip",
+          "billion"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Huawei setzt auf Ascend-Chips gegen Nvidia-Dominanz",
+        "link": "https://www.heise.de/news/Huawei-warnt-vor-anhaltenden-Engpaessen-bei-der-Chipfertigung-11573417.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "description": "Der chinesische Nvidia-Rivale Huawei rechnet mit einem Rekordumsatz. Doch bei der Herstellung moderner Chips sieht der Konzern auf längere Sicht Probleme.",
+        "published": "2026-12-30T10:26:00.000Z",
+        "source": "heise online",
+        "sourceKey": "heise",
+        "priority": 2,
+        "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/9/9/5/shutterstock_2483260411-06936941e1cad780.jpeg",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "nvidia",
+          "huawei",
+          "chip"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center (Financial Times)",
+        "link": "https://www.techmeme.com/261230/p6#a261230p6",
+        "description": "Financial Times: Gate of the Era, which sold ~$400M in smuggled Nvidia B200s in China, is using its profits and compute resources to build AI software and operate a data center — Corporate ties reveal how companies selling smuggled Nvidia chips are building legitimate technology businesses",
+        "published": "2026-12-30T06:50:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261230/i6.jpg",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "nvidia",
+          "data center",
+          "b200",
+          "chip"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node",
+        "link": "https://www.servethehome.com/microsoft-azure-hdv2-hardware-amd-epyc-9006-venice-node/",
+        "description": "We found the Microsoft Azure HDv2 hardware on display and wanted to give you a quick look at the new AMD EPYC 9006 node The post Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node appeared first on ServeTheHome.",
+        "published": "2026-12-30T04:56:35.000Z",
+        "source": "ServeTheHome",
+        "sourceKey": "servethehome",
+        "priority": 3,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "microsoft",
+          "amd"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "Huawei Touts Sales Record and Massive AI Chip Demand",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand",
+        "description": "Huawei Technologies Co. reached a new high with 1 trillion yuan ($150 billion) in sales in 2026 and committed to investing to overcome supply bottlenecks in the AI era.",
+        "published": "2026-12-30T04:03:05.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "huawei",
+          "chip",
+          "billion"
         ],
         "category": "chips_cloud"
       },
@@ -273,6 +460,22 @@
         "category": "chips_cloud"
       },
       {
+        "title": "Through the Lens: How a longtime KMT stronghold fell in Taiwan's TSMC heartland",
+        "link": "https://asia.nikkei.com/photos/through-the-lens-how-a-longtime-kmt-stronghold-fell-in-taiwan-s-tsmc-heartland",
+        "description": "",
+        "published": "2026-12-30T11:55:25.460Z",
+        "source": "Nikkei Asia",
+        "sourceKey": "nikkei_asia",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "tsmc"
+        ],
+        "category": "chips_cloud"
+      },
+      {
         "title": "Mainland Chinese chip firms CVA and XTX surge on debut as Hong Kong wraps up IPO calendar",
         "link": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
         "description": "Two Chinese chip companies made strong Hong Kong debuts on Wednesday, closing out the city’s initial public offering (IPO) calendar for the year after two other firms postponed their listings at the last minute. Fabless chipmaker CVA Innovation, which raised HK$450 million (US$57.4 million), topped Hong Kong’s IPO demand rankings for the second half of 2026, with its retail tranche oversubscribed 6,377.59 times. Its international offering was oversubscribed 0.76 times. The company opened at...",
@@ -289,6 +492,127 @@
           "chipmaker"
         ],
         "category": "chips_cloud"
+      }
+    ],
+    "other": [
+      {
+        "title": "Visible Alpha: Amazon, Alphabet, Meta, Microsoft, and Oracle will spend a combined $1.2T on capex in 2027, more than all other S&P 500 companies combined",
+        "link": "https://www.techmeme.com/261230/p8#a261230p8",
+        "description": "Visible Alpha: Amazon, Alphabet, Meta, Microsoft, and Oracle will spend a combined $1.2T on capex in 2027, more than all other S&P 500 companies combined — Amazon, Alphabet, Meta, Microsoft and Oracle's collective capital expenditure is expected to be $1.2tn in 2027",
+        "published": "2026-12-30T07:10:02.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261230/i8.jpg",
+        "via": "Financial Times",
+        "baseScore": 21,
+        "relevanceScore": 21,
+        "matchedKeywords": [
+          "alphabet",
+          "microsoft",
+          "amazon",
+          "meta",
+          "oracle"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal",
+        "description": "Sumitomo Mitsui Financial Group Inc. agreed to acquire a controlling stake in Yes Bank Ltd. in a $5.7 billion deal, marking a major expansion of the Japanese lender’s presence in India and the biggest foreign investment in the country’s financial sector.",
+        "published": "2026-12-30T10:00:32.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_markets",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "billion",
+          "acquire"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "How gangs and hostile states use online forums and services like Telegram, Signal, TikTok, and Snapchat to recruit young people for one-off criminal jobs",
+        "link": "https://www.techmeme.com/261230/p11#a261230p11",
+        "description": "How gangs and hostile states use online forums and services like Telegram, Signal, TikTok, and Snapchat to recruit young people for one-off criminal jobs — Teenage hit men and freelancers are being recruited via social networks for violence and drug offenses",
+        "published": "2026-12-30T08:15:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261230/i11.jpg",
+        "via": "Wall Street Journal",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "tiktok"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Sources and docs detail the end of Jensen Huang and Alice Huang's affair, as the US and Singapore probed Megaspeed; Jensen left Trump's Beijing trip to meet her (New York Times)",
+        "link": "https://www.techmeme.com/261230/p17#a261230p17",
+        "description": "New York Times: Sources and docs detail the end of Jensen Huang and Alice Huang's affair, as the US and Singapore probed Megaspeed; Jensen left Trump's Beijing trip to meet her — Alice Huang stepped out of the heat and into the air-conditioned lobby of Ocean Financial Centre in Singapore's central business district on June 24, 2025.",
+        "published": "2026-12-30T11:30:07.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261230/i17.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "jensen huang"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Why Putin, Trump and Zelensky Are All Trying to Win Elon Musk’s Favor",
+        "link": "https://www.wsj.com/articles/why-putin-trump-and-zelensky-are-all-trying-to-win-elon-musks-favor-7b9995ea?mod=rss_Technology",
+        "description": "Plus, Trump’s strike on Cuba has made it harder to negotiate the deal he wants—and test how much of 2026 you actually remember with our quiz.",
+        "published": "2026-12-30T11:02:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-72585936",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "elon musk"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Here are the climate highs and lows of 2026",
+        "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+        "description": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in…",
+        "published": "2026-12-30T10:00:00.000Z",
+        "source": "MIT Technology Review",
+        "sourceKey": "techreview",
+        "priority": 1,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "breakthrough"
+        ],
+        "category": "other"
+      },
+      {
+        "title": "Apple rolls out age confirmation for new Apple Accounts in California",
+        "link": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+        "description": "Earlier this month, Apple detailed its plans to comply with new age assurance legislation taking effect in California. In a new support document published today, the company has officially revealed more information — and says that changes take effect today. more…",
+        "published": "2026-12-30T00:14:24.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "other"
       }
     ],
     "business": [
@@ -345,9 +669,115 @@
           "jensen huang"
         ],
         "category": "business"
+      },
+      {
+        "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+        "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+        "description": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at…",
+        "published": "2026-12-30T10:00:00.000Z",
+        "source": "MIT Technology Review",
+        "sourceKey": "techreview",
+        "priority": 1,
+        "image": "https://wp.technologyreview.com/wp-content/uploads/2024/01/Mat-Honan-1.png",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "breakthrough"
+        ],
+        "category": "business"
       }
     ],
     "ai": [
+      {
+        "title": "Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch; CrowdStrike CEO George Kurtz said, \"Trust. Earned in drips. Lost in buckets.\"",
+        "link": "https://www.techmeme.com/261230/p10#a261230p10",
+        "description": "Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch; CrowdStrike CEO George Kurtz said, “Trust. Earned in drips. Lost in buckets.” — Kyle Mack was halfway through writing a LinkedIn post defending Anthropic's right to restrict how customers use Claude …",
+        "published": "2026-12-30T07:30:00.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261230/i10.jpg",
+        "via": "CNBC",
+        "baseScore": 12,
+        "relevanceScore": 13,
+        "matchedKeywords": [
+          "anthropic",
+          "claude",
+          "ceo"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "CNBC",
+            "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+            "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+          }
+        ]
+      },
+      {
+        "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident'",
+        "link": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+        "description": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential, but it stopped short of saying that the weights of those models were accessed.",
+        "published": "2026-12-30T11:00:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/D5SCWBXrqqLEfXw83KGGS5-1920-80.jpg",
+        "baseScore": 8,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "google",
+          "gemini",
+          "ai model"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "MacRumors",
+            "title": "Hacker Stole Google Gemini AI Code",
+            "link": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/"
+          },
+          {
+            "source": "Android Authority",
+            "title": "Google says an attacker made off with Gemini 4 Hydrogen and Carbon code",
+            "link": "https://www.androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838/"
+          }
+        ]
+      },
+      {
+        "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+        "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+        "description": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion. The article Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 appeared first on The Decoder.",
+        "published": "2026-12-30T11:21:33.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
+        "priority": 2,
+        "image": "https://the-decoder.com/wp-content/uploads/2026/09/claude_code_logo.png",
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "anthropic",
+          "claude"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "ChatGPT’s Edit button is disappearing for some users, and OpenAI has no timeline for a fix",
+        "link": "https://www.androidauthority.com/chatgpt-missing-edit-button-bug-3750893/",
+        "description": "Even correcting a typo has become unnecessarily complicated.",
+        "published": "2026-12-30T10:07:05.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/DSCF3404-scaled.jpeg",
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "openai",
+          "chatgpt"
+        ],
+        "category": "ai"
+      },
       {
         "title": "Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies",
         "link": "https://www.techmeme.com/261229/p24#a261229p24",
@@ -367,19 +797,166 @@
         "category": "ai"
       },
       {
-        "title": "Hacker Stole Google Gemini AI Code",
-        "link": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
-        "description": "Google today said that it \"experienced a cyber intrusion\" on December 24 and 25. An attacker exploited a vulnerability \"involving an employee credential\" to access a cloud testing environment for Gemini models. Code from Gemini 4 Hydrogen and Gemini 4 Carbon was stolen before Google's security team blocked the hacker's access. Hydrogen and Carbon are two already-released models, but Google did not say if the hacker was able to access model weights, which would potentially allow for safeguards to",
-        "published": "2026-12-30T00:48:39.000Z",
-        "source": "MacRumors",
-        "sourceKey": "macrumors",
+        "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+        "link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+        "description": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks. The article Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stol",
+        "published": "2026-12-30T10:08:23.000Z",
+        "source": "The Decoder",
+        "sourceKey": "thedecoder",
         "priority": 2,
-        "image": "https://images.macrumors.com/article-new/2026/04/gemini-for-mac-app-google.jpg",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "alphabet",
+          "gemini",
+          "google"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Anthropic Pulls Controversial Feature that Secretly Collected User Device Data",
+        "link": "https://www.theinformation.com/briefings/anthropic-pulls-controversial-feature-secretly-collected-user-device-data",
+        "description": "Anthropic withdrew a feature that collected details about some users’ devices, including hardware, system and network settings, and apologized for shipping the feature without notifying customers beforehand. The feature, which Anthropic describes as a ‘fraud prevention test,’ ran earlier ...",
+        "published": "2026-12-30T06:39:44.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
+        "link": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
+        "description": "Chinese researchers are increasingly turning to artificial intelligence agents to write chip-design software in a push to work around tightening US tech curbs, even as new studies reveal that domestic AI models still depend on more capable American rivals to tackle the most demanding tasks. Recent studies and announcements from Peking University, Hong Kong University of Science and Technology (HKUST), Huawei Technologies and AI developer MiniMax offer a glimpse into how China’s tech sector is...",
+        "published": "2026-12-30T09:00:09.000Z",
+        "source": "SCMP",
+        "sourceKey": "scmp_tech",
+        "priority": 2,
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/b335204e-8fff-443f-96e3-fdc4a662fe20_4b504c3f.jpg?itok=1JN2zWU6&v=1798604807",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "breakthrough",
+          "chip",
+          "huawei",
+          "artificial intelligence",
+          "ai model"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Samsung Shares Post Worst Quarter in 26 Years as AI Doubts Grow",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts",
+        "description": "Samsung Electronics Co. shares notched their worst quarter since 2000, as deteriorating sentiment on artificial intelligence clouds the outlook for memory-chip profits.",
+        "published": "2026-12-30T03:03:43.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_markets",
+        "priority": 1,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "samsung",
+          "artificial intelligence",
+          "chip"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Google stopt na anderhalf jaar met AI-fotohulp Camera Coach op Pixel-telefoons",
+        "link": "https://tweakers.net/nieuws/256004/google-stopt-na-anderhalf-jaar-met-ai-fotohulp-camera-coach-op-pixel-telefoons.html",
+        "description": "Google stopt op 31 januari 2027 met Camera Coach, een AI-functie in de camera-app van recente Pixel-telefoons die gebruikers helpt bij het maken van een foto. De functie, die Gemini gebruikt om onder meer compositie en belichting voor te stellen, verdwijnt na anderhalf jaar omdat hij volgens Google weinig werd gebruikt.",
+        "published": "2026-12-30T07:29:19.000Z",
+        "source": "Tweakers",
+        "sourceKey": "tweakers",
+        "priority": 2,
+        "image": null,
         "baseScore": 7,
         "relevanceScore": 7,
         "matchedKeywords": [
           "google",
           "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Angriff auf Google: Code zweier KI-Modelle entwendet",
+        "link": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+        "description": "Über Weihnachten erbeutete ein Angreifer Code zweier KI-Modelle der jüngsten Gemini-Generation. Ob auch Modellgewichte gestohlen wurden, lässt Google offen.",
+        "published": "2026-12-30T07:19:00.000Z",
+        "source": "heise online",
+        "sourceKey": "heise",
+        "priority": 2,
+        "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/9/5/5/google-gemini-app-icon-4482973cf15704ca.jpeg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "google",
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak",
+        "link": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak",
+        "description": "Meta’s chief of artificial intelligence Alexandr Wang apologised on Tuesday for using an ableist slur and other “provocative” language after The New York Times published excerpts from a private meeting he attended last summer. “We’re such retards. Humans are so stupid. A.I. is definitely going to be better at building businesses than humans,” Wang said, using a derogatory word that demeans people with brain development disabilities. He made the comments to a room full of start-up founders,...",
+        "published": "2026-12-30T03:36:22.000Z",
+        "source": "SCMP",
+        "sourceKey": "scmp_tech",
+        "priority": 2,
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/4d3f77a9-58d2-4d86-903c-79edd7b36d91_9e373849.jpg?itok=coLsR9em&v=1798601780",
+        "baseScore": 5,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "meta",
+          "artificial intelligence"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "The Decoder",
+            "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+            "link": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/"
+          }
+        ]
+      },
+      {
+        "title": "In annual letter, Huawei vows to bet big on AI computing infrastructure next year",
+        "link": "https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year",
+        "description": "Fresh off hitting a record 1 trillion yuan (US$150 billion) in revenue this year, Huawei Technologies has vowed to bet big on AI computing infrastructure next year while bracing for intensifying global supply chain risks. In the Shenzhen-based giant’s annual New Year letter, posted online on Wednesday, rotating chairman Eric Xu Zhijun said Huawei would concentrate its “limited resources” next year on artificial intelligence factories, resolving supply bottlenecks and capturing the surge in...",
+        "published": "2026-12-30T03:30:22.000Z",
+        "source": "SCMP",
+        "sourceKey": "scmp_tech",
+        "priority": 2,
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/c4787510-76ed-4901-afad-664731b826fc_38397caf.jpg?itok=cmdcTGVD&v=1798601417",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "huawei",
+          "artificial intelligence",
+          "billion"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders",
+        "description": "Meta Platforms Inc.’s Alexandr Wang apologized for remarks he made during a private event for tech entrepreneurs, after the New York Times described the AI chief using a slur to disparage human intelligence.",
+        "published": "2026-12-30T04:29:50.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "meta"
         ],
         "category": "ai"
       },
@@ -431,9 +1008,93 @@
           "artificial intelligence"
         ],
         "category": "ai"
+      },
+      {
+        "title": "University of Oxford scientists and others develop an AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack",
+        "link": "https://www.techmeme.com/261230/p15#a261230p15",
+        "description": "University of Oxford scientists and others develop an AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack — Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’",
+        "published": "2026-12-30T10:55:00.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261230/i15.jpg",
+        "via": "The Guardian",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "breakthrough"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Meta AI Chief Told Tech Moguls That AI Will Out-Compete Human ‘R*tards’, Maybe Hollow Out ‘the Entirety of Human Society’",
+        "link": "https://gizmodo.com/meta-ai-chief-told-tech-moguls-that-ai-will-out-compete-human-rtards-maybe-hollow-out-the-entirety-of-human-society-2000858538",
+        "description": "Meta insists AI isn't coming for jobs, but its chief AI officer said the opposite in private.",
+        "published": "2026-12-30T03:12:30.000Z",
+        "source": "Gizmodo",
+        "sourceKey": "gizmodo",
+        "priority": 2,
+        "image": "https://gizmodo.com/app/uploads/2026/12/GettyImages-1540566330-1280x853.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "meta"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "I built 5 websites with Gemini Notebook, and I didn’t expect it to be this good",
+        "link": "https://www.androidauthority.com/how-to-use-gemini-notebook-site-builder-3750183/",
+        "description": "Getting started is surprisingly easy.",
+        "published": "2026-12-30T10:30:16.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/A-laptop-showing-a-smartphone-comparison-website-generated-using-Gemini-Notebook-scaled.jpg",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+        "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+        "description": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 614 # Comments: 252",
+        "published": "2026-12-30T04:39:27.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "claude"
+        ],
+        "category": "ai"
       }
     ],
     "space": [
+      {
+        "title": "Sources: Russia warned Elon Musk in late summer that SpaceX satellites would be legitimate targets if Ukraine kept using Starlink for strikes behind front lines (Wall Street Journal)",
+        "link": "https://www.techmeme.com/261230/p16#a261230p16",
+        "description": "Wall Street Journal: Sources: Russia warned Elon Musk in late summer that SpaceX satellites would be legitimate targets if Ukraine kept using Starlink for strikes behind front lines — The founder of SpaceX, which dominates satellite internet, has faced threats from Russia, defied the Pentagon and left world leaders jockeying for his favor",
+        "published": "2026-12-30T11:10:13.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261230/i16.jpg",
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "spacex",
+          "elon musk",
+          "starlink",
+          "satellite"
+        ],
+        "category": "space"
+      },
       {
         "title": "SpaceX Wants To Build A Satellite Network Around the Moon",
         "link": "https://gizmodo.com/spacex-wants-to-build-a-satellite-network-around-the-moon-2000858318",
@@ -449,6 +1110,24 @@
           "spacex",
           "satellite",
           "elon musk"
+        ],
+        "category": "space"
+      },
+      {
+        "title": "How Elon Musk Became a One-Man Superpower in the Ukraine War",
+        "link": "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?mod=rss_Technology",
+        "description": "The founder of SpaceX, which dominates satellite internet, has faced threats from Russia, defied the Pentagon and left world leaders jockeying for his favor.",
+        "published": "2026-12-30T02:00:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-72585936",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "elon musk",
+          "spacex",
+          "satellite"
         ],
         "category": "space"
       },
@@ -485,27 +1164,138 @@
           "satellite"
         ],
         "category": "space"
+      },
+      {
+        "title": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
+        "link": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
+        "description": "Environmental groups voice concern over turbines' portable status",
+        "published": "2026-12-30T08:00:49.000Z",
+        "source": "DataCenterDynamics",
+        "sourceKey": "dcd",
+        "priority": 2,
+        "image": "https://media.datacenterdynamics.com/media/images/GettyImages-520620215.2e16d0ba.fill-750x500.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "spacex"
+        ],
+        "category": "space"
       }
     ],
-    "other": [
+    "devices": [
       {
-        "title": "Apple rolls out age confirmation for new Apple Accounts in California",
-        "link": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
-        "description": "Earlier this month, Apple detailed its plans to comply with new age assurance legislation taking effect in California. In a new support document published today, the company has officially revealed more information — and says that changes take effect today. more…",
-        "published": "2026-12-30T00:14:24.000Z",
-        "source": "9to5Mac",
-        "sourceKey": "9to5mac",
+        "title": "Google’s AI notification summaries could expand beyond Pixels to the Xiaomi 18 Pro",
+        "link": "https://www.androidauthority.com/google-ai-notification-summaries-xiaomi-18-pro-apk-teardown-3750680/",
+        "description": "Code in Xiaomi's software says Google would provide the AI summaries, but they're off by default.",
+        "published": "2026-12-30T08:00:29.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
         "priority": 2,
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/Xiaomi-18-Pro-Stood-Up-.jpg",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "google",
+          "xiaomi"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "description": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027. It's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily Hub in September last year, which recommended online content and compiled information around",
+        "published": "2026-12-30T11:00:48.000Z",
+        "source": "The Verge",
+        "sourceKey": "theverge",
+        "priority": 1,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Galaxy S28 Ultra leak says Samsung could finally offer a 200MP zoom camera",
+        "link": "https://www.androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912/",
+        "description": "Samsung could finally offer a 200MP tele camera in 2028, several years after rival Android brands first embraced the tech.",
+        "published": "2026-12-30T10:57:06.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/05/Samsung-Galaxy-S26-Ultra-camera-closeup-scaled.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+        "link": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
+        "description": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
+        "published": "2026-12-30T10:30:00.000Z",
+        "source": "Wired",
+        "sourceKey": "wired",
+        "priority": 2,
+        "image": "https://media.wired.com/photos/6b287b75b22e55a831784fe0/master/pass/3.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Pixel 11 users are still struggling with a scrolling bug that Google acknowledged months ago",
+        "link": "https://www.androidauthority.com/google-pixel-11-scrolling-touch-sensitivity-issues-3750815/",
+        "description": "The issue affects both vertical and horizontal swipes.",
+        "published": "2026-12-30T06:03:15.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/google-pixel-11-pro-xl-software-home-screen-1-scaled-e1788295365438.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Not just Android 18: Google brings quantum-resistant encryption to Android 12+ phones as well",
+        "link": "https://www.androidauthority.com/android-quantum-resistant-encryption-update-3750818/",
+        "description": "The upgrade will arrive through Google Play system updates.",
+        "published": "2026-12-30T05:59:31.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/Android-phone-showing-app-pairs-on-home-screen-scaled.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Apple reportedly working on an improved under-display camera for future iPhones",
+        "link": "https://www.gsmarena.com/apple_reportedly_working_on_an_improved_underdisplay_camera_for_future_iphones-news-76108.php",
+        "description": "Apple's first foldable, the iPhone Duo, became the first iPhone to feature an under-display selfie camera. However, like most under-display cameras, it wasn’t very good. Now, a new leak suggests that Apple is already working on an improved version for future iPhones. Korean tipster yeux1122, citing sources within Apple's supply chain, has shared details about the company's next-generation under-display camera technology in a post on Naver. Under-display FaceTime camera on the iPhone Duo Accordin",
+        "published": "2026-12-30T07:41:02.000Z",
+        "source": "GSMArena",
+        "sourceKey": "gsmarena",
+        "priority": 3,
+        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/apple-under-display-camera-2nd-gen-leak/-184x111/gsmarena_00.jpg",
         "baseScore": 4,
         "relevanceScore": 4,
         "matchedKeywords": [
           "apple"
         ],
-        "category": "other"
-      }
-    ],
-    "devices": [
+        "category": "devices"
+      },
       {
         "title": "The Elec: The iPhone 20 Pro models will use next-gen Samsung displays",
         "link": "https://www.gsmarena.com/the_elec_the_iphone_20_pro_models_will_use_next_gen_samsung_displays-news-76103.php",
@@ -521,8 +1311,109 @@
           "samsung"
         ],
         "category": "devices"
+      },
+      {
+        "title": "Gemini Live could soon let you control Android apps in real time with your voice",
+        "link": "https://www.androidauthority.com/gemini-live-real-time-android-app-voice-control-3750849/",
+        "description": "Your voice could replace taps and swipes in supported Android apps.",
+        "published": "2026-12-30T07:50:36.000Z",
+        "source": "Android Authority",
+        "sourceKey": "androidauthority",
+        "priority": 2,
+        "image": "https://www.androidauthority.com/wp-content/uploads/2025/09/gemini-live-defining-a-word-in-afrikaans-scaled.jpg",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "gemini"
+        ],
+        "category": "devices"
+      }
+    ],
+    "crypto": [
+      {
+        "title": "South Korea Blocks Naver’s Takeover of Top Crypto Exchange",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange",
+        "description": "South Korean regulators blocked internet conglomerate Naver Corp.’s acquisition of the country’s largest cryptocurrency exchange, threatening to derail a deal that’s been valued at more than $10 billion.",
+        "published": "2026-12-30T03:00:00.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "acquisition",
+          "billion"
+        ],
+        "category": "crypto"
+      }
+    ],
+    "ev_autonomous": [
+      {
+        "title": "BYD and Chinese EV stocks rally on Beijing's new subsidies",
+        "link": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-and-chinese-ev-stocks-rally-on-beijing-s-new-subsidies",
+        "description": "",
+        "published": "2026-12-30T11:55:25.460Z",
+        "source": "Nikkei Asia",
+        "sourceKey": "nikkei_asia",
+        "priority": 1,
+        "image": null,
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "byd"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Stellantis Pulls Out Of Two U.S. Battery Plants, Leaving Samsung SDI In Full Control",
+        "link": "https://insideevs.com/news/820425/stellantis-exits-starplus-battery-joint-venture-samsung-sdi-indiana/",
+        "description": "The automaker is selling its stake in StarPlus Energy, exiting two planned EV battery manufacturing facilities in Indiana.",
+        "published": "2026-12-30T09:14:42.000Z",
+        "source": "InsideEVs",
+        "sourceKey": "insideevs",
+        "priority": 2,
+        "image": "https://cdn.motor1.com/images/mgl/G3y0p1/s3/samsung-sdi-primx-batteries.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "samsung"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "The Tesla Cybercab Tops Out At 50 MPH, New Owner Claims",
+        "link": "https://insideevs.com/news/820414/tesla-cybercab-top-speed-limited-weather/",
+        "description": "YouTuber Marques Brownlee is the third private Tesla Cybercab owner, and he has some interesting insights.",
+        "published": "2026-12-30T08:41:51.000Z",
+        "source": "InsideEVs",
+        "sourceKey": "insideevs",
+        "priority": 2,
+        "image": "https://cdn.motor1.com/images/mgl/OoZvLB/s3/tesla-cybercab-robotaxi.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Tesla FSD is getting a home charger destination option",
+        "link": "https://www.teslarati.com/tesla-fsd-home-charger-option/",
+        "description": "Phil Duan says Tesla FSD will get a home charger option, with no timing given. The post Tesla FSD is getting a home charger destination option appeared first on TESLARATI.",
+        "published": "2026-12-30T09:13:52.000Z",
+        "source": "Teslarati",
+        "sourceKey": "teslarati",
+        "priority": 3,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
       }
     ]
   },
-  "totalArticles": 18
+  "totalArticles": 65
 }
