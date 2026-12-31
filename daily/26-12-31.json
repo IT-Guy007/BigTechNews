@@ -1,0 +1,127 @@
+{
+  "type": "daily",
+  "id": "26-12-31",
+  "title": "Thursday, Dec 31",
+  "dateRange": "December 31, 2026",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T01:04:52.727Z",
+  "highlights": [
+    {
+      "title": "OpenAI’s Jalapeño Chip Is Getting Real",
+      "link": "https://www.theinformation.com/articles/openais-jalapeno-chip-getting-real",
+      "description": "Some happy news for OpenAI: Jalapeño, its much-ballyhooed custom AI chip, looks like it’s getting more real. Last night, Phoebe Liu and Dakin Campbell broke the big news that Oracle, one of OpenAI’s most important cloud computing providers, has secured a nearly $16 billion loan from Broadcom, which has partnered with OpenAI on the chip project, to buy the chips. That’s a lot of Jalapeños. We don’t mean to suggest Jalapeño wasn’t previously a serious project for OpenAI. The company has been worki",
+      "published": "2026-12-31T01:00:41.000Z",
+      "source": "The Information",
+      "sourceKey": "theinformation",
+      "priority": 1,
+      "image": "https://tii.imgix.net/article/pictures/newsletters-production/ee48caed-0b3c-4235-be01-78688fa15e03-WNUEJ6.png?auto=compress",
+      "baseScore": 14,
+      "relevanceScore": 14,
+      "matchedKeywords": [
+        "openai",
+        "chip",
+        "broadcom",
+        "oracle",
+        "billion"
+      ],
+      "category": "chips_cloud"
+    },
+    {
+      "title": "Tech That Will Change Your Life in 2027",
+      "link": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7?mod=rss_Technology",
+      "description": "From vibe coding and AI agents to humanoid robots and 21st-century military tech, we’ll witness rapid evolution in the year to come.",
+      "published": "2026-12-31T00:00:00.000Z",
+      "source": "WSJ",
+      "sourceKey": "wsj_tech",
+      "priority": 1,
+      "image": "https://images.wsj.net/im-07692470",
+      "baseScore": 6,
+      "relevanceScore": 6,
+      "matchedKeywords": [
+        "humanoid robot",
+        "ai agent",
+        "humanoid"
+      ],
+      "category": "robotics"
+    },
+    {
+      "title": "Tesla tops Consumer Reports owner satisfaction ranking as Musk says owners are the happiest",
+      "link": "https://www.teslarati.com/tesla-consumer-reports-owner-satisfaction/",
+      "description": "Tesla topped the Consumer Reports owner satisfaction ranking with 86% saying they would buy again. The post Tesla tops Consumer Reports owner satisfaction ranking as Musk says owners are the happiest appeared first on TESLARATI.",
+      "published": "2026-12-31T00:56:58.000Z",
+      "source": "Teslarati",
+      "sourceKey": "teslarati",
+      "priority": 3,
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2764.png",
+      "baseScore": 4,
+      "relevanceScore": 4,
+      "matchedKeywords": [
+        "tesla"
+      ],
+      "category": "ev_autonomous"
+    }
+  ],
+  "byCategory": {
+    "chips_cloud": [
+      {
+        "title": "OpenAI’s Jalapeño Chip Is Getting Real",
+        "link": "https://www.theinformation.com/articles/openais-jalapeno-chip-getting-real",
+        "description": "Some happy news for OpenAI: Jalapeño, its much-ballyhooed custom AI chip, looks like it’s getting more real. Last night, Phoebe Liu and Dakin Campbell broke the big news that Oracle, one of OpenAI’s most important cloud computing providers, has secured a nearly $16 billion loan from Broadcom, which has partnered with OpenAI on the chip project, to buy the chips. That’s a lot of Jalapeños. We don’t mean to suggest Jalapeño wasn’t previously a serious project for OpenAI. The company has been worki",
+        "published": "2026-12-31T01:00:41.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": "https://tii.imgix.net/article/pictures/newsletters-production/ee48caed-0b3c-4235-be01-78688fa15e03-WNUEJ6.png?auto=compress",
+        "baseScore": 14,
+        "relevanceScore": 14,
+        "matchedKeywords": [
+          "openai",
+          "chip",
+          "broadcom",
+          "oracle",
+          "billion"
+        ],
+        "category": "chips_cloud"
+      }
+    ],
+    "robotics": [
+      {
+        "title": "Tech That Will Change Your Life in 2027",
+        "link": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7?mod=rss_Technology",
+        "description": "From vibe coding and AI agents to humanoid robots and 21st-century military tech, we’ll witness rapid evolution in the year to come.",
+        "published": "2026-12-31T00:00:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-07692470",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "humanoid robot",
+          "ai agent",
+          "humanoid"
+        ],
+        "category": "robotics"
+      }
+    ],
+    "ev_autonomous": [
+      {
+        "title": "Tesla tops Consumer Reports owner satisfaction ranking as Musk says owners are the happiest",
+        "link": "https://www.teslarati.com/tesla-consumer-reports-owner-satisfaction/",
+        "description": "Tesla topped the Consumer Reports owner satisfaction ranking with 86% saying they would buy again. The post Tesla tops Consumer Reports owner satisfaction ranking as Musk says owners are the happiest appeared first on TESLARATI.",
+        "published": "2026-12-31T00:56:58.000Z",
+        "source": "Teslarati",
+        "sourceKey": "teslarati",
+        "priority": 3,
+        "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2764.png",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      }
+    ]
+  },
+  "totalArticles": 3
+}
