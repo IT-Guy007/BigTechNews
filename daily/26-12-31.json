@@ -4,7 +4,7 @@
   "title": "Thursday, Dec 31",
   "dateRange": "December 31, 2026",
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T17:55:38.199Z",
+  "generatedAt": "2026-12-31T23:39:15.195Z",
   "highlights": [
     {
       "title": "Security is Anthropic’s ‘Top Priority,’ Says Dario Amodei",
@@ -129,6 +129,38 @@
       ]
     },
     {
+      "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+      "link": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+      "description": "Elon Musk’s artificial intelligence company SpaceXSI today launched a beta of Grok 5, its new frontier large language model for coding, engineering and knowledge work. Engineering is where SpaceXSI is making its strongest claims for the new model. The company says no publicly available model matches Grok 5 on real-world engineering benchmarks built from work […] The post SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests appeared first on SiliconANGLE.",
+      "published": "2026-12-31T22:35:14.000Z",
+      "source": "SiliconANGLE",
+      "sourceKey": "siliconangle",
+      "priority": 2,
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/grok5.png",
+      "baseScore": 13,
+      "relevanceScore": 15,
+      "matchedKeywords": [
+        "tesla",
+        "spacex",
+        "elon musk",
+        "artificial intelligence",
+        "large language model"
+      ],
+      "category": "ai",
+      "alsoIn": [
+        {
+          "source": "Techmeme",
+          "title": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)",
+          "link": "https://www.techmeme.com/261231/p20#a261231p20"
+        },
+        {
+          "source": "9to5Mac",
+          "title": "SpaceX launches Grok 5 beta, here’s who can try it now",
+          "link": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+        }
+      ]
+    },
+    {
       "title": "OpenAI’s Jalapeño Chip Is Getting Real",
       "link": "https://www.theinformation.com/articles/openais-jalapeno-chip-getting-real",
       "description": "Some happy news for OpenAI: Jalapeño, its much-ballyhooed custom AI chip, looks like it’s getting more real. Last night, Phoebe Liu and Dakin Campbell broke the big news that Oracle, one of OpenAI’s most important cloud computing providers, has secured a nearly $16 billion loan from Broadcom, which has partnered with OpenAI on the chip project, to buy the chips. That’s a lot of Jalapeños. We don’t mean to suggest Jalapeño wasn’t previously a serious project for OpenAI. The company has been worki",
@@ -149,78 +181,60 @@
       "category": "chips_cloud"
     },
     {
-      "title": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027",
-      "link": "https://www.techmeme.com/261231/p6#a261231p6",
-      "description": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 — OpenAI, Apple and a range of start-ups are set to unveil devices that bring AI assistants into the physical world — A deluge of new AI-powered devices …",
-      "published": "2026-12-31T07:35:01.000Z",
-      "source": "Techmeme",
-      "sourceKey": "techmeme",
+      "title": "Gary Gensler on IPO Market Outlook for 2027",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-on-ipo-market-outlook-for-2027-video",
+      "description": "Gary Gensler says the IPO market was sharply divided: a handful of major offerings - including SpaceX, Anthropic and South Korea’s SK Hynix - accounted for about 80% of IPO dollar volume, while activity across the rest of the market was weak. He noted that more than 10,000 private-equity- and venture-capital-backed companies are awaiting an exit, with many still private after a long period. He speaks with Carol Massar & Romaine Bostick on \"Bloomberg Markets.\" (Source: Bloomberg)",
+      "published": "2026-12-31T20:50:47.000Z",
+      "source": "Bloomberg",
+      "sourceKey": "bloomberg_tech",
       "priority": 1,
-      "image": "http://www.techmeme.com/261231/i6.jpg",
-      "via": "Financial Times",
-      "baseScore": 12,
-      "relevanceScore": 12,
+      "image": null,
+      "baseScore": 13,
+      "relevanceScore": 13,
       "matchedKeywords": [
-        "apple",
-        "openai"
-      ],
-      "category": "ai"
-    },
-    {
-      "title": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more",
-      "link": "https://www.techmeme.com/261231/p7#a261231p7",
-      "description": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more — I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain ( https://s-cdn.anthropic.com/ ). My Mac's local cache proves that across hundreds of background requests, Sift w...",
-      "published": "2026-12-31T10:45:01.000Z",
-      "source": "Techmeme",
-      "sourceKey": "techmeme",
-      "priority": 1,
-      "image": "http://www.techmeme.com/img/pml.png",
-      "via": "@davidrbellamy",
-      "baseScore": 11,
-      "relevanceScore": 11,
-      "matchedKeywords": [
+        "ipo",
         "anthropic",
-        "claude"
+        "spacex",
+        "sk hynix"
       ],
-      "category": "ai"
+      "category": "business"
     },
     {
-      "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
-      "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
-      "description": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think. The article Frontier Radar #6: Thinking in the age of its technological reproducibility appeared first on The Decoder.",
-      "published": "2026-12-31T13:59:56.000Z",
-      "source": "The Decoder",
-      "sourceKey": "thedecoder",
-      "priority": 2,
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/Frontier-Radar-6-Thinking.png",
-      "baseScore": 11,
-      "relevanceScore": 11,
-      "matchedKeywords": [
-        "anthropic",
-        "claude",
-        "breakthrough"
-      ],
-      "category": "ai"
-    },
-    {
-      "title": "SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML",
-      "link": "https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/",
-      "description": "South Korean chip giant SK hynix Inc. said today it intends to splurge around $6.954 billion on new chipmaking equipment from Netherlands-based ASML Holding N.V. over the next two years. The investment, announced in a regulatory filing, will reportedly enable it to expand its manufacturing capacity in order to satisfy the artificial intelligence industry’s voracious […] The post SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML appeared first on SiliconANGLE.",
-      "published": "2026-12-31T02:45:52.000Z",
+      "title": "Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches",
+      "link": "https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches/",
+      "description": "Anthropic PBC will step up its cybersecurity efforts next year to fend off attempts to steal its artificial intelligence models’ code. “Anthropic is making security its top priority in the new year,” Chief Executive Officer Dario Amodei wrote in a late Wednesday X post. About a day earlier, Google disclosed that hackers had stolen the […] The post Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches appeared first on SiliconANGLE.",
+      "published": "2026-12-31T21:09:19.000Z",
       "source": "SiliconANGLE",
       "sourceKey": "siliconangle",
       "priority": 2,
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/SK-hynix.png",
-      "baseScore": 11,
-      "relevanceScore": 11,
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Anthropic1.png",
+      "baseScore": 13,
+      "relevanceScore": 13,
       "matchedKeywords": [
-        "sk hynix",
-        "asml",
-        "artificial intelligence",
-        "chip",
-        "billion"
+        "anthropic",
+        "google",
+        "dario amodei",
+        "artificial intelligence"
       ],
-      "category": "chips_cloud"
+      "category": "ai"
+    },
+    {
+      "title": "Predictions 2027: Anthropic Will Lose a Co-Founder",
+      "link": "https://www.theinformation.com/articles/predictions-2027-anthropic-will-lose-co-founder",
+      "description": "Anthropic has had one consistent asset through the wild ride of its first six years: a septet of co-founding leaders that has remained intact. That won’t last, I predict. In that group of co-founders, almost all the attention goes to Anthropic CEO Dario Amodei and his sister Daniela, who is the company’s president. But the co-founders govern as something of a collective, each with specific responsibilities: Tom Brown, chief compute officer; Jack Clark, head of public benefit; Jared Kaplan, chief",
+      "published": "2026-12-31T19:12:04.000Z",
+      "source": "The Information",
+      "sourceKey": "theinformation",
+      "priority": 1,
+      "image": null,
+      "baseScore": 12,
+      "relevanceScore": 12,
+      "matchedKeywords": [
+        "anthropic",
+        "dario amodei",
+        "ceo"
+      ],
+      "category": "ai"
     }
   ],
   "byCategory": {
@@ -297,6 +311,75 @@
         "category": "ai"
       },
       {
+        "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+        "link": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+        "description": "Elon Musk’s artificial intelligence company SpaceXSI today launched a beta of Grok 5, its new frontier large language model for coding, engineering and knowledge work. Engineering is where SpaceXSI is making its strongest claims for the new model. The company says no publicly available model matches Grok 5 on real-world engineering benchmarks built from work […] The post SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests appeared first on SiliconANGLE.",
+        "published": "2026-12-31T22:35:14.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/grok5.png",
+        "baseScore": 13,
+        "relevanceScore": 15,
+        "matchedKeywords": [
+          "tesla",
+          "spacex",
+          "elon musk",
+          "artificial intelligence",
+          "large language model"
+        ],
+        "category": "ai",
+        "alsoIn": [
+          {
+            "source": "Techmeme",
+            "title": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)",
+            "link": "https://www.techmeme.com/261231/p20#a261231p20"
+          },
+          {
+            "source": "9to5Mac",
+            "title": "SpaceX launches Grok 5 beta, here’s who can try it now",
+            "link": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+          }
+        ]
+      },
+      {
+        "title": "Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches",
+        "link": "https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches/",
+        "description": "Anthropic PBC will step up its cybersecurity efforts next year to fend off attempts to steal its artificial intelligence models’ code. “Anthropic is making security its top priority in the new year,” Chief Executive Officer Dario Amodei wrote in a late Wednesday X post. About a day earlier, Google disclosed that hackers had stolen the […] The post Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches appeared first on SiliconANGLE.",
+        "published": "2026-12-31T21:09:19.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Anthropic1.png",
+        "baseScore": 13,
+        "relevanceScore": 13,
+        "matchedKeywords": [
+          "anthropic",
+          "google",
+          "dario amodei",
+          "artificial intelligence"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Predictions 2027: Anthropic Will Lose a Co-Founder",
+        "link": "https://www.theinformation.com/articles/predictions-2027-anthropic-will-lose-co-founder",
+        "description": "Anthropic has had one consistent asset through the wild ride of its first six years: a septet of co-founding leaders that has remained intact. That won’t last, I predict. In that group of co-founders, almost all the attention goes to Anthropic CEO Dario Amodei and his sister Daniela, who is the company’s president. But the co-founders govern as something of a collective, each with specific responsibilities: Tom Brown, chief compute officer; Jack Clark, head of public benefit; Jared Kaplan, chief",
+        "published": "2026-12-31T19:12:04.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 12,
+        "relevanceScore": 12,
+        "matchedKeywords": [
+          "anthropic",
+          "dario amodei",
+          "ceo"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027",
         "link": "https://www.techmeme.com/261231/p6#a261231p6",
         "description": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 — OpenAI, Apple and a range of start-ups are set to unveil devices that bring AI assistants into the physical world — A deluge of new AI-powered devices …",
@@ -315,6 +398,24 @@
         "category": "ai"
       },
       {
+        "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics",
+        "link": "https://www.techmeme.com/261231/p15#a261231p15",
+        "description": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics — Copy as Markdown — Picture a careful developer working inside a proprietary Git repository.",
+        "published": "2026-12-31T19:10:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261231/i15.jpg",
+        "via": "Mooth",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "openai",
+          "chatgpt"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more",
         "link": "https://www.techmeme.com/261231/p7#a261231p7",
         "description": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more — I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain ( https://s-cdn.anthropic.com/ ). My Mac's local cache proves that across hundreds of background requests, Sift w...",
@@ -329,6 +430,23 @@
         "matchedKeywords": [
           "anthropic",
           "claude"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Apple pushes back as OpenAI seeks more time to turn over documents",
+        "link": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
+        "description": "In a new court filing, Apple says OpenAI is refusing to conduct a court-mandated search for documents it had previously agreed to look for. Here are the details. more…",
+        "published": "2026-12-31T20:27:31.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-01.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "apple",
+          "openai"
         ],
         "category": "ai"
       },
@@ -385,6 +503,57 @@
         "category": "ai"
       },
       {
+        "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature",
+        "link": "https://www.techmeme.com/261231/p16#a261231p16",
+        "description": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature — On https://github.com/... First, if you have training turned off in Codex, we don't use your data to train our models.",
+        "published": "2026-12-31T19:15:03.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/img/pml.png",
+        "via": "@thsottiaux",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "published": "2026-12-31T18:30:00.000Z",
+        "source": "TechCrunch",
+        "sourceKey": "techcrunch",
+        "priority": 1,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "apple",
+          "openai"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks",
+        "link": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
+        "description": "Meta Platforms’ Chief AI Officer Alexandr Wang told employees that he doesn’t believe humans are “stupid or replaceable” in an internal apology over remarks he made at a private AI gathering that were reported by The New York Times. “I wouldn’t be here helping build personal superintelligence if ...",
+        "published": "2026-12-31T18:28:59.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "meta",
+          "superintelligence"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "First Claude Desktop data stealer deletion opened the door for a second",
         "link": "https://appleinsider.com/articles/26/12/31/first-claude-desktop-data-stealer-deletion-opened-the-door-for-a-second?utm_source=rss",
         "description": "Mac users who installed Anthropic's first privacy fix for Claude Desktop need another update to remove a second device fingerprinter. Claude AI on the Mac Anthropic's December 28 update to Claude Desktop removed an undisclosed device scanner called Umber Finch. The same release, version 20.3155.2, still contained another fingerprinting tool called Glistening Summit. Glistening Summit could collect information used to create a browser fingerprint, including the graphics hardware a browser reports",
@@ -414,6 +583,39 @@
         "relevanceScore": 8,
         "matchedKeywords": [
           "claude",
+          "anthropic"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+        "link": "https://www.techmeme.com/261231/p22#a261231p22",
+        "description": "Artificial Analysis: Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon — Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning",
+        "published": "2026-12-31T21:40:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261231/i22.jpg",
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "claude",
+          "gemini"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+        "link": "https://twitter.com/thdxr/status/2138493207973376212",
+        "description": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 235 # Comments: 101",
+        "published": "2026-12-31T21:12:35.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
           "anthropic"
         ],
         "category": "ai"
@@ -455,6 +657,39 @@
         "category": "ai"
       },
       {
+        "title": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future",
+        "link": "https://www.techmeme.com/261231/p18#a261231p18",
+        "description": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are “stupid or replaceable” and he will be “more thoughtful” in the future — Meta Platforms' Chief AI Officer Alexandr Wang told employees that he doesn't believe humans are …",
+        "published": "2026-12-31T19:45:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/img/pml.png",
+        "via": "The Information",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "meta"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
+        "link": "https://www.techmeme.com/261231/p14#a261231p14",
+        "description": "River AI: xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window — Open-Weight Pretraining Beyond Frontier Efficiency — Today we are releasing River-1-Base, a 2.66-trillion-parameter open …",
+        "published": "2026-12-31T18:54:34.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261231/i14.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "xai"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "Tencent vows company-wide AI overhaul in 2027 to keep pace with rivals",
         "link": "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals",
         "description": "Tencent Holdings has vowed to move all core businesses to the “front lines” of artificial intelligence in 2027, pledging to tear down internal silos and reinvent its operations as the Chinese tech giant faces mounting pressure to keep pace with a rapidly evolving landscape. The Shenzhen-based company urged an AI overhaul of the entire company, calling on “every mature business” to embrace a renewed entrepreneurial drive, according to an internal letter sent to staff on Thursday and seen by the..",
@@ -468,6 +703,23 @@
         "matchedKeywords": [
           "tencent",
           "artificial intelligence"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September",
+        "link": "https://www.techmeme.com/261231/p17#a261231p17",
+        "description": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September — Agreement allows U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool",
+        "published": "2026-12-31T19:35:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261231/i17.jpg",
+        "via": "Wall Street Journal",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "acquire"
         ],
         "category": "ai"
       },
@@ -501,6 +753,22 @@
         "matchedKeywords": [
           "facebook",
           "artificial intelligence"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
+        "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
+        "description": "Alexandr Wang's controversial takes appeared in a leaked recording from an event held in the summer.",
+        "published": "2026-12-31T19:07:12.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/E839RUJ5DNvmszthN99j2m-1920-80.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "meta"
         ],
         "category": "ai"
       },
@@ -610,6 +878,25 @@
         "category": "business"
       },
       {
+        "title": "Gary Gensler on IPO Market Outlook for 2027",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-on-ipo-market-outlook-for-2027-video",
+        "description": "Gary Gensler says the IPO market was sharply divided: a handful of major offerings - including SpaceX, Anthropic and South Korea’s SK Hynix - accounted for about 80% of IPO dollar volume, while activity across the rest of the market was weak. He noted that more than 10,000 private-equity- and venture-capital-backed companies are awaiting an exit, with many still private after a long period. He speaks with Carol Massar & Romaine Bostick on \"Bloomberg Markets.\" (Source: Bloomberg)",
+        "published": "2026-12-31T20:50:47.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 13,
+        "relevanceScore": 13,
+        "matchedKeywords": [
+          "ipo",
+          "anthropic",
+          "spacex",
+          "sk hynix"
+        ],
+        "category": "business"
+      },
+      {
         "title": "Dan Ives Sees Markets Mispricing Tech Opportunities in 2027",
         "link": "https://www.bloomberg.com/news/videos/2026-12-31/dan-ives-sees-markets-mispricing-tech-opportunities-video",
         "description": "Dan Ives, senior managing director at Yorkville Ives & Co., offers his tech market outlook for 2027, including capex and earnings expectations, the state of Jensen Huang and Nvidia, and the one area where investors need to be “very, very careful.” (Source: Bloomberg)",
@@ -641,6 +928,39 @@
         "matchedKeywords": [
           "billion",
           "acquire"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014",
+        "link": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/",
+        "description": "In a year marked by AI-related headwinds, component shortages, a CEO transition, and regulatory uncertainty, Apple closed 2026 as the best-performing company among its peers. Here are the details. more…",
+        "published": "2026-12-31T22:27:26.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-sep-2026-keynote.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "apple",
+          "ceo"
+        ],
+        "category": "business"
+      },
+      {
+        "title": "The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls",
+        "description": "Here are five predictions for what to expect in 2027",
+        "published": "2026-12-31T21:00:01.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "ipo"
         ],
         "category": "business"
       },
@@ -723,6 +1043,24 @@
             "link": "https://gizmodo.com/google-meta-and-tiktok-fail-to-block-california-law-banning-addictive-social-media-features-for-kids-under-16-2000859195"
           }
         ]
+      },
+      {
+        "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+        "link": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
+        "description": "Oracle's $43 billion Saline Township data center has seen its 12-year tax-exempt status challenged, with a local property owner prompting a judge to pause the plan pending a new court review.",
+        "published": "2026-12-31T18:10:58.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/GRTANiH2epSoZHxhLoPaC5-1920-80.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "oracle",
+          "data center",
+          "billion"
+        ],
+        "category": "regulation"
       },
       {
         "title": "Second Payouts Begin From Apple's $95 Million Siri Privacy Settlement",
@@ -832,6 +1170,25 @@
           "gpu",
           "ceo",
           "chip"
+        ],
+        "category": "chips_cloud"
+      },
+      {
+        "title": "AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video",
+        "description": "Sandra Rivera, an Equinix board member and former executive vice president of Intel's data center and AI group, says semiconductor demand is expected to keep accelerating in 2027, leaving demand well ahead of supply. (Source: Bloomberg)",
+        "published": "2026-12-31T21:13:22.000Z",
+        "source": "Bloomberg",
+        "sourceKey": "bloomberg_tech",
+        "priority": 1,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "chip",
+          "intel",
+          "semiconductor",
+          "data center"
         ],
         "category": "chips_cloud"
       },
@@ -1027,6 +1384,157 @@
         "category": "chips_cloud"
       }
     ],
+    "space": [
+      {
+        "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November",
+        "link": "https://www.techmeme.com/261231/p19#a261231p19",
+        "description": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November — The US Federal Communications Commission issued its second approval for an orbital data center network, authorizing a plan …",
+        "published": "2026-12-31T20:10:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261231/i19.jpg",
+        "via": "Bloomberg",
+        "baseScore": 11,
+        "relevanceScore": 11,
+        "matchedKeywords": [
+          "nvidia",
+          "spacex",
+          "data center",
+          "satellite"
+        ],
+        "category": "space"
+      },
+      {
+        "title": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon",
+        "link": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
+        "description": "These satellites will support lunar missions and, eventually, the lunar surface, too.",
+        "published": "2026-12-31T11:00:00.000Z",
+        "source": "Tom's Hardware",
+        "sourceKey": "tomshardware",
+        "priority": 2,
+        "image": "https://cdn.mos.cms.futurecdn.net/S3o7yVtf9RBakZjLuaTghd-1920-80.png",
+        "baseScore": 8,
+        "relevanceScore": 8,
+        "matchedKeywords": [
+          "spacex",
+          "elon musk",
+          "satellite"
+        ],
+        "category": "space"
+      },
+      {
+        "title": "FCC Gives Approval for Second Space Data Center Constellation",
+        "link": "https://www.theinformation.com/briefings/fcc-gives-approval-second-space-data-center-constellation",
+        "description": "The U.S. Federal Communications Commission gave its second approval for a data center constellation in space on Thursday. The agency authorized startup Starcloud to operate up to 88,000 data centers in low-Earth orbit. This follows the FCC’s approval last month of Elon Musk’s SpaceX ...",
+        "published": "2026-12-31T19:50:07.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 7,
+        "relevanceScore": 7,
+        "matchedKeywords": [
+          "data center",
+          "spacex",
+          "elon musk"
+        ],
+        "category": "space"
+      },
+      {
+        "title": "SpaceX files with FCC for 605 satellite 'Lunarlink' deployment for Moon network",
+        "link": "https://www.datacenterdynamics.com/en/news/spacex-files-with-fcc-for-605-satellite-lunarlink-deployment-for-moon-network/",
+        "description": "Starlink for the Moon",
+        "published": "2026-12-31T16:46:33.000Z",
+        "source": "DataCenterDynamics",
+        "sourceKey": "dcd",
+        "priority": 2,
+        "image": "https://media.datacenterdynamics.com/media/images/Moon.2e16d0ba.fill-750x500.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "spacex",
+          "satellite",
+          "starlink"
+        ],
+        "category": "space"
+      },
+      {
+        "title": "Russia reportedly threatened to target Starlink satellites over drone strikes",
+        "link": "https://siliconangle.com/2026/12/30/russia-reportedly-threatened-to-target-starlink-satellites-over-drone-strikes/",
+        "description": "Senior Kremlin officials privately warned Space Exploration Technologies Corp. Chief Executive Elon Musk that they could target his Starlink satellites if he continued allowing Ukraine to use the service to support drone strikes against Russian troops, the Wall Street Journal reported this week. Moscow reportedly sent the ominous message to Musk in the summer, saying […] The post Russia reportedly threatened to target Starlink satellites over drone strikes appeared first on SiliconANGLE.",
+        "published": "2026-12-31T01:17:44.000Z",
+        "source": "SiliconANGLE",
+        "sourceKey": "siliconangle",
+        "priority": 2,
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-31-08-16-30.png",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "starlink",
+          "satellite",
+          "elon musk"
+        ],
+        "category": "space"
+      }
+    ],
+    "robotics": [
+      {
+        "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation",
+        "link": "https://www.techmeme.com/261231/p23#a261231p23",
+        "description": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation — This voice experience is generated by AI. Learn more. … Tesla finally showed the world Optimus Gen 3 today …",
+        "published": "2026-12-31T23:00:45.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261231/i23.jpg",
+        "via": "Forbes",
+        "baseScore": 10,
+        "relevanceScore": 10,
+        "matchedKeywords": [
+          "tesla",
+          "humanoid robot",
+          "humanoid",
+          "optimus"
+        ],
+        "category": "robotics"
+      },
+      {
+        "title": "Tech That Will Change Your Life in 2027",
+        "link": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7?mod=rss_Technology",
+        "description": "From vibe coding and AI agents to humanoid robots and 21st-century military tech, we’ll witness rapid evolution in the year to come.",
+        "published": "2026-12-31T00:00:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://images.wsj.net/im-07692470",
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "humanoid robot",
+          "ai agent",
+          "humanoid"
+        ],
+        "category": "robotics"
+      },
+      {
+        "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
+        "link": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+        "description": "Tesla unveiled Optimus Gen 3 running autonomously on onboard cameras and compute without any teleoperation. The post Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps appeared first on TESLARATI.",
+        "published": "2026-12-31T16:52:33.000Z",
+        "source": "Teslarati",
+        "sourceKey": "teslarati",
+        "priority": 3,
+        "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-optimus-gen-3-carrying-couch.jpg",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "tesla",
+          "optimus"
+        ],
+        "category": "robotics"
+      }
+    ],
     "devices": [
       {
         "title": "ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac",
@@ -1056,6 +1564,24 @@
         "image": "https://images.macrumors.com/article-new/2026/12/TMRS-223-Year-In-Apple-2026-Thumb.jpg",
         "baseScore": 8,
         "relevanceScore": 8,
+        "matchedKeywords": [
+          "apple",
+          "tim cook",
+          "ceo"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "Happy New Year from all of us here at AppleInsider",
+        "link": "https://appleinsider.com/articles/26/12/31/happy-new-year-from-all-of-us-here-at-appleinsider?utm_source=rss",
+        "description": "Thank you for being with AppleInsider through 2026, the year that so much changed for Apple. We'll be with you as 2027 starts, a year that's going to see the 20th anniversary of the iPhone. Don't forget to check your Apple Watch after midnight on New Year's Eve because if you're concentrating on fireworks outside, you'll miss Apple's animation. A year ago, Tim Cook was not only Apple CEO but publicly saying he wasn't going anywhere. The iPhone 17 Pro Max was a storm of a success, and we all stil",
+        "published": "2026-12-31T22:05:54.000Z",
+        "source": "AppleInsider",
+        "sourceKey": "appleinsider",
+        "priority": 2,
+        "image": "https://media.appleinsider.com/gallery/70372-148357-000-lead-New-Year-xl.jpg",
+        "baseScore": 6,
+        "relevanceScore": 6,
         "matchedKeywords": [
           "apple",
           "tim cook",
@@ -1094,6 +1620,38 @@
         "matchedKeywords": [
           "gemini",
           "google"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "9to5Mac Overtime 096: Favorite Apple products of 2026",
+        "link": "https://9to5mac.com/2026/12/31/9to5mac-overtime-096-favorite-apple-products-of-2026/",
+        "description": "We discuss our favorite Apple products of 2026, the iPhone Duo and the M5 MacBook Air, and look ahead to 2027. Jeff explains using MCP servers for video editing, and we talk AI in Final Cut Pro, DIY apps, Siri’s future, new iPads, and the 20th-anniversary iPhone. Fernando finally upgrades his APS-C camera to a full-frame Sony A7V. 9to5Mac Overtime is a weekly video-first podcast exploring fun and interesting observations in the Apple ecosystem, featuring 9to5Mac’s Fernando Silva & Jeff Benjamin.",
+        "published": "2026-12-31T22:05:48.000Z",
+        "source": "9to5Mac",
+        "sourceKey": "9to5mac",
+        "priority": 2,
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/9to5Mac-Overtime-096.jpg?quality=82&#038;strip=all&#038;w=1600",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
+        ],
+        "category": "devices"
+      },
+      {
+        "title": "What's on Your Apple Wish List for 2027?",
+        "link": "https://www.macrumors.com/guide/2027-apple-wishlist/",
+        "description": "From what we've heard so far, 2027 is going to be an interesting year for Apple. The iPhone will celebrate its 20th anniversary, and as with the 10th anniversary, Apple will mark the occasion with a redesign. Rumors suggest the \"iPhone 20 Pro\" will have glass that curves down around all four edges, for a nearly bezel-free look. It will be sold alongside the foldable iPhone Duo 2, and possibly more affordable \"iPhone 19 Pro\" models with a flat display. We're also expecting the first Apple glasses",
+        "published": "2026-12-31T18:57:10.000Z",
+        "source": "MacRumors",
+        "sourceKey": "macrumors",
+        "priority": 2,
+        "image": "https://images.macrumors.com/article-new/2026/12/What-Do-You-Want-to-See-From-Apple-in-2027-Feature.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "apple"
         ],
         "category": "devices"
       },
@@ -1243,99 +1801,6 @@
         "category": "devices"
       }
     ],
-    "space": [
-      {
-        "title": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon",
-        "link": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
-        "description": "These satellites will support lunar missions and, eventually, the lunar surface, too.",
-        "published": "2026-12-31T11:00:00.000Z",
-        "source": "Tom's Hardware",
-        "sourceKey": "tomshardware",
-        "priority": 2,
-        "image": "https://cdn.mos.cms.futurecdn.net/S3o7yVtf9RBakZjLuaTghd-1920-80.png",
-        "baseScore": 8,
-        "relevanceScore": 8,
-        "matchedKeywords": [
-          "spacex",
-          "elon musk",
-          "satellite"
-        ],
-        "category": "space"
-      },
-      {
-        "title": "SpaceX files with FCC for 605 satellite 'Lunarlink' deployment for Moon network",
-        "link": "https://www.datacenterdynamics.com/en/news/spacex-files-with-fcc-for-605-satellite-lunarlink-deployment-for-moon-network/",
-        "description": "Starlink for the Moon",
-        "published": "2026-12-31T16:46:33.000Z",
-        "source": "DataCenterDynamics",
-        "sourceKey": "dcd",
-        "priority": 2,
-        "image": "https://media.datacenterdynamics.com/media/images/Moon.2e16d0ba.fill-750x500.jpg",
-        "baseScore": 6,
-        "relevanceScore": 6,
-        "matchedKeywords": [
-          "spacex",
-          "satellite",
-          "starlink"
-        ],
-        "category": "space"
-      },
-      {
-        "title": "Russia reportedly threatened to target Starlink satellites over drone strikes",
-        "link": "https://siliconangle.com/2026/12/30/russia-reportedly-threatened-to-target-starlink-satellites-over-drone-strikes/",
-        "description": "Senior Kremlin officials privately warned Space Exploration Technologies Corp. Chief Executive Elon Musk that they could target his Starlink satellites if he continued allowing Ukraine to use the service to support drone strikes against Russian troops, the Wall Street Journal reported this week. Moscow reportedly sent the ominous message to Musk in the summer, saying […] The post Russia reportedly threatened to target Starlink satellites over drone strikes appeared first on SiliconANGLE.",
-        "published": "2026-12-31T01:17:44.000Z",
-        "source": "SiliconANGLE",
-        "sourceKey": "siliconangle",
-        "priority": 2,
-        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-31-08-16-30.png",
-        "baseScore": 5,
-        "relevanceScore": 5,
-        "matchedKeywords": [
-          "starlink",
-          "satellite",
-          "elon musk"
-        ],
-        "category": "space"
-      }
-    ],
-    "robotics": [
-      {
-        "title": "Tech That Will Change Your Life in 2027",
-        "link": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7?mod=rss_Technology",
-        "description": "From vibe coding and AI agents to humanoid robots and 21st-century military tech, we’ll witness rapid evolution in the year to come.",
-        "published": "2026-12-31T00:00:00.000Z",
-        "source": "WSJ",
-        "sourceKey": "wsj_tech",
-        "priority": 1,
-        "image": "https://images.wsj.net/im-07692470",
-        "baseScore": 6,
-        "relevanceScore": 6,
-        "matchedKeywords": [
-          "humanoid robot",
-          "ai agent",
-          "humanoid"
-        ],
-        "category": "robotics"
-      },
-      {
-        "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
-        "link": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
-        "description": "Tesla unveiled Optimus Gen 3 running autonomously on onboard cameras and compute without any teleoperation. The post Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps appeared first on TESLARATI.",
-        "published": "2026-12-31T16:52:33.000Z",
-        "source": "Teslarati",
-        "sourceKey": "teslarati",
-        "priority": 3,
-        "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-optimus-gen-3-carrying-couch.jpg",
-        "baseScore": 5,
-        "relevanceScore": 5,
-        "matchedKeywords": [
-          "tesla",
-          "optimus"
-        ],
-        "category": "robotics"
-      }
-    ],
     "other": [
       {
         "title": "US-Jugendschutz: Richter stellt sich gegen Tech-Konzerne",
@@ -1421,6 +1886,22 @@
         "category": "other"
       },
       {
+        "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+        "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+        "description": "Article URL: https://f-droid.org/packages/org.chromium.chrome.fdroid/ Comments URL: https://news.ycombinator.com/item?id=51129807 Points: 258 # Comments: 79",
+        "published": "2026-12-31T07:49:12.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "google"
+        ],
+        "category": "other"
+      },
+      {
         "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
         "link": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
         "description": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand Theft Auto VI. Tossed rudely into a corner, a throttle squeeze sends the Benz into a sideways slide, smoke pouring from its rear tires, the animal howl of a V8 resoun",
@@ -1438,6 +1919,39 @@
       }
     ],
     "ev_autonomous": [
+      {
+        "title": "Tesla Tap to Go solved my biggest Full Self-Driving complaint",
+        "link": "https://www.teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video/",
+        "description": "Tesla’s new Tap to Go feature that was introduced with the Full Self-Driving v15.2 update solved what was previously my biggest complaint about the suite. I’ve had my Tesla for about a year and a half now, I’ve subscribed to Full Self-Driving for the entire duration of my ownership experience and my biggest gripe has […] The post Tesla Tap to Go solved my biggest Full Self-Driving complaint appeared first on TESLARATI.",
+        "published": "2026-12-31T20:21:17.000Z",
+        "source": "Teslarati",
+        "sourceKey": "teslarati",
+        "priority": 3,
+        "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
+        "baseScore": 5,
+        "relevanceScore": 5,
+        "matchedKeywords": [
+          "tesla",
+          "self-driving"
+        ],
+        "category": "ev_autonomous"
+      },
+      {
+        "title": "Deflating New Tesla Cybercab Details Emerge, Clarifying What ‘Owners’ Actually Own",
+        "link": "https://gizmodo.com/deflating-new-tesla-cybercab-details-emerge-clarifying-what-owners-actually-own-2000859284",
+        "description": "They own a lot of hassles, that's for sure.",
+        "published": "2026-12-31T18:45:14.000Z",
+        "source": "Gizmodo",
+        "sourceKey": "gizmodo",
+        "priority": 2,
+        "image": "https://gizmodo.com/app/uploads/2025/12/cybercab-1280x960.jpg",
+        "baseScore": 4,
+        "relevanceScore": 4,
+        "matchedKeywords": [
+          "tesla"
+        ],
+        "category": "ev_autonomous"
+      },
       {
         "title": "Tesla Is Now Building Over A Million Cars Per Year In China",
         "link": "https://insideevs.com/news/820541/tesla-china-one-million-cars/",
@@ -1486,7 +2000,27 @@
         ],
         "category": "ev_autonomous"
       }
+    ],
+    "crypto": [
+      {
+        "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+        "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+        "description": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+        "published": "2026-12-31T18:01:03.000Z",
+        "source": "Decrypt",
+        "sourceKey": "decrypt",
+        "priority": 3,
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-11-gID_7.png@png",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "data center",
+          "billion",
+          "bitcoin"
+        ],
+        "category": "crypto"
+      }
     ]
   },
-  "totalArticles": 71
+  "totalArticles": 100
 }
