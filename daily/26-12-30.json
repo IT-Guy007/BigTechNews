@@ -4,7 +4,7 @@
   "title": "Wednesday, Dec 30",
   "dateRange": "December 30, 2026",
   "date": "2026-12-30",
-  "generatedAt": "2026-12-31T09:29:31.063Z",
+  "generatedAt": "2026-12-31T17:55:38.027Z",
   "highlights": [
     {
       "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
@@ -2222,23 +2222,6 @@
         "category": "space"
       },
       {
-        "title": "SpaceX Seeks FCC Approval for 605-Satellite Moon Network",
-        "link": "https://www.theinformation.com/briefings/spacex-seeks-fcc-approval-605-satellite-moon-network",
-        "description": "SpaceX has asked the Federal Communications Commission for permission to launch and operate Lunarlink, a network of 605 satellites meant to serve as what it called the “communications backbone for the lunar surface.” According to the Dec. 28 application, 288 of the satellites would circle the ...",
-        "published": "2026-12-30T02:27:13.000Z",
-        "source": "The Information",
-        "sourceKey": "theinformation",
-        "priority": 1,
-        "image": null,
-        "baseScore": 6,
-        "relevanceScore": 6,
-        "matchedKeywords": [
-          "spacex",
-          "satellite"
-        ],
-        "category": "space"
-      },
-      {
         "title": "SpaceX unveils plans to sling satellites at the the Moon",
         "link": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627",
         "description": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon",
@@ -2253,6 +2236,30 @@
           "spacex",
           "satellite",
           "starlink"
+        ],
+        "category": "space",
+        "alsoIn": [
+          {
+            "source": "The Register",
+            "title": "SpaceX unveils plans to sling satellites at the Moon",
+            "link": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627"
+          }
+        ]
+      },
+      {
+        "title": "SpaceX Seeks FCC Approval for 605-Satellite Moon Network",
+        "link": "https://www.theinformation.com/briefings/spacex-seeks-fcc-approval-605-satellite-moon-network",
+        "description": "SpaceX has asked the Federal Communications Commission for permission to launch and operate Lunarlink, a network of 605 satellites meant to serve as what it called the “communications backbone for the lunar surface.” According to the Dec. 28 application, 288 of the satellites would circle the ...",
+        "published": "2026-12-30T02:27:13.000Z",
+        "source": "The Information",
+        "sourceKey": "theinformation",
+        "priority": 1,
+        "image": null,
+        "baseScore": 6,
+        "relevanceScore": 6,
+        "matchedKeywords": [
+          "spacex",
+          "satellite"
         ],
         "category": "space"
       },
