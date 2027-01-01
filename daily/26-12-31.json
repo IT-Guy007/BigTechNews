@@ -4,7 +4,7 @@
   "title": "Thursday, Dec 31",
   "dateRange": "December 31, 2026",
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T23:39:15.195Z",
+  "generatedAt": "2027-01-01T06:59:25.025Z",
   "highlights": [
     {
       "title": "Security is Anthropic’s ‘Top Priority,’ Says Dario Amodei",
@@ -503,6 +503,24 @@
         "category": "ai"
       },
       {
+        "title": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
+        "link": "https://www.techmeme.com/261231/p24#a261231p24",
+        "description": "Bloomberg: How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit — Simon Tokumine, a senior product executive at Google, used to send himself emails late at night with reminders and rambling thoughts.",
+        "published": "2026-12-31T23:50:01.000Z",
+        "source": "Techmeme",
+        "sourceKey": "techmeme",
+        "priority": 1,
+        "image": "http://www.techmeme.com/261231/i24.jpg",
+        "baseScore": 9,
+        "relevanceScore": 9,
+        "matchedKeywords": [
+          "google",
+          "gemini",
+          "ai agent"
+        ],
+        "category": "ai"
+      },
+      {
         "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature",
         "link": "https://www.techmeme.com/261231/p16#a261231p16",
         "description": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature — On https://github.com/... First, if you have training turned off in Codex, we don't use your data to train our models.",
@@ -803,6 +821,54 @@
         "matchedKeywords": [
           "claude",
           "ceo"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Opinion | Another Wild Week in AI",
+        "link": "https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06?mod=rss_Technology",
+        "description": "‘Humans are so stupid,’ says a Meta executive. Let’s stop this runaway train and prove him wrong.",
+        "published": "2026-12-31T23:57:00.000Z",
+        "source": "WSJ",
+        "sourceKey": "wsj_tech",
+        "priority": 1,
+        "image": "https://opinion-images.wsj.net/im-88522651",
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "meta"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+        "link": "https://news.ycombinator.com/item?id=51139671",
+        "description": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT o",
+        "published": "2026-12-31T22:33:02.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "claude"
+        ],
+        "category": "ai"
+      },
+      {
+        "title": "Ask HN: Good alternatives to Claude?",
+        "link": "https://news.ycombinator.com/item?id=51139409",
+        "description": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches. Astra is currently ... OK, but not as good as Opus 5.5, I guess. Neon seems to be the",
+        "published": "2026-12-31T22:05:00.000Z",
+        "source": "Hacker News",
+        "sourceKey": "hackernews",
+        "priority": 2,
+        "image": null,
+        "baseScore": 3,
+        "relevanceScore": 3,
+        "matchedKeywords": [
+          "claude"
         ],
         "category": "ai"
       },
@@ -2022,5 +2088,5 @@
       }
     ]
   },
-  "totalArticles": 100
+  "totalArticles": 104
 }
